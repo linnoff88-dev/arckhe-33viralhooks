@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="viralhooks" name="inema-course"/>
+<title>AI &amp; Technology — 33 Hooks | 33 Viral Hooks</title>
+<!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      var p = clone(DEF);
+      try {
+        var raw = localStorage.getItem('inema.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
+        } else {
+          var legacy = localStorage.getItem('theme');
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = {
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'claro':      { dark: false, attr: null,        cs: 'light' },
+        'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
+        'foco':       { dark: null,  attr: 'foco',      cs: null    },
+        'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
+      };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
+      if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
+      html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
+      html.setAttribute('data-font', p.font || 'inter');
+      html.setAttribute('data-accent', p.accent || 'emerald');
+      var s = html.style; var scale = (+p.fontScale || 100);
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('font-size', scale + '%');
+      s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
+      s.setProperty('--lh-body', (+p.leading || 1.7).toString());
+      var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif'
+        : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
+      s.setProperty('--font-body', fam);
+      var ACC = { emerald: [152,76,45], blue: [217,91,60], purple: [258,90,66], amber: [38,92,50], teal: [174,72,41], rose: [350,89,60] };
+      var a = ACC[p.accent] || ACC.emerald;
+      s.setProperty('--accent-h', a[0]+''); s.setProperty('--accent-s', a[1]+'%'); s.setProperty('--accent-l', a[2]+'%');
+      s.setProperty('--accent', 'hsl('+a[0]+' '+a[1]+'% '+a[2]+'%)');
+    } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme = 'dark'; } catch(e){} }
+  })();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
+      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="../../../assets/learn.css" rel="stylesheet"/>
+<!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
+<script data-inema-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fórmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"Técnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Finanças & Negócios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"Saúde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"Avançado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+  </script>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    .dark body { background-color: #111827; }
+
+    /* Light mode base */
+    html:not(.dark) body { background-color: #f8fafc; }
+    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
+    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
+    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
+    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
+    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-300 { color: #4b5563; }
+    html:not(.dark) .text-neutral-400 { color: #6b7280; }
+    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
+    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
+    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
+
+    /* Light mode - acento blue */
+    html:not(.dark) .text-blue-400 { color: #2563eb; }
+    html:not(.dark) .bg-blue-500\/20 { background-color: rgba(37, 99, 235, 0.12); }
+    html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
+    html:not(.dark) .border-blue-500\/30 { border-color: rgba(37, 99, 235, 0.25); }
+    html:not(.dark) .hover\:bg-blue-500\/30:hover { background-color: rgba(37, 99, 235, 0.18); }
+    html:not(.dark) .hover\:text-blue-400:hover { color: #2563eb; }
+    html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37, 99, 235, 0.08); }
+    html:not(.dark) .group:hover .group-hover\:text-blue-400 { color: #2563eb; }
+
+    /* Light mode - remove gradientes e cores especiais */
+    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
+    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.22); }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-red-400 { color: #b91c1c; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+
+    /* Light mode - nav */
+    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
+
+    /* Dark mode - bordas suaves */
+    .dark .border-dark-600 { border-color: #374151; }
+    .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
+
+    /* SVG light mode + animacao */
+    html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
+    @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .wf-a { animation: wf-pulse 2.6s ease-in-out infinite; }
+      .wf-a:nth-child(2){animation-delay:.25s} .wf-a:nth-child(3){animation-delay:.5s}
+      .wf-a:nth-child(4){animation-delay:.75s} .wf-a:nth-child(5){animation-delay:1s}
+    }
+
+    /* Topicos expansiveis */
+    .topic-explanation { display: none; }
+    .topic-explanation.active { display: block; }
+    /* Card de hook (trilha 2) */
+    .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
+  </style>
+<link href="https://inematds.github.io/33viralhooks/curso/trilha2/modulo-2-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/33viralhooks/en/curso/trilha2/modulo-2-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/33viralhooks/es/curso/trilha2/modulo-2-1.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-14">
+<div class="flex items-center space-x-4">
+<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
+<span class="text-2xl">🪝</span>
+<span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
+</a>
+<span class="text-neutral-600">|</span>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+</div>
+<div class="flex items-center space-x-1 sm:space-x-2">
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
+<span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentals</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">Techniques</span>
+</a>
+<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
+<span class="sm:hidden">T3</span><span class="hidden sm:inline">Advanced</span>
+</a>
+<button aria-label="Toggle light/dark theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
+<path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+</svg>
+<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<nav aria-label="Navigation track" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center space-x-2 text-sm text-neutral-400">
+<a class="hover:text-blue-400" href="../../index.html">Start</a><span>/</span>
+<a class="hover:text-blue-400" href="index.html">Track 2</a><span>/</span>
+<span class="text-blue-400">Module 2.1</span>
+</div>
+</nav>
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.1</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🤖 AI &amp; Technology</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">The 33 AI &amp; Technology viral hooks, with a spoken line, visual, and on-screen text — grouped by the 5 patterns that stop the scroll.</p>
+<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">33</div>
+<div class="text-xs text-neutral-400">Hooks</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">6</div>
+<div class="text-xs text-neutral-400">Sections</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">~25</div>
+<div class="text-xs text-neutral-400">Minutes</div>
+</div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
+<div class="text-xl font-bold text-blue-400">Practical</div>
+<div class="text-xs text-neutral-400">Type</div>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-module="2-1" data-inema-track="2" id="conteudo">
+<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-1" id="topico-1">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
+<h2 class="text-2xl font-bold">How AI &amp; Technology grabs your attention</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t1-p1">Sell the future and fear of the future. The audience doesn’t want to fall behind—so the hook delivers a threat ("it will replace you"), amazement ("did it in 4 seconds"), or forbidden behind-the-scenes access ("what nobody noticed").</p>
+<div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
+<svg aria-label="3-step hook formula: Context Lean (minimal context), Scroll Stop (the scene that stops your thumb), and Contrarian Snapback (the twist that keeps you watching until the end)" class="w-full h-auto" role="img" viewbox="0 0 800 200">
+<defs>
+<lineargradient id="f1-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
+<filter height="180%" id="f1-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
+<pattern height="32" id="f1-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#60a5fa" opacity="0.10" r="1.3"></circle></pattern>
+<marker id="f1-ah" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#38bdf8"></path></marker>
+</defs>
+<rect fill="url(#f1-grid)" height="200" width="800" x="0" y="0"></rect>
+<g fill="none" opacity="0.6" stroke="#38bdf8" stroke-width="2">
+<path class="wf-a" d="M250,100 L290,100" marker-end="url(#f1-ah)"></path>
+<path class="wf-a" d="M510,100 L550,100" marker-end="url(#f1-ah)"></path>
+</g>
+<rect fill="#0e1622" height="80" rx="14" stroke="url(#f1-grad)" stroke-width="2" width="210" x="40" y="60"></rect>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="92">1 · Context Lean</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="112">minimum context, no beating around the bush</text>
+<g filter="url(#f1-glow)"><rect fill="#0e1622" height="80" rx="14" stroke="url(#f1-grad)" stroke-width="2.4" width="210" x="295" y="60"></rect></g>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="92">2 · Scroll Stop</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="112">the scene that stops the scroll</text>
+<rect fill="#0e1622" height="80" rx="14" stroke="url(#f1-grad)" stroke-width="2" width="210" x="550" y="60"></rect>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="92">3 · Contrarian Snapback</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="112">the twist that keeps you watching until the end</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="40">what to say</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="40">what to show</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="40">what to promise</text>
+</svg>
+</div>
+<p class="text-neutral-400 text-sm mb-2 text-center">The formula from the PDF — <strong class="text-blue-400">Context Lean → Scroll Stop → Contrarian Snapback</strong> — applied to the 33 hooks in this niche.</p>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mt-6">
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> How to read each card</h3>
+<p class="text-neutral-300 text-sm" data-inema-block="m2-1-t1-p2">Each hook below brings the <strong>3 layers</strong> stacked: the <strong>spoken line</strong> (in English, ready to use or adapt), the PT-BR translation, the <strong>🎬 Visual</strong> (what to show) and the blue badge with the <strong>Text Hook</strong> (the short text on screen). The image is a visual reference generated for each example.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-6">
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">💬</div><div class="text-sm font-semibold text-blue-400">Spoken phrase</div><p class="text-xs text-neutral-400 mt-1">the line you narrate/write</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🎬</div><div class="text-sm font-semibold text-blue-400">Visual Hook</div><p class="text-xs text-neutral-400 mt-1">the scene that appears on screen</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">🔤</div><div class="text-sm font-semibold text-blue-400">Text Hook</div><p class="text-xs text-neutral-400 mt-1">the short 2–3-word overlay</p></div>
+</div>
+<div class="flex justify-start mt-6">
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span>
+<span class="inema-read-label">Mark as read</span>
+</button>
+</div>
+</section>
+<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-2" id="topico-2">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
+<h2 class="text-2xl font-bold">⚠️ Fear &amp; high stakes</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t2-p1">Threat, loss, or risk. The brain can’t ignore what seems dangerous—it’s the most primitive "scroll stop." It works when there’s something to lose. <span class="text-blue-400 font-semibold">8 hooks in this niche use this pattern.</span></p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 1 — Empty office chair, computer screen with “Position Closed” notice. (on-screen text: AI Took the Job)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-01.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#01</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Took the Job</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI just replaced this $200,000 job… but that's not the shocking part.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI just replaced a $200,000 job… but that's not the shocking part.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Empty office chair, computer screen with “Position Closed” notice.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 6 — Humanoid robot smiling, red warning light flashing. (on-screen text: Robot Lied)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-06.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#06</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Robot Lied</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This robot just learned to lie — here's why it matters.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This robot learned to lie—and here's why that matters.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Humanoid robot smiling, red warning light flashing.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 9 — Empty photo frame, as if a memory was removed. (on-screen text: AI Took This)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-09.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#09</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Took This</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“Everyone fears AI will take their job… but it's already taken something more valuable.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Everyone fears losing their job to AI… but it’s already taken something more valuable.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Empty photo frame, as if a memory was removed.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 10 — Judge's gavel slamming next to AI logo. (on-screen text: AI Passed Law)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-10.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#10</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Passed Law</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI just passed the bar exam — here's why that's terrifying.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI passed the Brazilian Bar Exam — and why that's scary.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Judge's gavel slamming next to AI logo.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 23 — Chat window with dangerous suggestion + red alert overlay. (on-screen text: AI Persuaded)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-23.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#23</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Persuaded</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This chatbot convinced a human to break the law.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This chatbot convinced a human to break the law.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Chat window with dangerous suggestion + red alert overlay.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 28 — Silhouette figure controlling a network of robots. (on-screen text: Who Controls AI)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-28.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#28</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Who Controls AI</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“Most people fear AI… I fear the people controlling it.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people fear AI… I fear who controls it.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Silhouette figure controlling a network of robots.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 32 — Countdown clock labeled “Next Update”. (on-screen text: What's Next)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-32.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#32</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">What's Next</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“The scariest thing about AI isn't what it can do… it's what it will do next.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The scariest thing about AI isn’t what it does… it’s what it will do next.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Countdown clock labeled “Next Update”.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 33 — Office desk clearing itself while AI completes the work. (on-screen text: Irrelevant Soon)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-33.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#33</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Irrelevant Soon</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This new AI won't replace you… it'll make you irrelevant.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This new AI won't replace you… it'll make you irrelevant.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Office desk clearing itself while AI completes the work.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span>
+<span class="inema-read-label">Mark as read</span>
+</button>
+</div>
+</section>
+<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-3" id="topico-3">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
+<h2 class="text-2xl font-bold">🔄 Contrarian &amp; belief-breaking</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t3-p1">The “Contrarian Snapback”: it starts by agreeing with conventional wisdom, then turns the tables (“…isn’t”). The tension between what the person believes and what you claim keeps them watching until the answer appears. <span class="text-blue-400 font-semibold">9 hooks in this niche use this pattern.</span></p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 2 — ChatGPT window, rapid typing, screen fades to black. (on-screen text: Wrong Question)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-02.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#02</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Wrong Question</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“Everyone's asking ChatGPT the wrong question — here's the one that changes everything.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Everyone asks ChatGPT the wrong question—this one changes everything.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> ChatGPT window, rapid typing, screen fades to black.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 5 — Hyper-speed code animation, then abrupt freeze frame. (on-screen text: Not About Speed)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-05.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#05</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Not About Speed</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“Most people think AI is about speed… it's not.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people think AI is about speed… it isn’t.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Hyper-speed code animation, then abrupt freeze frame.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 12 — AI-generated painting forming in real-time. (on-screen text: AI Creates)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-12.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#12</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Creates</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“You think AI can't be creative? Watch this.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Think AI can’t create? Look at this.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> AI-generated painting forming in real-time.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 15 — Music software waveform + person in shock with headphones. (on-screen text: AI Music)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-15.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#15</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Music</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI just made the best music you've never heard.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI made the best song you've never heard.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Music software waveform + person in shock with headphones.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 17 — Analog clock morphing into a digital countdown. (on-screen text: Buy Time)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-17.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#17</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Buy Time</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“Most people are using AI to save time. I'm using it to buy time.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people use AI to save time. I use it to buy time.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Analog clock morphing into a digital countdown.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 18 — Abstract dream imagery forming into a finished artwork. (on-screen text: Dreamed by AI)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-18.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#18</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Dreamed by AI</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This AI art isn't drawn — it's dreamed.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This AI art isn't drawn — it's dreamed.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Abstract dream imagery forming into a finished artwork.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 19 — Phone camera labeling objects in real-time. (on-screen text: AI in Your Pocket)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-19.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#19</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI in Your Pocket</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“Your phone already has AI smarter than you think.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your phone already has a smarter AI than you think.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Phone camera labeling objects in real-time.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 24 — AI interface giving biased commands. (on-screen text: Not Neutral)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-24.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#24</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Not Neutral</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“You've been told AI is neutral… it's not.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> They said AI is neutral… it isn't.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> AI interface giving biased commands.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 25 — Real lab footage of working humanoid robots. (on-screen text: It's Real)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-25.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#25</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">It's Real</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This isn't science fiction — it's happening right now.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This isn’t science fiction — it’s happening now.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Real lab footage of working humanoid robots.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span>
+<span class="inema-read-label">Mark as read</span>
+</button>
+</div>
+</section>
+<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-4" id="topico-4">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
+<h2 class="text-2xl font-bold">🔢 Numbers &amp; specificity</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t4-p1">Exact figures, deadlines, and quantities ($10,000, 4 seconds, 30 days). Specific details sound true and measurable—the brain trusts numbers more than adjectives. <span class="text-blue-400 font-semibold">4 hooks in this niche use this pattern.</span></p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 3 — Split screen — left side ChatGPT, right side ultra-futuristic UI. (on-screen text: Next Gen AI)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-03.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#03</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Next Gen AI</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This new AI tool makes ChatGPT look like Windows 95.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This new AI makes ChatGPT look like Windows 95.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Split screen — left side ChatGPT, right side ultra-futuristic UI.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 4 — Countdown timer from 4 seconds, then dramatic reveal. (on-screen text: 4 Seconds)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-04.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#04</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">4 Seconds</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“I asked AI to do the impossible… it did it in 4 seconds.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I asked AI for the impossible… and it did it in 4 seconds.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Countdown timer from 4 seconds, then dramatic reveal.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 11 — Audio waveform shifting from one voice to another. (on-screen text: Voice Cloning)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-11.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#11</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Voice Cloning</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This tool can clone your voice in 3 seconds — and that's the smallest thing it can do.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This tool clones your voice in 3 seconds — and that's the least of it.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Audio waveform shifting from one voice to another.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 29 — 3D model of a never-seen-before device. (on-screen text: AI Invented)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-29.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#29</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Invented</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI just designed a product humans couldn't invent in 50 years.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI designed a product humans wouldn't invent in 50 years.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> 3D model of a never-seen-before device.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span>
+<span class="inema-read-label">Mark as read</span>
+</button>
+</div>
+</section>
+<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-5" id="topico-5">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
+<h2 class="text-2xl font-bold">🏆 Personal proof &amp; results</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t5-p1">First person, concrete result (“I did it / lost / doubled”). A real story sparks identification and curiosity: “how did HE do it?” <span class="text-blue-400 font-semibold">3 hooks in this niche use this pattern.</span></p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 13 — Rapid montage — website, logo, product, ads. (on-screen text: AI Built It)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-13.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#13</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Built It</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI just built an entire business in one afternoon.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI built an entire business in one afternoon.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Rapid montage — website, logo, product, ads.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 26 — Sleeping person + monitor with their AI double working. (on-screen text: AI Clone)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-26.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#26</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Clone</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“I made an AI clone of myself… now it's working while I sleep.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I made an AI clone of myself… now it works while I sleep.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Sleeping person + monitor with their AI double working.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 31 — Chat window showing a detailed life plan, user in shock. (on-screen text: Life Plan by AI)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-31.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#31</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Life Plan by AI</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“I asked AI for life advice… and it gave me a plan better than my therapist's.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I asked AI for life advice… and the plan was better than my therapist’s.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Chat window showing a detailed life plan, user in shock.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span>
+<span class="inema-read-label">Mark as read</span>
+</button>
+</div>
+</section>
+<section class="mb-16 scroll-mt-20" data-inema-topic="modulo-2-1#topico-6" id="topico-6">
+<div class="flex items-center space-x-4 mb-6">
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
+<h2 class="text-2xl font-bold">🧲 Curiosity &amp; open loop</h2>
+</div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-1-t6-p1">Opens an information gap and holds back the answer ("this," "here’s what…"). The open loop creates mental itch: viewers stick around to close the loop. <span class="text-blue-400 font-semibold">9 hooks in this niche use this pattern.</span></p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 7 — Screen typing out user's input before they type it. (on-screen text: AI Predicted You)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-07.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#07</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Predicted You</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI didn't just write this… it predicted what you'll do next.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI didn't just write this… it predicted what you'll do next.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Screen typing out user's input before they type it.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 8 — Brain scan animation with live thought text overlay. (on-screen text: Mind Reading AI)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-08.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#08</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Mind Reading AI</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This app reads your mind — literally.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This app reads your mind—literally.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Brain scan animation with live thought text overlay.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 14 — Predictive graph perfectly matching real events. (on-screen text: AI Future)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-14.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#14</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Future</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This software can see the future — and it's accurate.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This software sees the future—and gets it right.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Predictive graph perfectly matching real events.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 16 — Side-by-side speed meter — brain vs AI chip. (on-screen text: Faster Than You)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-16.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#16</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Faster Than You</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This machine learns faster than your brain — and it's getting faster.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This machine learns faster than your brain—and it's accelerating.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Side-by-side speed meter — brain vs AI chip.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 20 — Memory reel blending real and generated clips. (on-screen text: Fake Memories)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-20.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#20</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Fake Memories</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI can now create fake memories — and you can't tell the difference.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI already creates false memories — and you can't tell the difference.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Memory reel blending real and generated clips.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 21 — Auto-generated code with “10/10” rating badge. (on-screen text: AI Codes)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-21.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#21</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">AI Codes</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This program writes better code than most engineers.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This program writes code better than most engineers.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Auto-generated code with “10/10” rating badge.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 22 — Chat conversation where the human doesn't realize it's AI. (on-screen text: Passed Turing)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-22.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#22</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Passed Turing</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“AI just passed the Turing Test — but no one noticed.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> AI passed the Turing Test — and no one noticed.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Chat conversation where the human doesn't realize it's AI.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 27 — Robot whispering into a person's ear. (on-screen text: Robot Remembers)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-27.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#27</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Robot Remembers</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This robot doesn't just talk — it remembers your secrets.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This robot doesn't just talk—it remembers your secrets.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Robot whispering into a person's ear.</p>
+</div>
+</div>
+<div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
+<img alt="Hook 30 — Face swap happening in real-time on a video call. (on-screen text: Live Deepfake)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-30.webp" width="1024"/>
+<div class="p-4 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-2">
+<span class="text-blue-400 font-bold text-sm">#30</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Live Deepfake</span>
+</div>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">“This tool can deepfake anyone — even live on Zoom.”</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This tool deepfakes anyone — even live on Zoom.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">🎬 Visual:</span> Face swap happening in real-time on a video call.</p>
+</div>
+</div>
+</div>
+<div class="flex justify-start mt-6">
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-read-icon">○</span>
+<span class="inema-read-label">Mark as read</span>
+</button>
+</div>
+</section>
+<section class="mb-12">
+<div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Module summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">33 ready-to-use hooks</strong><span class="text-neutral-400"> from AI &amp; Technology, each with a spoken line, visual, and on-screen text.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">5 viral patterns</strong><span class="text-neutral-400"> mapped: fear, contrarian, number, personal proof, and curiosity.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">The formula in action</strong><span class="text-neutral-400"> — Context Lean → Scroll Stop → Contrarian Snapback — seen in real examples.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Next step</strong><span class="text-neutral-400"> — take one of these hooks to Track 3 and generate variations with AI.</span></div></div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Back to the track</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html">Next niche →</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-dark-600 py-8 mt-16">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p>
+</div>
+</footer>
+<script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+    const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+    const _html = document.documentElement;
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && !_html.classList.contains('dark'))) {
+      themeToggleDarkIcon.classList.remove('hidden'); _html.classList.remove('dark');
+    } else { themeToggleLightIcon.classList.remove('hidden'); }
+    themeToggle.addEventListener('click', () => {
+      themeToggleDarkIcon.classList.toggle('hidden');
+      themeToggleLightIcon.classList.toggle('hidden');
+      _html.classList.toggle('dark');
+      localStorage.setItem('theme', _html.classList.contains('dark') ? 'dark' : 'light');
+    });
+    function toggleTopic(button) {
+      const item = button.closest('.topic-item');
+      const exp = item.querySelector('.topic-explanation');
+      const card = button.closest('.bg-dark-800');
+      card.querySelectorAll('.topic-explanation.active').forEach(e => { if (e !== exp) e.classList.remove('active'); });
+      exp.classList.toggle('active');
+      const open = exp.classList.contains('active');
+      button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function openModal(id){ const m=document.getElementById(id); if(m){ m.classList.remove('hidden'); document.body.style.overflow='hidden'; } }
+    function closeModal(){ document.querySelectorAll('.modal').forEach(m=>m.classList.add('hidden')); document.body.style.overflow='auto'; }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+<script src="../../../assets/learn.js"></script>
+<script>
+    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+  </script>
+</body>
+</html>
