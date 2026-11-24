@@ -4,41 +4,41 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="inema-course"/>
+<meta content="viralhooks" name="ARCKHÉ-course"/>
 <title>Trilha 1: Fundamentos | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -60,8 +60,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-inema-manifest="" type="application/json">
-  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fórmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"Técnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"Finanças & Negócios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"Saúde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"Avançado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+<script data-ARCKHÉ-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fÃ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TÃ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanÃ§as & NegÃ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaÃºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanÃ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -124,25 +124,25 @@
     /* Card de hook (trilha 2) */
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
-<link href="https://inematds.github.io/33viralhooks/curso/trilha1/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/33viralhooks/en/curso/trilha1/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/33viralhooks/es/curso/trilha1/" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🪝</span>
+<span class="text-2xl">ðŸª</span>
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
-<span class="sm:hidden">T2</span><span class="hidden sm:inline">Técnicas</span>
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">TÃ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span><span class="hidden sm:inline">Avanzado</span>
@@ -162,12 +162,12 @@
 <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">TRILHA 1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🧭 Fundamentos</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Antes de los 165 hooks: qué es un hook, las 3 capas que lo componen y la fórmula Context Lean → Scroll Stop → Contrarian Snapback. Todos los términos se definen desde cero.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§­ Fundamentos</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Antes de los 165 hooks: quÃ© es un hook, las 3 capas que lo componen y la fÃ³rmula Context Lean â†’ Scroll Stop â†’ Contrarian Snapback. Todos los tÃ©rminos se definen desde cero.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">3</div>
-<div class="text-xs text-neutral-400">Módulos</div>
+<div class="text-xs text-neutral-400">MÃ³dulos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">18</div>
@@ -175,7 +175,7 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">~1h30</div>
-<div class="text-xs text-neutral-400">Duración</div>
+<div class="text-xs text-neutral-400">DuraciÃ³n</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">Base</div>
@@ -186,7 +186,7 @@
 </header>
 <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Fundamentos en 3 módulos: anatomía del hook, las 3 capas y la fórmula con los 5 nichos" class="w-full h-auto" role="img" viewbox="0 0 800 220">
+<svg aria-label="Fundamentos en 3 mÃ³dulos: anatomÃ­a del hook, las 3 capas y la fÃ³rmula con los 5 nichos" class="w-full h-auto" role="img" viewbox="0 0 800 220">
 <defs>
 <lineargradient id="t1hero-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient>
 <filter height="180%" id="t1hero-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -196,13 +196,13 @@
 <rect fill="url(#t1hero-grid)" height="220" width="800" x="0" y="0"></rect>
 <g fill="none" opacity="0.6" stroke="#38bdf8" stroke-width="2"><path class="wf-a" d="M250,110 L290,110" marker-end="url(#t1hero-ah)"></path><path class="wf-a" d="M510,110 L550,110" marker-end="url(#t1hero-ah)"></path></g>
 <rect fill="#0e2018" height="80" rx="14" stroke="url(#t1hero-grad)" stroke-width="2" width="210" x="40" y="70"></rect>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="105">🎣 Anatomía</text>
-<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="125">qué es un hook</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="105">ðŸŽ£ AnatomÃ­a</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="125">quÃ© es un hook</text>
 <g filter="url(#t1hero-glow)"><rect fill="#0e2018" height="80" rx="14" stroke="url(#t1hero-grad)" stroke-width="2.4" width="210" x="295" y="70"></rect></g>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="105">🧱 3 capas</text>
-<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="125">hablado · visual · texto</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="105">ðŸ§± 3 capas</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="125">hablado Â· visual Â· texto</text>
 <rect fill="#0e2018" height="80" rx="14" stroke="url(#t1hero-grad)" stroke-width="2" width="210" x="550" y="70"></rect>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="105">🧪 Fórmula</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="105">ðŸ§ª FÃ³rmula</text>
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="125">+ los 5 nichos</text>
 </svg>
 </div>
@@ -211,18 +211,18 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-1">
 <div class="flex items-center justify-between mb-2"><span class="text-emerald-400 font-bold text-sm">1.1</span><span class="text-xs text-neutral-500">~30 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">🎣 Anatomía de un hook</h3>
-<p class="text-xs text-neutral-400">Por qué los 3s lo deciden todo</p>
+<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸŽ£ AnatomÃ­a de un hook</h3>
+<p class="text-xs text-neutral-400">Por quÃ© los 3s lo deciden todo</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-2">
 <div class="flex items-center justify-between mb-2"><span class="text-emerald-400 font-bold text-sm">1.2</span><span class="text-xs text-neutral-500">~30 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">🧱 Las 3 capas del hook</h3>
-<p class="text-xs text-neutral-400">Lo que se dice · visual · texto en pantalla</p>
+<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸ§± Las 3 capas del hook</h3>
+<p class="text-xs text-neutral-400">Lo que se dice Â· visual Â· texto en pantalla</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-emerald-500/30 p-5 transition-all" href="#modulo-1-3">
 <div class="flex items-center justify-between mb-2"><span class="text-emerald-400 font-bold text-sm">1.3</span><span class="text-xs text-neutral-500">~30 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">🧪 La fórmula y los 5 nichos</h3>
-<p class="text-xs text-neutral-400">Context Lean → Scroll Stop → Snapback</p>
+<h3 class="font-semibold mb-1 group-hover:text-emerald-400 transition-colors">ðŸ§ª La fÃ³rmula y los 5 nichos</h3>
+<p class="text-xs text-neutral-400">Context Lean â†’ Scroll Stop â†’ Snapback</p>
 </a>
 </div>
 </section>
@@ -233,20 +233,20 @@
 <span class="text-emerald-400 font-bold">1.1</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🎣 Anatomía de un hook</h3>
-<p class="text-neutral-400 text-sm">Por qué los 3s lo deciden todo.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸŽ£ AnatomÃ­a de un hook</h3>
+<p class="text-neutral-400 text-sm">Por quÃ© los 3s lo deciden todo.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">💬</span>
-<div><span class="font-medium">Qué es un hook</span><span class="text-neutral-500 text-sm ml-2">- anzuelo + frena el scroll</span></div>
+<span class="text-lg">ðŸ’¬</span>
+<div><span class="font-medium">QuÃ© es un hook</span><span class="text-neutral-500 text-sm ml-2">- anzuelo + frena el scroll</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Qué es un hook", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "QuÃ© es un hook", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">anzuelo + detener el scroll.</p></div>
 </div>
 </div>
@@ -254,27 +254,27 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">📊</span>
-<div><span class="font-medium">Retención, watch-time, CTR</span><span class="text-neutral-500 text-sm ml-2">- las métricas del hook</span></div>
+<span class="text-lg">ðŸ“Š</span>
+<div><span class="font-medium">RetenciÃ³n, watch-time, CTR</span><span class="text-neutral-500 text-sm ml-2">- las mÃ©tricas del hook</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Retención, watch-time, CTR", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">las métricas del hook.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "RetenciÃ³n, watch-time, CTR", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">las mÃ©tricas del hook.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🧠</span>
-<div><span class="font-medium">Interrupción de patrón</span><span class="text-neutral-500 text-sm ml-2">- el cerebro se detiene ante lo inesperado</span></div>
+<span class="text-lg">ðŸ§ </span>
+<div><span class="font-medium">InterrupciÃ³n de patrÃ³n</span><span class="text-neutral-500 text-sm ml-2">- el cerebro se detiene ante lo inesperado</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Pattern interrupt", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Pattern interrupt", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">el cerebro se detiene ante lo inesperado.</p></div>
 </div>
 </div>
@@ -282,13 +282,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🔧</span>
-<div><span class="font-medium">Gancho + tensión + promesa</span><span class="text-neutral-500 text-sm ml-2">- los 3 mecanismos</span></div>
+<span class="text-lg">ðŸ”§</span>
+<div><span class="font-medium">Gancho + tensiÃ³n + promesa</span><span class="text-neutral-500 text-sm ml-2">- los 3 mecanismos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Gancho + tensión + promesa", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Gancho + tensiÃ³n + promesa", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">los 3 engranajes.</p></div>
 </div>
 </div>
@@ -296,13 +296,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">📈</span>
-<div><span class="font-medium">Por qué el algoritmo recompensa</span><span class="text-neutral-500 text-sm ml-2">- el ciclo de entrega</span></div>
+<span class="text-lg">ðŸ“ˆ</span>
+<div><span class="font-medium">Por quÃ© el algoritmo recompensa</span><span class="text-neutral-500 text-sm ml-2">- el ciclo de entrega</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Por qué recompensa el algoritmo", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Por quÃ© recompensa el algoritmo", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">el ciclo de entrega.</p></div>
 </div>
 </div>
@@ -310,13 +310,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🚫</span>
+<span class="text-lg">ðŸš«</span>
 <div><span class="font-medium">Mitos de principiantes</span><span class="text-neutral-500 text-sm ml-2">- lo que frena a los creadores</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Mitos de principiante", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Mitos de principiante", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">lo que frena a los creadores.</p></div>
 </div>
 </div>
@@ -333,48 +333,48 @@
 <span class="text-emerald-400 font-bold">1.2</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🧱 Las 3 capas del hook</h3>
-<p class="text-neutral-400 text-sm">Lo que se dice · visual · texto en pantalla.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ§± Las 3 capas del hook</h3>
+<p class="text-neutral-400 text-sm">Lo que se dice Â· visual Â· texto en pantalla.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🧱</span>
-<div><span class="font-medium">Las 3 capas</span><span class="text-neutral-500 text-sm ml-2">- visión general</span></div>
+<span class="text-lg">ðŸ§±</span>
+<div><span class="font-medium">Las 3 capas</span><span class="text-neutral-500 text-sm ml-2">- visiÃ³n general</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Las 3 capas", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">visión general.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Las 3 capas", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">visiÃ³n general.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">💬</span>
-<div><span class="font-medium">Frase hablada</span><span class="text-neutral-500 text-sm ml-2">- la tensión verbal</span></div>
+<span class="text-lg">ðŸ’¬</span>
+<div><span class="font-medium">Frase hablada</span><span class="text-neutral-500 text-sm ml-2">- la tensiÃ³n verbal</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Frase hablada", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">la tensión verbal.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Frase hablada", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">la tensiÃ³n verbal.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🎬</span>
+<span class="text-lg">ðŸŽ¬</span>
 <div><span class="font-medium">Hook visual</span><span class="text-neutral-500 text-sm ml-2">- lo que frena el dedo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Visual Hook", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Visual Hook", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">lo que detiene el dedo.</p></div>
 </div>
 </div>
@@ -382,13 +382,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🔤</span>
+<span class="text-lg">ðŸ”¤</span>
 <div><span class="font-medium">Text Hook</span><span class="text-neutral-500 text-sm ml-2">- el overlay sin sonido</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Text Hook", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Text Hook", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">el overlay sin sonido.</p></div>
 </div>
 </div>
@@ -396,27 +396,27 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🔗</span>
-<div><span class="font-medium">Cómo se refuerzan</span><span class="text-neutral-500 text-sm ml-2">- alineación de las capas</span></div>
+<span class="text-lg">ðŸ”—</span>
+<div><span class="font-medium">CÃ³mo se refuerzan</span><span class="text-neutral-500 text-sm ml-2">- alineaciÃ³n de las capas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Cómo se refuerzan", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
-<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">alineación de las capas.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "CÃ³mo se refuerzan", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
+<div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">alineaciÃ³n de las capas.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🎯</span>
+<span class="text-lg">ðŸŽ¯</span>
 <div><span class="font-medium">Ejercicio</span><span class="text-neutral-500 text-sm ml-2">- arma tus 3 capas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Ejercicio", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Ejercicio", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">arma tus 3 capas.</p></div>
 </div>
 </div>
@@ -433,20 +433,20 @@
 <span class="text-emerald-400 font-bold">1.3</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">🧪 La fórmula y los 5 nichos</h3>
-<p class="text-neutral-400 text-sm">Context Lean → Scroll Stop → Snapback.</p>
+<h3 class="text-2xl font-bold mb-2">ðŸ§ª La fÃ³rmula y los 5 nichos</h3>
+<p class="text-neutral-400 text-sm">Context Lean â†’ Scroll Stop â†’ Snapback.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">🧪</span>
-<div><span class="font-medium">La fórmula</span><span class="text-neutral-500 text-sm ml-2">- los 3 pasos</span></div>
+<span class="text-lg">ðŸ§ª</span>
+<div><span class="font-medium">La fÃ³rmula</span><span class="text-neutral-500 text-sm ml-2">- los 3 pasos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "La fórmula", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "La fÃ³rmula", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">los 3 pasos.</p></div>
 </div>
 </div>
@@ -454,13 +454,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">✂️</span>
+<span class="text-lg">âœ‚ï¸</span>
 <div><span class="font-medium">Context Lean</span><span class="text-neutral-500 text-sm ml-2">- elimina el contexto</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Context Lean", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Context Lean", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">recorta el contexto.</p></div>
 </div>
 </div>
@@ -468,13 +468,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">🛑</span>
-<div><span class="font-medium">Detén el desplazamiento</span><span class="text-neutral-500 text-sm ml-2">- detiene el dedo</span></div>
+<span class="text-lg">ðŸ›‘</span>
+<div><span class="font-medium">DetÃ©n el desplazamiento</span><span class="text-neutral-500 text-sm ml-2">- detiene el dedo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Scroll Stop", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Scroll Stop", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">detiene el dedo.</p></div>
 </div>
 </div>
@@ -482,13 +482,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">🔄</span>
+<span class="text-lg">ðŸ”„</span>
 <div><span class="font-medium">Contrarian Snapback</span><span class="text-neutral-500 text-sm ml-2">- cambia la expectativa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Contrarian Snapback", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Contrarian Snapback", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">cambia la expectativa.</p></div>
 </div>
 </div>
@@ -496,13 +496,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">🗂️</span>
+<span class="text-lg">ðŸ—‚ï¸</span>
 <div><span class="font-medium">Los 5 nichos</span><span class="text-neutral-500 text-sm ml-2">- el deseo de cada uno</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Los 5 nichos", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Los 5 nichos", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">deseo de cada uno.</p></div>
 </div>
 </div>
@@ -510,13 +510,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">🎛️</span>
+<span class="text-lg">ðŸŽ›ï¸</span>
 <div><span class="font-medium">Elegir y adaptar</span><span class="text-neutral-500 text-sm ml-2">- del esqueleto a tu hook</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-emerald-400 font-semibold">Qué es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Elegir y adaptar", explicado desde cero con los términos definidos en el momento.</p></div>
-<div><span class="text-emerald-400 font-semibold">Por qué aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensión.</p></div>
+<div><span class="text-emerald-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Concepto clave del tema "Elegir y adaptar", explicado desde cero con los tÃ©rminos definidos en el momento.</p></div>
+<div><span class="text-emerald-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Forma parte de la base que sostiene las Rutas 2 y 3; sin ella, los hooks se convierten en copias sin comprensiÃ³n.</p></div>
 <div><span class="text-emerald-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">del esqueleto a tu hook.</p></div>
 </div>
 </div>
@@ -531,17 +531,17 @@
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-1-1" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.1</span><span class="font-semibold">Anatomía de un hook</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">×</button>
+<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.1</span><span class="font-semibold">AnatomÃ­a de un hook</span></div>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-1.html" title="Anatomía de un hook"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-1.html" title="AnatomÃ­a de un hook"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-1-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.2</span><span class="font-semibold">Las 3 capas del hook</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">×</button>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-2.html" title="Las 3 capas del hook"></iframe>
 </div>
@@ -549,15 +549,15 @@
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-1-3" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.3</span><span class="font-semibold">La fórmula y los 5 nichos</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">×</button>
+<div class="flex items-center space-x-3"><span class="text-emerald-400 font-bold">1.3</span><span class="font-semibold">La fÃ³rmula y los 5 nichos</span></div>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-3.html" title="La fórmula y los 5 nichos"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-1-3.html" title="La fÃ³rmula y los 5 nichos"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>
@@ -589,7 +589,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>

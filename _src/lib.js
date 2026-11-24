@@ -1,13 +1,13 @@
-/* Engine compartilhada do curso "33 Viral Hooks" (formato-curso-v2 INEMA).
-   Centraliza head/anti-FOUC/manifesto/nav/footer/scripts + helpers — uma vez para as 14 paginas
+/* Engine compartilhada do curso "33 Viral Hooks" (formato-curso-v2 ARCKHÉ).
+   Centraliza head/anti-FOUC/manifesto/nav/footer/scripts + helpers â€” uma vez para as 14 paginas
    (evita drift de nav #13 e de manifesto #28). */
 
-const COURSE = { id: 'viralhooks', name: '33 Viral Hooks', emoji: '🪝', year: '2026' };
+const COURSE = { id: 'viralhooks', name: '33 Viral Hooks', emoji: 'ðŸª', year: '2026' };
 
 const TRILHAS = [
-  { n: 1, slug: 'trilha1', accent: 'emerald', label: 'Fundamentos', emoji: '🧭' },
-  { n: 2, slug: 'trilha2', accent: 'blue',    label: 'Técnicas',    emoji: '🎯' },
-  { n: 3, slug: 'trilha3', accent: 'purple',  label: 'Avançado',    emoji: '🛠️' },
+  { n: 1, slug: 'trilha1', accent: 'emerald', label: 'Fundamentos', emoji: 'ðŸ§­' },
+  { n: 2, slug: 'trilha2', accent: 'blue',    label: 'TÃ©cnicas',    emoji: 'ðŸŽ¯' },
+  { n: 3, slug: 'trilha3', accent: 'purple',  label: 'AvanÃ§ado',    emoji: 'ðŸ› ï¸' },
 ];
 
 const ACCENTS = {
@@ -22,16 +22,16 @@ const MANIFEST = {
     { n: '1', title: 'Fundamentos', modules: [
       { id: '1-1', title: 'Anatomia de um hook', topics: 6, href: 'curso/trilha1/modulo-1-1.html' },
       { id: '1-2', title: 'As 3 camadas do hook', topics: 6, href: 'curso/trilha1/modulo-1-2.html' },
-      { id: '1-3', title: 'A fórmula e os 5 nichos', topics: 6, href: 'curso/trilha1/modulo-1-3.html' },
+      { id: '1-3', title: 'A fÃ³rmula e os 5 nichos', topics: 6, href: 'curso/trilha1/modulo-1-3.html' },
     ]},
-    { n: '2', title: 'Técnicas', modules: [
+    { n: '2', title: 'TÃ©cnicas', modules: [
       { id: '2-1', title: 'AI & Technology', topics: 6, href: 'curso/trilha2/modulo-2-1.html' },
-      { id: '2-2', title: 'Finanças & Negócios', topics: 6, href: 'curso/trilha2/modulo-2-2.html' },
-      { id: '2-3', title: 'Saúde & Fitness', topics: 6, href: 'curso/trilha2/modulo-2-3.html' },
+      { id: '2-2', title: 'FinanÃ§as & NegÃ³cios', topics: 6, href: 'curso/trilha2/modulo-2-2.html' },
+      { id: '2-3', title: 'SaÃºde & Fitness', topics: 6, href: 'curso/trilha2/modulo-2-3.html' },
       { id: '2-4', title: 'Autodesenvolvimento', topics: 6, href: 'curso/trilha2/modulo-2-4.html' },
       { id: '2-5', title: 'Viagem & Aventura', topics: 6, href: 'curso/trilha2/modulo-2-5.html' },
     ]},
-    { n: '3', title: 'Avançado', modules: [
+    { n: '3', title: 'AvanÃ§ado', modules: [
       { id: '3-1', title: 'Prompts para gerar hooks', topics: 6, href: 'curso/trilha3/modulo-3-1.html' },
       { id: '3-2', title: 'Sua Hook Machine', topics: 6, href: 'curso/trilha3/modulo-3-2.html' },
     ]},
@@ -43,34 +43,34 @@ const ANTI_FOUC = `  <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -186,7 +186,7 @@ function nav(activeTrack, depth) {
             <span class="font-bold text-lg hidden sm:inline">${COURSE.name}</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
 ${links}
@@ -202,7 +202,7 @@ ${THEME_SVGS}
 function footer() {
   return `  <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>${COURSE.name} - ${COURSE.year} | <a href="https://inema.club" target="_blank" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a></p>
+      <p>${COURSE.name} - ${COURSE.year} | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p>
     </div>
   </footer>`;
 }
@@ -238,7 +238,7 @@ function scripts(depth) {
   </script>
   <script src="${learn}"></script>
   <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>`;
 }
 
@@ -250,7 +250,7 @@ function shell({ title, depth, activeTrack, accents, body, extraScript = '' }) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="${COURSE.id}">
+  <meta name="ARCKHÉ-course" content="${COURSE.id}">
   <title>${title} | ${COURSE.name}</title>
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
@@ -265,7 +265,7 @@ ${ANTI_FOUC}
   <link rel="stylesheet" href="${cssLink}">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-inema-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   ${JSON.stringify(MANIFEST)}
   </script>
 
@@ -287,10 +287,10 @@ ${extraScript}
 }
 
 // ---------- Helpers de profundidade (T1/T3) ----------
-// "Indo mais fundo" — divulgacao progressiva
+// "Indo mais fundo" â€” divulgacao progressiva
 function details(acc, summary, html) {
   return `      <details class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6 group">
-        <summary class="cursor-pointer font-semibold text-${acc}-400 flex items-center gap-2 list-none"><span class="transition-transform group-open:rotate-90">▸</span> ${summary}</summary>
+        <summary class="cursor-pointer font-semibold text-${acc}-400 flex items-center gap-2 list-none"><span class="transition-transform group-open:rotate-90">â–¸</span> ${summary}</summary>
         <div class="mt-4 text-neutral-300 text-sm space-y-3">${html}</div>
       </details>`;
 }
@@ -306,24 +306,24 @@ function compareTable(acc, headers, rows) {
 // Exemplo trabalhado (hook desmontado nas 3 camadas)
 function worked(acc, titulo, falada, visual, texto, nota) {
   return `      <div class="bg-dark-800 rounded-xl border border-${acc}-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-${acc}-900/20 border-b border-${acc}-500/30"><span class="text-${acc}-400 font-semibold text-sm">🔬 ${titulo}</span></div>
+        <div class="px-5 py-3 bg-${acc}-900/20 border-b border-${acc}-500/30"><span class="text-${acc}-400 font-semibold text-sm">ðŸ”¬ ${titulo}</span></div>
         <div class="p-5 space-y-2 font-mono text-sm">
-          <p class="text-neutral-200"><span class="text-${acc}-400">💬 Falada:</span> ${falada}</p>
-          <p class="text-neutral-200"><span class="text-sky-400">🎬 Visual:</span> ${visual}</p>
-          <p class="text-neutral-200"><span class="text-primary">🔤 Texto:</span> ${texto}</p>
+          <p class="text-neutral-200"><span class="text-${acc}-400">ðŸ’¬ Falada:</span> ${falada}</p>
+          <p class="text-neutral-200"><span class="text-sky-400">ðŸŽ¬ Visual:</span> ${visual}</p>
+          <p class="text-neutral-200"><span class="text-primary">ðŸ”¤ Texto:</span> ${texto}</p>
         </div>
         ${nota?`<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-400 text-sm">${nota}</div>`:''}</div>`;
 }
 // Checagem leve (quiz nao-bloqueante). options: array de strings; correct: indice; explain: array paralelo
 function quiz({ id, pergunta, options }) {
-  const opts = options.map((o,i)=>`          <button type="button" data-inema-check-option="${i}" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">${o.t}</button>`).join('\n');
-  return `      <div data-inema-check="${id}" class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
-        <p class="font-medium mb-1 flex items-center gap-2"><span aria-hidden="true">🧩</span> Checagem rápida <span class="text-xs text-neutral-500 font-normal">(opcional, não trava o avanço)</span></p>
+  const opts = options.map((o,i)=>`          <button type="button" data-ARCKHÉ-check-option="${i}" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">${o.t}</button>`).join('\n');
+  return `      <div data-ARCKHÉ-check="${id}" class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6">
+        <p class="font-medium mb-1 flex items-center gap-2"><span aria-hidden="true">ðŸ§©</span> Checagem rÃ¡pida <span class="text-xs text-neutral-500 font-normal">(opcional, nÃ£o trava o avanÃ§o)</span></p>
         <p class="text-neutral-300 text-sm mb-4">${pergunta}</p>
-        <div class="inema-check-options space-y-2">
+        <div class="ARCKHÉ-check-options space-y-2">
 ${opts}
         </div>
-        <div data-inema-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>`;
 }
 // Gera o script de registro das checagens da pagina (vai em extraScript do shell)
@@ -331,11 +331,11 @@ function checkScript(checks) {
   if (!checks.length) return '';
   const body = checks.map(c => {
     const explain = JSON.stringify(c.options.reduce((a,o,i)=>{a[i]=o.e;return a;},{}));
-    return `      INEMA.registerCheck(${JSON.stringify(c.id)}, { answer: ${c.options.findIndex(o=>o.correct)}, explain: ${explain} });`;
+    return `      ARCKHÉ.registerCheck(${JSON.stringify(c.id)}, { answer: ${c.options.findIndex(o=>o.correct)}, explain: ${explain} });`;
   }).join('\n');
   return `  <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && INEMA.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 ${body}
       }
     });
@@ -345,16 +345,16 @@ ${body}
 // ---------- Helpers de conteudo ----------
 function readToggle(acc) {
   return `      <div class="flex justify-start mt-6">
-        <button type="button" data-inema-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-${acc}-500/20 border border-${acc}-500/30 text-${acc}-400 hover:bg-${acc}-500/30 transition-colors">
-          <span class="inema-read-icon" aria-hidden="true">○</span>
-          <span class="inema-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-${acc}-500/20 border border-${acc}-500/30 text-${acc}-400 hover:bg-${acc}-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">â—‹</span>
+          <span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>`;
 }
 
 // Secao de modulo (pagina de conteudo)
 function section({ n, mod, acc, title, inner }) {
-  return `    <section id="topico-${n}" data-inema-topic="modulo-${mod}#topico-${n}" class="mb-16 scroll-mt-20">
+  return `    <section id="topico-${n}" data-ARCKHÉ-topic="modulo-${mod}#topico-${n}" class="mb-16 scroll-mt-20">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-${acc}-500/20 text-${acc}-400 font-bold text-xl">${n}</span>
         <h2 class="text-2xl font-bold">${title}</h2>
@@ -381,7 +381,7 @@ function accordion({ acc, n, emoji, title, sub, oque, porque, conceitos }) {
           </button>
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-${acc}-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">${oque}</p></div>
+              <div><span class="text-${acc}-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">${oque}</p></div>
               <div><span class="text-${acc}-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">${porque}</p></div>
               <div><span class="text-${acc}-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">${conceitos}</p></div>
             </div>
@@ -450,7 +450,7 @@ function moduleHeader({ acc, mod, emoji, title, desc, stats }) {
         </div>`).join('\n');
   return `  <header class="bg-gradient-to-br from-${acc}-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-${acc}-500/20 text-${acc}-400 text-xs font-semibold rounded-full mb-4">MÓDULO ${mod.replace('-', '.')}</span>
+      <span class="inline-block px-3 py-1 bg-${acc}-500/20 text-${acc}-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO ${mod.replace('-', '.')}</span>
       <h1 class="text-3xl sm:text-4xl font-bold mb-4">${emoji} ${title}</h1>
       <p class="text-lg text-neutral-400 max-w-3xl">${desc}</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
@@ -461,29 +461,29 @@ ${cells}
 }
 
 function breadcrumb({ acc, trilhaLabel, mod }) {
-  return `  <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4" aria-label="Trilha de navegação">
+  return `  <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4" aria-label="Trilha de navegaÃ§Ã£o">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-${acc}-400">Início</a><span>/</span>
+      <a href="../../index.html" class="hover:text-${acc}-400">InÃ­cio</a><span>/</span>
       <a href="index.html" class="hover:text-${acc}-400">${trilhaLabel}</a><span>/</span>
-      <span class="text-${acc}-400">Módulo ${mod.replace('-', '.')}</span>
+      <span class="text-${acc}-400">MÃ³dulo ${mod.replace('-', '.')}</span>
     </div>
   </nav>`;
 }
 
 // Resumo do modulo
 function moduleSummary({ acc, points, nextLabel, nextHref }) {
-  const lis = points.map(p => `        <div class="flex items-start space-x-3"><span class="text-${acc}-400 mt-1">✓</span><div>${p}</div></div>`).join('\n');
+  const lis = points.map(p => `        <div class="flex items-start space-x-3"><span class="text-${acc}-400 mt-1">âœ“</span><div>${p}</div></div>`).join('\n');
   const next = nextHref
-    ? `        <a href="${nextHref}" class="flex-1 text-center px-6 py-3 bg-${acc}-600 text-white rounded-lg font-semibold hover:bg-${acc}-500 transition-colors">${nextLabel} →</a>`
-    : `        <a href="../trilha3/index.html" class="flex-1 text-center px-6 py-3 bg-${acc}-600 text-white rounded-lg font-semibold hover:bg-${acc}-500 transition-colors">${nextLabel} →</a>`;
+    ? `        <a href="${nextHref}" class="flex-1 text-center px-6 py-3 bg-${acc}-600 text-white rounded-lg font-semibold hover:bg-${acc}-500 transition-colors">${nextLabel} â†’</a>`
+    : `        <a href="../trilha3/index.html" class="flex-1 text-center px-6 py-3 bg-${acc}-600 text-white rounded-lg font-semibold hover:bg-${acc}-500 transition-colors">${nextLabel} â†’</a>`;
   return `    <section class="mb-12">
       <div class="bg-gradient-to-br from-${acc}-900/40 via-dark-800 to-dark-800 rounded-xl border border-${acc}-500/30 p-8">
-        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Resumo do módulo</h2>
+        <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
         <div class="space-y-4 mb-8">
 ${lis}
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Voltar para a trilha</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">â† Voltar para a trilha</a>
 ${next}
         </div>
       </div>

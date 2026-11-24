@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Gera 1 imagem por hook via inemaimg (flux2-klein) e comprime PNG->WebP com ffmpeg.
+/* Gera 1 imagem por hook via ARCKHÉimg (flux2-klein) e comprime PNG->WebP com ffmpeg.
    Saida: curso/trilha2/img/<slug>/hook-NN.webp  (referenciada pelos modulos de nicho). */
 const http = require('http');
 const fs = require('fs');
@@ -13,13 +13,13 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, '_src/hooks.json'), 'utf
 const LOG = path.join(ROOT, '_src/gen-images.log');
 function log(m){ const line = `[${new Date().toISOString()}] ${m}\n`; fs.appendFileSync(LOG, line); process.stdout.write(line); }
 
-// Sabor visual por nicho (mantem cinematografico dark premium, acento azul/ciano)
+// Sabor visual por nicho (mantem cARCKHÉtografico dark premium, acento azul/ciano)
 const FLAVOR = {
   ai: 'futuristic technology, holographic interface, sci-fi, electric blue and cyan neon glow',
   finance: 'luxury finance, money, stock charts, gold and deep blue, premium business',
   health: 'fitness and health, gym, athletic body, dynamic energy, cyan rim light',
   selfimprovement: 'productivity, minimalist desk, focus and discipline, clean modern, blue accent',
-  travel: 'travel and adventure, cinematic landscape, wanderlust, dramatic sky'
+  travel: 'travel and adventure, cARCKHÉtic landscape, wanderlust, dramatic sky'
 };
 
 function genImage(prompt, seed){
@@ -40,7 +40,7 @@ function genImage(prompt, seed){
 
 (async () => {
   let done=0, fail=0; const total = data.niches.reduce((a,n)=>a+n.hooks.length,0);
-  log(`INICIO — ${total} imagens`);
+  log(`INICIO â€” ${total} imagens`);
   for (const niche of data.niches){
     const dir = path.join(OUTBASE, niche.slug);
     fs.mkdirSync(dir, { recursive:true });
@@ -49,7 +49,7 @@ function genImage(prompt, seed){
       const nn = String(h.n).padStart(2,'0');
       const out = path.join(dir, `hook-${nn}.webp`);
       if (fs.existsSync(out) && fs.statSync(out).size > 2000){ done++; continue; } // resume
-      const prompt = `cinematic dark premium thumbnail, ${h.visual} ${flavor}, dramatic moody lighting, deep navy-black background, high contrast, shallow depth of field, photographic realism, volumetric glow, 8k, no text, no watermark, no caption`;
+      const prompt = `cARCKHÉtic dark premium thumbnail, ${h.visual} ${flavor}, dramatic moody lighting, deep navy-black background, high contrast, shallow depth of field, photographic realism, volumetric glow, 8k, no text, no watermark, no caption`;
       const seed = (data.niches.indexOf(niche)+1)*1000 + h.n;
       const tmp = path.join(os.tmpdir(), `vh_${niche.id}_${nn}.png`);
       try {
@@ -61,5 +61,5 @@ function genImage(prompt, seed){
       } catch(e){ fail++; log(`FALHA ${niche.slug}/hook-${nn}: ${e.message}`); }
     }
   }
-  log(`FIM — ok=${done} fail=${fail}`);
+  log(`FIM â€” ok=${done} fail=${fail}`);
 })();
