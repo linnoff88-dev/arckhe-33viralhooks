@@ -4,41 +4,41 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHÉ-course"/>
+<meta content="viralhooks" name="ARCKHê-course"/>
 <title>Ruta 3: Avanzado | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -60,8 +60,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fÃ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TÃ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanÃ§as & NegÃ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaÃºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanÃ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -125,24 +125,24 @@
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸª</span>
+<span class="text-2xl">ê°Å¸ÂªÂ</span>
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
-<span class="sm:hidden">T2</span><span class="hidden sm:inline">TÃ©cnicas</span>
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">TêÂ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html">
 <span class="sm:hidden">T3</span><span class="hidden sm:inline">Avanzado</span>
@@ -162,12 +162,12 @@
 <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">TRILHA 3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ› ï¸ Avanzado</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Deja de copiar y empieza a producir: prompts listos para copiar y ejecutar, y una skill ("Hook Machine") que genera hooks, imÃ¡genes y un banco en tu nicho â€” con el ciclo de publicar y medir.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âºÂ ê¯Â¸Â Avanzado</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Deja de copiar y empieza a producir: prompts listos para copiar y ejecutar, y una skill ("Hook Machine") que genera hooks, imêÂ¡genes y un banco en tu nicho ê¢â¬â con el ciclo de publicar y medir.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">2</div>
-<div class="text-xs text-neutral-400">MÃ³dulos</div>
+<div class="text-xs text-neutral-400">MêÂ³dulos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">12</div>
@@ -175,7 +175,7 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">~1h</div>
-<div class="text-xs text-neutral-400">DuraciÃ³n</div>
+<div class="text-xs text-neutral-400">DuraciêÂ³n</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-purple-400">Avanzado</div>
@@ -195,7 +195,7 @@
 <rect fill="url(#t3hero-grid)" height="180" width="800" x="0" y="0"></rect>
 <rect fill="#1a1230" height="70" rx="12" stroke="#c084fc" stroke-width="1.8" width="150" x="20" y="70"></rect><text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="95" y="100">Prompts</text><text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="95" y="119">copy-run</text><path class="wf-a" d="M170,105 L223.33333333333334,105" fill="none" marker-end="url(#t3hero-ah)" stroke="#38bdf8" stroke-width="2"></path>
 <rect fill="#1a1230" height="70" rx="12" stroke="#c084fc" stroke-width="1.8" width="150" x="223.33333333333334" y="70"></rect><text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="298.33333333333337" y="100">Skill</text><text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="298.33333333333337" y="119">hook-machine</text><path class="wf-a" d="M373.33333333333337,105 L426.6666666666667,105" fill="none" marker-end="url(#t3hero-ah)" stroke="#38bdf8" stroke-width="2"></path>
-<rect fill="#1a1230" height="70" rx="12" stroke="#c084fc" stroke-width="1.8" width="150" x="426.6666666666667" y="70"></rect><text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="501.6666666666667" y="100">Lote</text><text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="501.6666666666667" y="119">hooks + imÃ¡genes</text><path class="wf-a" d="M576.6666666666667,105 L630.0000000000001,105" fill="none" marker-end="url(#t3hero-ah)" stroke="#38bdf8" stroke-width="2"></path>
+<rect fill="#1a1230" height="70" rx="12" stroke="#c084fc" stroke-width="1.8" width="150" x="426.6666666666667" y="70"></rect><text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="501.6666666666667" y="100">Lote</text><text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="501.6666666666667" y="119">hooks + imêÂ¡genes</text><path class="wf-a" d="M576.6666666666667,105 L630.0000000000001,105" fill="none" marker-end="url(#t3hero-ah)" stroke="#38bdf8" stroke-width="2"></path>
 <rect fill="#1a1230" height="70" rx="12" stroke="#c084fc" stroke-width="1.8" width="150" x="630" y="70"></rect><text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="705" y="100">Banco</text><text fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="705" y="119">reutilizar y medir</text>
 </svg>
 </div>
@@ -204,12 +204,12 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-1">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.1</span><span class="text-xs text-neutral-500">~30 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">âŒ¨ï¸ Prompts para generar hooks</h3>
-<p class="text-xs text-neutral-400">4 prompts listos para copiar y ejecutar + rÃºbrica</p>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê¢ÅÂ¨ê¯Â¸Â Prompts para generar hooks</h3>
+<p class="text-xs text-neutral-400">4 prompts listos para copiar y ejecutar + rêÂºbrica</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-purple-500/30 p-5 transition-all" href="#modulo-3-2">
 <div class="flex items-center justify-between mb-2"><span class="text-purple-400 font-bold text-sm">3.2</span><span class="text-xs text-neutral-500">~30 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">âš™ï¸ Tu Hook Machine</h3>
+<h3 class="font-semibold mb-1 group-hover:text-purple-400 transition-colors">ê¢Å¡â¢ê¯Â¸Â Tu Hook Machine</h3>
 <p class="text-xs text-neutral-400">Skill + pipeline + medir</p>
 </a>
 </div>
@@ -221,48 +221,48 @@
 <span class="text-purple-400 font-bold">3.1</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">âŒ¨ï¸ Prompts para generar hooks</h3>
-<p class="text-neutral-400 text-sm">4 prompts listos para copiar y ejecutar + rÃºbrica.</p>
+<h3 class="text-2xl font-bold mb-2">ê¢ÅÂ¨ê¯Â¸Â Prompts para generar hooks</h3>
+<p class="text-neutral-400 text-sm">4 prompts listos para copiar y ejecutar + rêÂºbrica.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ¤–</span>
-<div><span class="font-medium">Por quÃ© generar con IA</span><span class="text-neutral-500 text-sm ml-2">- la regla de oro: tÃº editas</span></div>
+<span class="text-lg">ê°Å¸Â¤â</span>
+<div><span class="font-medium">Por quêÂ© generar con IA</span><span class="text-neutral-500 text-sm ml-2">- la regla de oro: têÂº editas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Por quÃ© generar con IA" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">la regla de oro: tÃº editas.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Por quêÂ© generar con IA" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">la regla de oro: têÂº editas.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">1ï¸âƒ£</span>
-<div><span class="font-medium">Prompt: generador de hooks</span><span class="text-neutral-500 text-sm ml-2">- 20 hooks en la fÃ³rmula</span></div>
+<span class="text-lg">1ê¯Â¸Âê¢ÆÂ£</span>
+<div><span class="font-medium">Prompt: generador de hooks</span><span class="text-neutral-500 text-sm ml-2">- 20 hooks en la fêÂ³rmula</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: generador de hooks" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">20 hooks en la fÃ³rmula.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: generador de hooks" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">20 hooks en la fêÂ³rmula.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">2ï¸âƒ£</span>
+<span class="text-lg">2ê¯Â¸Âê¢ÆÂ£</span>
 <div><span class="font-medium">Prompt: las 3 capas</span><span class="text-neutral-500 text-sm ml-2">- de una frase al paquete</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: las 3 capas" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: las 3 capas" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">de una frase al paquete.</p></div>
 </div>
 </div>
@@ -270,13 +270,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">3ï¸âƒ£</span>
+<span class="text-lg">3ê¯Â¸Âê¢ÆÂ£</span>
 <div><span class="font-medium">Prompt: imagen del visual</span><span class="text-neutral-500 text-sm ml-2">- prompt listo para el generador</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: imagen del visual" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: imagen del visual" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">prompt listo para el generador.</p></div>
 </div>
 </div>
@@ -284,13 +284,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">4ï¸âƒ£</span>
+<span class="text-lg">4ê¯Â¸Âê¢ÆÂ£</span>
 <div><span class="font-medium">Prompt: lote en CSV</span><span class="text-neutral-500 text-sm ml-2">- 33 hooks de un nicho</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: lote en CSV" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Prompt: lote en CSV" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">33 hooks de un nicho.</p></div>
 </div>
 </div>
@@ -298,14 +298,14 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ§®</span>
-<div><span class="font-medium">Filtrar e iterar</span><span class="text-neutral-500 text-sm ml-2">- la rÃºbrica de 5 puntos</span></div>
+<span class="text-lg">ê°Å¸Â§Â®</span>
+<div><span class="font-medium">Filtrar e iterar</span><span class="text-neutral-500 text-sm ml-2">- la rêÂºbrica de 5 puntos</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Filtrar e iterar" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">la rÃºbrica de 5 puntos.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Filtrar e iterar" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">la rêÂºbrica de 5 puntos.</p></div>
 </div>
 </div>
 </div>
@@ -321,34 +321,34 @@
 <span class="text-purple-400 font-bold">3.2</span>
 <span class="text-xs text-neutral-500">~30 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">âš™ï¸ Tu Hook Machine</h3>
+<h3 class="text-2xl font-bold mb-2">ê¢Å¡â¢ê¯Â¸Â Tu Hook Machine</h3>
 <p class="text-neutral-400 text-sm">Skill + pipeline + medir.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ­</span>
-<div><span class="font-medium">De prompt a sistema</span><span class="text-neutral-500 text-sm ml-2">- quÃ© es una skill</span></div>
+<span class="text-lg">ê°Å¸ÂÂ­</span>
+<div><span class="font-medium">De prompt a sistema</span><span class="text-neutral-500 text-sm ml-2">- quêÂ© es una skill</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "De prompt a sistema" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">quÃ© es una skill.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "De prompt a sistema" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">quêÂ© es una skill.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ§©</span>
-<div><span class="font-medium">AnatomÃ­a de SKILL.md</span><span class="text-neutral-500 text-sm ml-2">- name, description, cuerpo</span></div>
+<span class="text-lg">ê°Å¸Â§Â©</span>
+<div><span class="font-medium">AnatomêÂ­a de SKILL.md</span><span class="text-neutral-500 text-sm ml-2">- name, description, cuerpo</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "AnatomÃ­a de SKILL.md" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "AnatomêÂ­a de SKILL.md" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">name, description, cuerpo.</p></div>
 </div>
 </div>
@@ -356,27 +356,27 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ“‹</span>
+<span class="text-lg">ê°Å¸ââ¹</span>
 <div><span class="font-medium">SKILL.md lista</span><span class="text-neutral-500 text-sm ml-2">- copia y usa</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "SKILL.md lista" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
-<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">copia y Ãºsalo.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "SKILL.md lista" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">copia y êÂºsalo.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”</span>
+<span class="text-lg">ê°Å¸âÂ</span>
 <div><span class="font-medium">Pipeline por lotes</span><span class="text-neutral-500 text-sm ml-2">- del nicho al paquete</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Pipeline en lote" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Pipeline en lote" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">del nicho al paquete.</p></div>
 </div>
 </div>
@@ -384,13 +384,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ—„ï¸</span>
+<span class="text-lg">ê°Å¸ââê¯Â¸Â</span>
 <div><span class="font-medium">Banco de hooks</span><span class="text-neutral-500 text-sm ml-2">- reutilizar, etiquetar, versionar</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Banco de hooks" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Banco de hooks" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">reutilizar, etiquetar, versionar.</p></div>
 </div>
 </div>
@@ -398,13 +398,13 @@
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-purple-500/20 text-purple-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ“ˆ</span>
+<span class="text-lg">ê°Å¸âË</span>
 <div><span class="font-medium">Publicar y medir</span><span class="text-neutral-500 text-sm ml-2">- el ciclo de mejora</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-purple-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El tema "Publicar y medir" ofrece un recurso prÃ¡ctico listo para usar (prompt, skill o script).</p></div>
-<div><span class="text-purple-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciÃ³n real, a escala.</p></div>
+<div><span class="text-purple-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El tema "Publicar y medir" ofrece un recurso prêÂ¡ctico listo para usar (prompt, skill o script).</p></div>
+<div><span class="text-purple-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Es lo que transforma el conocimiento de las Rutas 1 y 2 en producciêÂ³n real, a escala.</p></div>
 <div><span class="text-purple-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">el ciclo de mejora.</p></div>
 </div>
 </div>
@@ -420,7 +420,7 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.1</span><span class="font-semibold">Prompts para generar hooks</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-1.html" title="Prompts para generar hooks"></iframe>
 </div>
@@ -429,14 +429,14 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-purple-400 font-bold">3.2</span><span class="font-semibold">Tu Hook Machine</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-3-2.html" title="Tu Hook Machine"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
 </div>
 </footer>
 <script>
@@ -468,7 +468,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

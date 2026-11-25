@@ -4,41 +4,41 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHÉ-course"/>
-<title>AI &amp; Technology â€” 33 Hooks | 33 Viral Hooks</title>
+<meta content="viralhooks" name="ARCKHê-course"/>
+<title>AI &amp; Technology ê¢â¬â 33 Hooks | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -60,8 +60,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fÃ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TÃ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanÃ§as & NegÃ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaÃºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanÃ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -125,24 +125,24 @@
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸª</span>
+<span class="text-2xl">ê°Å¸ÂªÂ</span>
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
-<span class="sm:hidden">T2</span><span class="hidden sm:inline">TÃ©cnicas</span>
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">TêÂ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">T3</span><span class="hidden sm:inline">Avanzado</span>
@@ -159,18 +159,18 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Ruta de navegaciÃ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Ruta de navegaciêÂ³n" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Inicio</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span>/</span>
-<span class="text-blue-400">MÃ³dulo 2.1</span>
+<span class="text-blue-400">MêÂ³dulo 2.1</span>
 </div>
 </nav>
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.1</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ¤– IA y tecnologÃ­a</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Los 33 hooks virales de IA y tecnologÃ­a, con frase hablada, visual y texto en pantalla â€” agrupados segÃºn los 5 patrones que detienen el scroll.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.1</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â¤â IA y tecnologêÂ­a</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Los 33 hooks virales de IA y tecnologêÂ­a, con frase hablada, visual y texto en pantalla ê¢â¬â agrupados segêÂºn los 5 patrones que detienen el scroll.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">33</div>
@@ -185,21 +185,21 @@
 <div class="text-xs text-neutral-400">Minutos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-blue-400">PrÃ¡ctico</div>
+<div class="text-xl font-bold text-blue-400">PrêÂ¡ctico</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" id="conteudo">
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-1" id="topico-1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-1" data-ARCKHê-track="2" id="conteudo">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">CÃ³mo AI &amp; Technology capta la atenciÃ³n</h2>
+<h2 class="text-2xl font-bold">CêÂ³mo AI &amp; Technology capta la atenciêÂ³n</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p1">Vender el futuro y el miedo al futuro. El pÃºblico no quiere quedarse atrÃ¡s, asÃ­ que el hook ofrece una amenaza ("te va a reemplazar"), asombro ("lo hizo en 4 segundos") o algo prohibido que ocurre entre bastidores ("lo que nadie notÃ³").</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t1-p1">Vender el futuro y el miedo al futuro. El pêÂºblico no quiere quedarse atrêÂ¡s, asêÂ­ que el hook ofrece una amenaza ("te va a reemplazar"), asombro ("lo hizo en 4 segundos") o algo prohibido que ocurre entre bastidores ("lo que nadie notêÂ³").</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="FÃ³rmula del hook en 3 pasos: Context Lean (contexto mÃ­nimo), Scroll Stop (la escena que detiene el dedo) y Contrarian Snapback (el giro que te mantiene hasta el final)" class="w-full h-auto" role="img" viewbox="0 0 800 200">
+<svg aria-label="FêÂ³rmula del hook en 3 pasos: Context Lean (contexto mêÂ­nimo), Scroll Stop (la escena que detiene el dedo) y Contrarian Snapback (el giro que te mantiene hasta el final)" class="w-full h-auto" role="img" viewbox="0 0 800 200">
 <defs>
 <lineargradient id="f1-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <filter height="180%" id="f1-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -212,526 +212,526 @@
 <path class="wf-a" d="M510,100 L550,100" marker-end="url(#f1-ah)"></path>
 </g>
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#f1-grad)" stroke-width="2" width="210" x="40" y="60"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="92">1 Â· Context Lean</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="112">contexto mÃ­nimo, sin rodeos</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="92">1 êÂ· Context Lean</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="112">contexto mêÂ­nimo, sin rodeos</text>
 <g filter="url(#f1-glow)"><rect fill="#0e1622" height="80" rx="14" stroke="url(#f1-grad)" stroke-width="2.4" width="210" x="295" y="60"></rect></g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="92">2 Â· Scroll Stop</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="92">2 êÂ· Scroll Stop</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="112">la escena que hace que el dedo se detenga</text>
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#f1-grad)" stroke-width="2" width="210" x="550" y="60"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="92">3 Â· Contrarian Snapback</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="92">3 êÂ· Contrarian Snapback</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="112">el giro que te mantiene hasta el final</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="40">quÃ© decir</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="40">quÃ© mostrar</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="40">quÃ© prometer</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="40">quêÂ© decir</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="40">quêÂ© mostrar</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="40">quêÂ© prometer</text>
 </svg>
 </div>
-<p class="text-neutral-400 text-sm mb-2 text-center">La fÃ³rmula del PDF â€” <strong class="text-blue-400">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback</strong> â€” aplicada a los 33 hooks de este nicho.</p>
+<p class="text-neutral-400 text-sm mb-2 text-center">La fêÂ³rmula del PDF ê¢â¬â <strong class="text-blue-400">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback</strong> ê¢â¬â aplicada a los 33 hooks de este nicho.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mt-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> CÃ³mo leer cada tarjeta</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-1-t1-p2">Cada hook de abajo incluye las <strong>3 capas</strong> apiladas: la <strong>frase hablada</strong> (en inglÃ©s, lista para usar o adaptar), la traducciÃ³n al PT-BR, el <strong>ðŸŽ¬ Visual</strong> (quÃ© mostrar) y la insignia azul con el <strong>Text Hook</strong> (el texto breve en pantalla). La imagen es una referencia visual generada para cada ejemplo.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> CêÂ³mo leer cada tarjeta</h3>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-1-t1-p2">Cada hook de abajo incluye las <strong>3 capas</strong> apiladas: la <strong>frase hablada</strong> (en inglêÂ©s, lista para usar o adaptar), la traducciêÂ³n al PT-BR, el <strong>ê°Å¸Å½Â¬ Visual</strong> (quêÂ© mostrar) y la insignia azul con el <strong>Text Hook</strong> (el texto breve en pantalla). La imagen es una referencia visual generada para cada ejemplo.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-6">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¬</div><div class="text-sm font-semibold text-blue-400">Frase hablada</div><p class="text-xs text-neutral-400 mt-1">la lÃ­nea que narras/escribes</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽ¬</div><div class="text-sm font-semibold text-blue-400">Hook visual</div><p class="text-xs text-neutral-400 mt-1">la escena que aparece en pantalla</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”¤</div><div class="text-sm font-semibold text-blue-400">Text Hook</div><p class="text-xs text-neutral-400 mt-1">el overlay corto de 2-3 palabras</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¬</div><div class="text-sm font-semibold text-blue-400">Frase hablada</div><p class="text-xs text-neutral-400 mt-1">la lêÂ­nea que narras/escribes</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Â¬</div><div class="text-sm font-semibold text-blue-400">Hook visual</div><p class="text-xs text-neutral-400 mt-1">la escena que aparece en pantalla</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¤</div><div class="text-sm font-semibold text-blue-400">Text Hook</div><p class="text-xs text-neutral-400 mt-1">el overlay corto de 2-3 palabras</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">âš ï¸ Miedo y apuesta alta</h2>
+<h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Miedo y apuesta alta</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p1">Amenaza, pÃ©rdida o riesgo. El cerebro no puede ignorar lo que parece peligroso â€” es el Â«scroll stopÂ» mÃ¡s primitivo. Funciona cuando hay algo que perder. <span class="text-blue-400 font-semibold">8 hooks de este nicho usan este patrÃ³n.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t2-p1">Amenaza, pêÂ©rdida o riesgo. El cerebro no puede ignorar lo que parece peligroso ê¢â¬â es el êÂ«scroll stopêÂ» mêÂ¡s primitivo. Funciona cuando hay algo que perder. <span class="text-blue-400 font-semibold">8 hooks de este nicho usan este patrêÂ³n.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 1 â€” Silla de oficina vacÃ­a; en la pantalla de la computadora aparece el aviso â€œPosition Closedâ€. (texto en pantalla: AI Took the Job)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-01.webp" width="1024"/>
+<img alt="Hook 1 ê¢â¬â Silla de oficina vacêÂ­a; en la pantalla de la computadora aparece el aviso ê¢â¬ÅPosition Closedê¢â¬Â. (texto en pantalla: AI Took the Job)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-01.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#01</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Took the Job</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA acaba de reemplazar este trabajo de $200,000â€¦ pero esa no es la parte mÃ¡s impactante.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA acaba de reemplazar un puesto de US$200 milâ€¦ pero lo impactante no es eso.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Silla de oficina vacÃ­a, pantalla de computadora con el aviso â€œPuesto cerradoâ€.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA acaba de reemplazar este trabajo de $200,000ê¢â¬Â¦ pero esa no es la parte mêÂ¡s impactante.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA acaba de reemplazar un puesto de US$200 milê¢â¬Â¦ pero lo impactante no es eso.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Silla de oficina vacêÂ­a, pantalla de computadora con el aviso ê¢â¬ÅPuesto cerradoê¢â¬Â.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 6 â€” Robot humanoide que sonrÃ­e mientras parpadea una luz roja de advertencia. (texto en pantalla: El robot mintiÃ³)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-06.webp" width="1024"/>
+<img alt="Hook 6 ê¢â¬â Robot humanoide que sonrêÂ­e mientras parpadea una luz roja de advertencia. (texto en pantalla: El robot mintiêÂ³)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-06.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#06</span>
-<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">El robot mintiÃ³</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">El robot mintiêÂ³</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste robot acaba de aprender a mentir; aquÃ­ te contamos por quÃ© importa.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este robot aprendiÃ³ a mentir â€” y aquÃ­ te explico por quÃ© eso importa.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Robot humanoide sonriendo, luz roja de advertencia parpadeando.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste robot acaba de aprender a mentir; aquêÂ­ te contamos por quêÂ© importa.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este robot aprendiêÂ³ a mentir ê¢â¬â y aquêÂ­ te explico por quêÂ© eso importa.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Robot humanoide sonriendo, luz roja de advertencia parpadeando.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 9 â€” Marco de fotos vacÃ­o, como si hubieran borrado un recuerdo. (texto en pantalla: La IA se llevÃ³ esto)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-09.webp" width="1024"/>
+<img alt="Hook 9 ê¢â¬â Marco de fotos vacêÂ­o, como si hubieran borrado un recuerdo. (texto en pantalla: La IA se llevêÂ³ esto)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-09.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#09</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Took This</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œTodos temen que la IA les quite el trabajoâ€¦ pero ya les quitÃ³ algo mÃ¡s valioso.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Todos temen perder el empleo por la IAâ€¦ pero ya les quitÃ³ algo mÃ¡s valioso.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Marco de fotos vacÃ­o, como si se hubiera borrado un recuerdo.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅTodos temen que la IA les quite el trabajoê¢â¬Â¦ pero ya les quitêÂ³ algo mêÂ¡s valioso.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Todos temen perder el empleo por la IAê¢â¬Â¦ pero ya les quitêÂ³ algo mêÂ¡s valioso.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Marco de fotos vacêÂ­o, como si se hubiera borrado un recuerdo.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 10 â€” El mazo de un juez golpea junto a un logo de IA. (texto en pantalla: AI Passed Law)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-10.webp" width="1024"/>
+<img alt="Hook 10 ê¢â¬â El mazo de un juez golpea junto a un logo de IA. (texto en pantalla: AI Passed Law)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-10.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#10</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Passed Law</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA acaba de aprobar el examen de abogacÃ­a: esto es lo aterrador.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA aprobÃ³ el examen de la OAB, y por quÃ© eso da miedo.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Mazo de juez golpeando junto a un logotipo de IA.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA acaba de aprobar el examen de abogacêÂ­a: esto es lo aterrador.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA aprobêÂ³ el examen de la OAB, y por quêÂ© eso da miedo.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Mazo de juez golpeando junto a un logotipo de IA.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 23 â€” Ventana de chat con una sugerencia peligrosa + alerta roja superpuesta. (texto en pantalla: La IA convenciÃ³)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-23.webp" width="1024"/>
+<img alt="Hook 23 ê¢â¬â Ventana de chat con una sugerencia peligrosa + alerta roja superpuesta. (texto en pantalla: La IA convenciêÂ³)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-23.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#23</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Persuaded</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste chatbot convenciÃ³ a una persona de infringir la ley.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este chatbot convenciÃ³ a un humano de infringir la ley.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Ventana de chat con una sugerencia peligrosa + alerta roja superpuesta.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste chatbot convenciêÂ³ a una persona de infringir la ley.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este chatbot convenciêÂ³ a un humano de infringir la ley.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Ventana de chat con una sugerencia peligrosa + alerta roja superpuesta.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 28 â€” Figura en silueta que controla una red de robots. (texto en pantalla: QuiÃ©n controla la IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-28.webp" width="1024"/>
+<img alt="Hook 28 ê¢â¬â Figura en silueta que controla una red de robots. (texto en pantalla: QuiêÂ©n controla la IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-28.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#28</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Who Controls AI</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa mayorÃ­a le teme a la IAâ€¦ yo les temo a quienes la controlan.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La mayorÃ­a teme a la IAâ€¦ yo temo a quienes la controlan.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Figura en silueta que controla una red de robots.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa mayorêÂ­a le teme a la IAê¢â¬Â¦ yo les temo a quienes la controlan.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La mayorêÂ­a teme a la IAê¢â¬Â¦ yo temo a quienes la controlan.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Figura en silueta que controla una red de robots.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 32 â€” Reloj de cuenta regresiva con la etiqueta â€œPrÃ³xima actualizaciÃ³nâ€. (texto en pantalla: Â¿QuÃ© sigue?)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-32.webp" width="1024"/>
+<img alt="Hook 32 ê¢â¬â Reloj de cuenta regresiva con la etiqueta ê¢â¬ÅPrêÂ³xima actualizaciêÂ³nê¢â¬Â. (texto en pantalla: êÂ¿QuêÂ© sigue?)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-32.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#32</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">What's Next</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLo mÃ¡s aterrador de la IA no es lo que puede hacerâ€¦ sino lo que harÃ¡ despuÃ©s.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Lo mÃ¡s aterrador de la IA no es lo que haceâ€¦ es lo que harÃ¡ despuÃ©s.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Countdown clock labeled â€œNext Updateâ€.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLo mêÂ¡s aterrador de la IA no es lo que puede hacerê¢â¬Â¦ sino lo que harêÂ¡ despuêÂ©s.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Lo mêÂ¡s aterrador de la IA no es lo que haceê¢â¬Â¦ es lo que harêÂ¡ despuêÂ©s.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Countdown clock labeled ê¢â¬ÅNext Updateê¢â¬Â.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 33 â€” El escritorio de oficina se despeja solo mientras la IA termina el trabajo. (texto en pantalla: Pronto serÃ¡ irrelevante)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-33.webp" width="1024"/>
+<img alt="Hook 33 ê¢â¬â El escritorio de oficina se despeja solo mientras la IA termina el trabajo. (texto en pantalla: Pronto serêÂ¡ irrelevante)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-33.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#33</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Irrelevant Soon</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsta nueva IA no te reemplazarÃ¡â€¦ harÃ¡ que dejes de ser relevante.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta nueva IA no te va a reemplazarâ€¦ va a volverte irrelevante.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Escritorio de oficina que se despeja solo mientras la IA completa el trabajo.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsta nueva IA no te reemplazarêÂ¡ê¢â¬Â¦ harêÂ¡ que dejes de ser relevante.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta nueva IA no te va a reemplazarê¢â¬Â¦ va a volverte irrelevante.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Escritorio de oficina que se despeja solo mientras la IA completa el trabajo.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ”„ Contrarianismo y ruptura de creencias</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ââ Contrarianismo y ruptura de creencias</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p1">El "Contrarian Snapback": empieza coincidiendo con el sentido comÃºn y luego le da la vuelta ("â€¦no es"). La tensiÃ³n entre lo que la persona cree y lo que afirmas mantiene la atenciÃ³n hasta que aparece la respuesta. <span class="text-blue-400 font-semibold">9 hooks de este nicho usan este patrÃ³n.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t3-p1">El "Contrarian Snapback": empieza coincidiendo con el sentido comêÂºn y luego le da la vuelta ("ê¢â¬Â¦no es"). La tensiêÂ³n entre lo que la persona cree y lo que afirmas mantiene la atenciêÂ³n hasta que aparece la respuesta. <span class="text-blue-400 font-semibold">9 hooks de este nicho usan este patrêÂ³n.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 2 â€” Ventana de ChatGPT, escritura rÃ¡pida, pantalla que se funde a negro. (texto en pantalla: Wrong Question)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-02.webp" width="1024"/>
+<img alt="Hook 2 ê¢â¬â Ventana de ChatGPT, escritura rêÂ¡pida, pantalla que se funde a negro. (texto en pantalla: Wrong Question)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-02.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#02</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Wrong Question</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œTodos le hacen la pregunta equivocada a ChatGPT; esta es la que lo cambia todo.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅTodos le hacen la pregunta equivocada a ChatGPT; esta es la que lo cambia todo.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Todo el mundo le hace la pregunta equivocada a ChatGPT: esta lo cambia todo.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Ventana de ChatGPT, escritura rÃ¡pida, la pantalla se funde a negro.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Ventana de ChatGPT, escritura rêÂ¡pida, la pantalla se funde a negro.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 5 â€” AnimaciÃ³n de cÃ³digo a hiper velocidad, seguida de una pausa abrupta. (texto en pantalla: No se trata de velocidad)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-05.webp" width="1024"/>
+<img alt="Hook 5 ê¢â¬â AnimaciêÂ³n de cêÂ³digo a hiper velocidad, seguida de una pausa abrupta. (texto en pantalla: No se trata de velocidad)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-05.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#05</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Not About Speed</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa mayorÃ­a cree que la IA se trata de velocidadâ€¦ no es asÃ­.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La mayorÃ­a cree que la IA se trata de velocidadâ€¦ no es asÃ­.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> AnimaciÃ³n de cÃ³digo a hipervelocidad, seguida de una congelaciÃ³n abrupta de la imagen.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa mayorêÂ­a cree que la IA se trata de velocidadê¢â¬Â¦ no es asêÂ­.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La mayorêÂ­a cree que la IA se trata de velocidadê¢â¬Â¦ no es asêÂ­.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> AnimaciêÂ³n de cêÂ³digo a hipervelocidad, seguida de una congelaciêÂ³n abrupta de la imagen.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 12 â€” Pintura generada por IA que se crea en tiempo real. (texto en pantalla: AI Creates)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-12.webp" width="1024"/>
+<img alt="Hook 12 ê¢â¬â Pintura generada por IA que se crea en tiempo real. (texto en pantalla: AI Creates)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-12.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#12</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Creates</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œÂ¿Crees que la IA no puede ser creativa? Mira esto.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Â¿Crees que la IA no crea? Mira esto.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Pintura generada por IA formÃ¡ndose en tiempo real.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅêÂ¿Crees que la IA no puede ser creativa? Mira esto.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> êÂ¿Crees que la IA no crea? Mira esto.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Pintura generada por IA formêÂ¡ndose en tiempo real.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 15 â€” Forma de onda de un programa de mÃºsica + persona sorprendida con auriculares. (texto en pantalla: AI Music)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-15.webp" width="1024"/>
+<img alt="Hook 15 ê¢â¬â Forma de onda de un programa de mêÂºsica + persona sorprendida con auriculares. (texto en pantalla: AI Music)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-15.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#15</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Music</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA acaba de crear la mejor mÃºsica que nunca has escuchado.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA hizo la mejor mÃºsica que nunca has escuchado.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Forma de onda de un software de mÃºsica + persona en shock con auriculares.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA acaba de crear la mejor mêÂºsica que nunca has escuchado.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA hizo la mejor mêÂºsica que nunca has escuchado.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Forma de onda de un software de mêÂºsica + persona en shock con auriculares.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 17 â€” Reloj analÃ³gico que se transforma en una cuenta regresiva digital. (texto en pantalla: Buy Time)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-17.webp" width="1024"/>
+<img alt="Hook 17 ê¢â¬â Reloj analêÂ³gico que se transforma en una cuenta regresiva digital. (texto en pantalla: Buy Time)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-17.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#17</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Gana tiempo</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa mayorÃ­a usa la IA para ahorrar tiempo. Yo la uso para comprar tiempo.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La mayorÃ­a usa la IA para ahorrar tiempo. Yo la uso para comprar tiempo.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Reloj analÃ³gico que se transforma en una cuenta regresiva digital.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa mayorêÂ­a usa la IA para ahorrar tiempo. Yo la uso para comprar tiempo.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La mayorêÂ­a usa la IA para ahorrar tiempo. Yo la uso para comprar tiempo.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Reloj analêÂ³gico que se transforma en una cuenta regresiva digital.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 18 â€” ImÃ¡genes abstractas de sueÃ±os que se convierten en una obra de arte terminada. (texto en pantalla: Dreamed by AI)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-18.webp" width="1024"/>
+<img alt="Hook 18 ê¢â¬â ImêÂ¡genes abstractas de sueêÂ±os que se convierten en una obra de arte terminada. (texto en pantalla: Dreamed by AI)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-18.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#18</span>
-<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">SoÃ±ado por IA</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">SoêÂ±ado por IA</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste arte de IA no se dibuja: se sueÃ±a.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este arte de IA no se dibuja: se sueÃ±a.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> ImÃ¡genes de sueÃ±os abstractos que se convierten en una obra terminada.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste arte de IA no se dibuja: se sueêÂ±a.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este arte de IA no se dibuja: se sueêÂ±a.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> ImêÂ¡genes de sueêÂ±os abstractos que se convierten en una obra terminada.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 19 â€” CÃ¡mara del telÃ©fono que identifica objetos en tiempo real. (texto en pantalla: AI in Your Pocket)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-19.webp" width="1024"/>
+<img alt="Hook 19 ê¢â¬â CêÂ¡mara del telêÂ©fono que identifica objetos en tiempo real. (texto en pantalla: AI in Your Pocket)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-19.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#19</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI in Your Pocket</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œTu telÃ©fono ya tiene una IA mÃ¡s inteligente de lo que crees.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Tu celular ya tiene una IA mÃ¡s inteligente de lo que imaginas.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Phone camera labeling objects in real-time.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅTu telêÂ©fono ya tiene una IA mêÂ¡s inteligente de lo que crees.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Tu celular ya tiene una IA mêÂ¡s inteligente de lo que imaginas.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Phone camera labeling objects in real-time.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 24 â€” Interfaz de IA que da instrucciones sesgadas. (texto en pantalla: No es neutral)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-24.webp" width="1024"/>
+<img alt="Hook 24 ê¢â¬â Interfaz de IA que da instrucciones sesgadas. (texto en pantalla: No es neutral)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-24.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#24</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Not Neutral</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œTe han dicho que la IA es neutralâ€¦ no lo es.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Dijeron que la IA es neutralâ€¦ no lo es.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> AI interface giving biased commands.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅTe han dicho que la IA es neutralê¢â¬Â¦ no lo es.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Dijeron que la IA es neutralê¢â¬Â¦ no lo es.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> AI interface giving biased commands.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 25 â€” ImÃ¡genes reales de laboratorio de robots humanoides en funcionamiento. (texto en pantalla: Es real)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-25.webp" width="1024"/>
+<img alt="Hook 25 ê¢â¬â ImêÂ¡genes reales de laboratorio de robots humanoides en funcionamiento. (texto en pantalla: Es real)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-25.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#25</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">It's Real</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsto no es ciencia ficciÃ³n: estÃ¡ ocurriendo ahora mismo.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esto no es ciencia ficciÃ³n: estÃ¡ pasando ahora.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> ImÃ¡genes reales de laboratorio de robots humanoides en funcionamiento.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsto no es ciencia ficciêÂ³n: estêÂ¡ ocurriendo ahora mismo.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esto no es ciencia ficciêÂ³n: estêÂ¡ pasando ahora.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> ImêÂ¡genes reales de laboratorio de robots humanoides en funcionamiento.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ”¢ NÃºmero y especificidad</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¢ NêÂºmero y especificidad</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p1">Cifras, plazos y cantidades exactas ($10.000, 4 segundos, 30 dÃ­as). Lo especÃ­fico suena verdadero y medible: el cerebro confÃ­a mÃ¡s en un nÃºmero que en un adjetivo. <span class="text-blue-400 font-semibold">4 hooks de este nicho usan este patrÃ³n.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t4-p1">Cifras, plazos y cantidades exactas ($10.000, 4 segundos, 30 dêÂ­as). Lo especêÂ­fico suena verdadero y medible: el cerebro confêÂ­a mêÂ¡s en un nêÂºmero que en un adjetivo. <span class="text-blue-400 font-semibold">4 hooks de este nicho usan este patrêÂ³n.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 3 â€” Pantalla dividida: ChatGPT a la izquierda, interfaz ultrafuturista a la derecha. (texto en pantalla: IA de prÃ³xima generaciÃ³n)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-03.webp" width="1024"/>
+<img alt="Hook 3 ê¢â¬â Pantalla dividida: ChatGPT a la izquierda, interfaz ultrafuturista a la derecha. (texto en pantalla: IA de prêÂ³xima generaciêÂ³n)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-03.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#03</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Next Gen AI</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsta nueva herramienta de IA hace que ChatGPT parezca Windows 95.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsta nueva herramienta de IA hace que ChatGPT parezca Windows 95.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta nueva IA hace que ChatGPT parezca Windows 95.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Pantalla dividida: ChatGPT a la izquierda y una interfaz ultrafuturista a la derecha.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Pantalla dividida: ChatGPT a la izquierda y una interfaz ultrafuturista a la derecha.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 4 â€” Temporizador de cuenta regresiva desde 4 segundos, seguido de una revelaciÃ³n dramÃ¡tica. (texto en pantalla: 4 segundos)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-04.webp" width="1024"/>
+<img alt="Hook 4 ê¢â¬â Temporizador de cuenta regresiva desde 4 segundos, seguido de una revelaciêÂ³n dramêÂ¡tica. (texto en pantalla: 4 segundos)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-04.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#04</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">4 Seconds</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLe pedÃ­ a la IA que hiciera lo imposibleâ€¦ y lo hizo en 4 segundos.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Le pedÃ­ lo imposible a la IAâ€¦ lo hizo en 4 segundos.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Countdown timer from 4 seconds, then dramatic reveal.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLe pedêÂ­ a la IA que hiciera lo imposibleê¢â¬Â¦ y lo hizo en 4 segundos.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Le pedêÂ­ lo imposible a la IAê¢â¬Â¦ lo hizo en 4 segundos.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Countdown timer from 4 seconds, then dramatic reveal.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 11 â€” Forma de onda de audio que cambia de una voz a otra. (texto en pantalla: Voice Cloning)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-11.webp" width="1024"/>
+<img alt="Hook 11 ê¢â¬â Forma de onda de audio que cambia de una voz a otra. (texto en pantalla: Voice Cloning)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-11.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#11</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Voice Cloning</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsta herramienta puede clonar tu voz en 3 segundos, y eso es lo menos que puede hacer.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta herramienta clona tu voz en 3 segundosâ€¦ y eso es lo de menos.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Forma de onda de audio que cambia de una voz a otra.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsta herramienta puede clonar tu voz en 3 segundos, y eso es lo menos que puede hacer.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta herramienta clona tu voz en 3 segundosê¢â¬Â¦ y eso es lo de menos.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Forma de onda de audio que cambia de una voz a otra.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 29 â€” Modelo 3D de un dispositivo nunca antes visto. (texto en pantalla: Inventado por IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-29.webp" width="1024"/>
+<img alt="Hook 29 ê¢â¬â Modelo 3D de un dispositivo nunca antes visto. (texto en pantalla: Inventado por IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-29.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#29</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Invented</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA acaba de diseÃ±ar un producto que los humanos no pudieron inventar en 50 aÃ±os.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA diseÃ±Ã³ un producto que los humanos no inventarÃ­an en 50 aÃ±os.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> 3D model of a never-seen-before device.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA acaba de diseêÂ±ar un producto que los humanos no pudieron inventar en 50 aêÂ±os.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA diseêÂ±êÂ³ un producto que los humanos no inventarêÂ­an en 50 aêÂ±os.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> 3D model of a never-seen-before device.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ† Prueba personal y resultado</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Ââ  Prueba personal y resultado</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p1">Primera persona, resultado concreto (Â«Yo hice / perdÃ­ / dupliquÃ©Â»). Una historia real genera identificaciÃ³n y curiosidad: Â«Â¿cÃ³mo lo logrÃ³ Ã‰L?Â». <span class="text-blue-400 font-semibold">3 hooks de este nicho usan este patrÃ³n.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t5-p1">Primera persona, resultado concreto (êÂ«Yo hice / perdêÂ­ / dupliquêÂ©êÂ»). Una historia real genera identificaciêÂ³n y curiosidad: êÂ«êÂ¿cêÂ³mo lo logrêÂ³ êâ°L?êÂ». <span class="text-blue-400 font-semibold">3 hooks de este nicho usan este patrêÂ³n.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 13 â€” Montaje rÃ¡pido â€” sitio web, logo, producto, anuncios. (texto en pantalla: AI Built It)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-13.webp" width="1024"/>
+<img alt="Hook 13 ê¢â¬â Montaje rêÂ¡pido ê¢â¬â sitio web, logo, producto, anuncios. (texto en pantalla: AI Built It)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-13.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#13</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Built It</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA acaba de crear un negocio completo en una tarde.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA construyÃ³ un negocio entero en una tarde.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Montaje rÃ¡pido: sitio web, logo, producto, anuncios.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA acaba de crear un negocio completo en una tarde.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA construyêÂ³ un negocio entero en una tarde.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Montaje rêÂ¡pido: sitio web, logo, producto, anuncios.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 26 â€” Persona dormida + monitor donde su doble de IA estÃ¡ trabajando. (texto en pantalla: Clon de IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-26.webp" width="1024"/>
+<img alt="Hook 26 ê¢â¬â Persona dormida + monitor donde su doble de IA estêÂ¡ trabajando. (texto en pantalla: Clon de IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-26.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#26</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Clone</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œCreÃ© un clon de IA de mÃ­ mismoâ€¦ ahora trabaja mientras duermo.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> CreÃ© un clon de IA de mÃ­ mismoâ€¦ ahora trabaja mientras duermo.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Persona dormida + monitor con su doble de IA trabajando.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅCreêÂ© un clon de IA de mêÂ­ mismoê¢â¬Â¦ ahora trabaja mientras duermo.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> CreêÂ© un clon de IA de mêÂ­ mismoê¢â¬Â¦ ahora trabaja mientras duermo.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Persona dormida + monitor con su doble de IA trabajando.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 31 â€” Ventana de chat que muestra un plan de vida detallado; el usuario queda impactado. (texto en pantalla: Plan de vida hecho por IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-31.webp" width="1024"/>
+<img alt="Hook 31 ê¢â¬â Ventana de chat que muestra un plan de vida detallado; el usuario queda impactado. (texto en pantalla: Plan de vida hecho por IA)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-31.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#31</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Life Plan by AI</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLe pedÃ­ consejos de vida a la IAâ€¦ y me dio un plan mejor que el de mi terapeuta.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Le pedÃ­ consejos de vida a la IAâ€¦ y el plan fue mejor que el de mi terapeuta.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Ventana de chat que muestra un plan de vida detallado; el usuario estÃ¡ en shock.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLe pedêÂ­ consejos de vida a la IAê¢â¬Â¦ y me dio un plan mejor que el de mi terapeuta.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Le pedêÂ­ consejos de vida a la IAê¢â¬Â¦ y el plan fue mejor que el de mi terapeuta.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Ventana de chat que muestra un plan de vida detallado; el usuario estêÂ¡ en shock.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-1#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ§² Curiosidad y ciclo abierto</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â² Curiosidad y ciclo abierto</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p1">Abre una brecha de informaciÃ³n y guarda la respuesta ("esto", "aquÃ­ estÃ¡ lo queâ€¦"). El loop abierto genera inquietud mental: el espectador se queda para cerrar el ciclo. <span class="text-blue-400 font-semibold">9 hooks de este nicho usan este patrÃ³n.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t6-p1">Abre una brecha de informaciêÂ³n y guarda la respuesta ("esto", "aquêÂ­ estêÂ¡ lo queê¢â¬Â¦"). El loop abierto genera inquietud mental: el espectador se queda para cerrar el ciclo. <span class="text-blue-400 font-semibold">9 hooks de este nicho usan este patrêÂ³n.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 7 â€” Pantalla que escribe lo que el usuario va a ingresar antes de que lo escriba. (texto en pantalla: La IA te predijo)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-07.webp" width="1024"/>
+<img alt="Hook 7 ê¢â¬â Pantalla que escribe lo que el usuario va a ingresar antes de que lo escriba. (texto en pantalla: La IA te predijo)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-07.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#07</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Predicted You</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA no solo escribiÃ³ estoâ€¦ predijo lo que harÃ¡s despuÃ©s.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA no solo escribiÃ³ estoâ€¦ tambiÃ©n predijo lo que harÃ¡s despuÃ©s.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Una pantalla que escribe lo que ingresÃ³ el usuario antes de que lo escriba.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA no solo escribiêÂ³ estoê¢â¬Â¦ predijo lo que harêÂ¡s despuêÂ©s.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA no solo escribiêÂ³ estoê¢â¬Â¦ tambiêÂ©n predijo lo que harêÂ¡s despuêÂ©s.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Una pantalla que escribe lo que ingresêÂ³ el usuario antes de que lo escriba.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 8 â€” AnimaciÃ³n de escaneo cerebral con texto superpuesto de pensamientos en tiempo real. (texto en pantalla: IA que lee la mente)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-08.webp" width="1024"/>
+<img alt="Hook 8 ê¢â¬â AnimaciêÂ³n de escaneo cerebral con texto superpuesto de pensamientos en tiempo real. (texto en pantalla: IA que lee la mente)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-08.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#08</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">IA que lee la mente</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsta app te lee la mente, literalmente.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta app lee tu mente â€” literalmente.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> AnimaciÃ³n de un escaneo cerebral con texto de pensamientos en vivo superpuesto.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsta app te lee la mente, literalmente.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta app lee tu mente ê¢â¬â literalmente.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> AnimaciêÂ³n de un escaneo cerebral con texto de pensamientos en vivo superpuesto.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 14 â€” GrÃ¡fico predictivo que coincide a la perfecciÃ³n con eventos reales. (texto en pantalla: AI Future)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-14.webp" width="1024"/>
+<img alt="Hook 14 ê¢â¬â GrêÂ¡fico predictivo que coincide a la perfecciêÂ³n con eventos reales. (texto en pantalla: AI Future)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-14.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#14</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Future</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste software puede ver el futuro y acierta.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este software ve el futuro â€” y acierta.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Predictive graph perfectly matching real events.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste software puede ver el futuro y acierta.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este software ve el futuro ê¢â¬â y acierta.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Predictive graph perfectly matching real events.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 16 â€” Medidor de velocidad lado a lado â€” cerebro frente a chip de IA. (texto en pantalla: Faster Than You)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-16.webp" width="1024"/>
+<img alt="Hook 16 ê¢â¬â Medidor de velocidad lado a lado ê¢â¬â cerebro frente a chip de IA. (texto en pantalla: Faster Than You)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-16.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#16</span>
-<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">MÃ¡s rÃ¡pido que tÃº</span>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">MêÂ¡s rêÂ¡pido que têÂº</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsta mÃ¡quina aprende mÃ¡s rÃ¡pido que tu cerebroâ€¦ y cada vez es mÃ¡s rÃ¡pida.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta mÃ¡quina aprende mÃ¡s rÃ¡pido que tu cerebro â€” y estÃ¡ acelerando.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Medidor de velocidad lado a lado: cerebro vs. chip de IA.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsta mêÂ¡quina aprende mêÂ¡s rêÂ¡pido que tu cerebroê¢â¬Â¦ y cada vez es mêÂ¡s rêÂ¡pida.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta mêÂ¡quina aprende mêÂ¡s rêÂ¡pido que tu cerebro ê¢â¬â y estêÂ¡ acelerando.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Medidor de velocidad lado a lado: cerebro vs. chip de IA.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 20 â€” RecopilaciÃ³n de recuerdos que combina clips reales y generados. (texto en pantalla: Fake Memories)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-20.webp" width="1024"/>
+<img alt="Hook 20 ê¢â¬â RecopilaciêÂ³n de recuerdos que combina clips reales y generados. (texto en pantalla: Fake Memories)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-20.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#20</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Falsos recuerdos</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA ahora puede crear recuerdos falsos, y no puedes notar la diferencia.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA ahora puede crear recuerdos falsos, y no puedes notar la diferencia.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA ya crea recuerdos falsos, y no puedes distinguirlos.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Reel recopilatorio que combina clips reales y generados.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Reel recopilatorio que combina clips reales y generados.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 21 â€” CÃ³digo generado automÃ¡ticamente con una insignia de calificaciÃ³n â€œ10/10â€. (texto en pantalla: AI Codes)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-21.webp" width="1024"/>
+<img alt="Hook 21 ê¢â¬â CêÂ³digo generado automêÂ¡ticamente con una insignia de calificaciêÂ³n ê¢â¬Å10/10ê¢â¬Â. (texto en pantalla: AI Codes)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-21.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#21</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">AI Codes</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste programa escribe mejor cÃ³digo que la mayorÃ­a de los ingenieros.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este programa escribe cÃ³digo mejor que la mayorÃ­a de los ingenieros.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> CÃ³digo generado automÃ¡ticamente con una insignia de calificaciÃ³n â€œ10/10â€.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste programa escribe mejor cêÂ³digo que la mayorêÂ­a de los ingenieros.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este programa escribe cêÂ³digo mejor que la mayorêÂ­a de los ingenieros.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> CêÂ³digo generado automêÂ¡ticamente con una insignia de calificaciêÂ³n ê¢â¬Å10/10ê¢â¬Â.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 22 â€” ConversaciÃ³n por chat en la que la persona no se da cuenta de que es IA. (texto en pantalla: Passed Turing)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-22.webp" width="1024"/>
+<img alt="Hook 22 ê¢â¬â ConversaciêÂ³n por chat en la que la persona no se da cuenta de que es IA. (texto en pantalla: Passed Turing)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-22.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#22</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Passed Turing</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œLa IA acaba de pasar la prueba de Turing, pero nadie se dio cuenta.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA pasÃ³ la prueba de Turing, y nadie se dio cuenta.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> ConversaciÃ³n de chat en la que la persona no se da cuenta de que es una IA.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅLa IA acaba de pasar la prueba de Turing, pero nadie se dio cuenta.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> La IA pasêÂ³ la prueba de Turing, y nadie se dio cuenta.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> ConversaciêÂ³n de chat en la que la persona no se da cuenta de que es una IA.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 27 â€” Robot que le susurra al oÃ­do a una persona. (texto en pantalla: El robot recuerda)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-27.webp" width="1024"/>
+<img alt="Hook 27 ê¢â¬â Robot que le susurra al oêÂ­do a una persona. (texto en pantalla: El robot recuerda)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-27.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#27</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">El robot recuerda</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste robot no solo habla: tambiÃ©n recuerda tus secretos.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este robot no solo conversa â€” recuerda tus secretos.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Robot susurrÃ¡ndole al oÃ­do a una persona.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste robot no solo habla: tambiêÂ©n recuerda tus secretos.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Este robot no solo conversa ê¢â¬â recuerda tus secretos.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Robot susurrêÂ¡ndole al oêÂ­do a una persona.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 30 â€” Cambio de rostro en tiempo real durante una videollamada. (texto en pantalla: Deepfake en vivo)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-30.webp" width="1024"/>
+<img alt="Hook 30 ê¢â¬â Cambio de rostro en tiempo real durante una videollamada. (texto en pantalla: Deepfake en vivo)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/ai-technology/hook-30.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#30</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="Texto en pantalla (overlay)">Live Deepfake</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsta herramienta puede crear un deepfake de cualquiera, incluso en vivo por Zoom.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsta herramienta puede crear un deepfake de cualquiera, incluso en vivo por Zoom.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Esta herramienta hace deepfakes de cualquiera, incluso en vivo por Zoom.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Face swap happening in real-time on a video call.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Face swap happening in real-time on a video call.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como leÃ­do</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como leêÂ­do</span>
 </button>
 </div>
 </section>
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumen del mÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumen del mêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">33 hooks listos</strong><span class="text-neutral-400"> de AI &amp; Technology, cada uno con una frase hablada, un visual y texto en pantalla.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">5 patrones virales</strong><span class="text-neutral-400"> mapeados: miedo, contrarian, nÃºmero, prueba personal y curiosidad.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">La fÃ³rmula aplicada</strong><span class="text-neutral-400"> â€” Context Lean â†’ Scroll Stop â†’ Contrarian Snapback â€” vistos en ejemplos reales.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">PrÃ³ximo paso</strong><span class="text-neutral-400"> â€” lleva uno de estos hooks a la Ruta 3 y genera variaciones con IA.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">33 hooks listos</strong><span class="text-neutral-400"> de AI &amp; Technology, cada uno con una frase hablada, un visual y texto en pantalla.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">5 patrones virales</strong><span class="text-neutral-400"> mapeados: miedo, contrarian, nêÂºmero, prueba personal y curiosidad.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">La fêÂ³rmula aplicada</strong><span class="text-neutral-400"> ê¢â¬â Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback ê¢â¬â vistos en ejemplos reales.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">PrêÂ³ximo paso</strong><span class="text-neutral-400"> ê¢â¬â lleva uno de estos hooks a la Ruta 3 y genera variaciones con IA.</span></div></div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Volver a la ruta</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html">Siguiente nicho â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Volver a la ruta</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-2.html">Siguiente nicho ê¢â â</a>
 </div>
 </div>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
 </div>
 </footer>
 <script>
@@ -763,7 +763,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

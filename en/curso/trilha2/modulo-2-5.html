@@ -4,41 +4,41 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHÉ-course"/>
-<title>Travel &amp; Adventure â€” 33 Hooks | 33 Viral Hooks</title>
+<meta content="viralhooks" name="ARCKHê-course"/>
+<title>Travel &amp; Adventure ê¢â¬â 33 Hooks | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -60,8 +60,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fÃ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TÃ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanÃ§as & NegÃ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaÃºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanÃ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -125,17 +125,17 @@
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸª</span>
+<span class="text-2xl">ê°Å¸ÂªÂ</span>
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -169,8 +169,8 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.5</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">âœˆï¸ Travel &amp; Adventure</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">The 33 Travel &amp; Adventure viral hooks, with a spoken line, visual, and on-screen text â€” grouped by the 5 patterns that stop the scroll.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢ÅËê¯Â¸Â Travel &amp; Adventure</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">The 33 Travel &amp; Adventure viral hooks, with a spoken line, visual, and on-screen text ê¢â¬â grouped by the 5 patterns that stop the scroll.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">33</div>
@@ -191,13 +191,13 @@
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-5" data-ARCKHÉ-track="2" id="conteudo">
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-5#topico-1" id="topico-1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-5" data-ARCKHê-track="2" id="conteudo">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-5#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">How Travel &amp; Adventure grabs your attention</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t1-p1">Sell desire and discovery. The audience wants to escape and see the unseenâ€”the hook delivers a secret place, an extreme ("most dangerous trail"), and a price shock ("US$2 a meal").</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t1-p1">Sell desire and discovery. The audience wants to escape and see the unseenê¢â¬âthe hook delivers a secret place, an extreme ("most dangerous trail"), and a price shock ("US$2 a meal").</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="3-step hook formula: Context Lean (minimal context), Scroll Stop (the scene that stops your thumb), and Contrarian Snapback (the twist that keeps you watching until the end)" class="w-full h-auto" role="img" viewbox="0 0 800 200">
 <defs>
@@ -212,526 +212,526 @@
 <path class="wf-a" d="M510,100 L550,100" marker-end="url(#f5-ah)"></path>
 </g>
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#f5-grad)" stroke-width="2" width="210" x="40" y="60"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="92">1 Â· Context Lean</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="92">1 êÂ· Context Lean</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="112">minimum context, no beating around the bush</text>
 <g filter="url(#f5-glow)"><rect fill="#0e1622" height="80" rx="14" stroke="url(#f5-grad)" stroke-width="2.4" width="210" x="295" y="60"></rect></g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="92">2 Â· Scroll Stop</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="92">2 êÂ· Scroll Stop</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="112">the scene that stops the scroll</text>
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#f5-grad)" stroke-width="2" width="210" x="550" y="60"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="92">3 Â· Contrarian Snapback</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="92">3 êÂ· Contrarian Snapback</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="112">the twist that keeps you watching until the end</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="40">what to say</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="40">what to show</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="40">what to promise</text>
 </svg>
 </div>
-<p class="text-neutral-400 text-sm mb-2 text-center">The formula from the PDF â€” <strong class="text-blue-400">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback</strong> â€” applied to the 33 hooks in this niche.</p>
+<p class="text-neutral-400 text-sm mb-2 text-center">The formula from the PDF ê¢â¬â <strong class="text-blue-400">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback</strong> ê¢â¬â applied to the 33 hooks in this niche.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mt-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> How to read each card</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-5-t1-p2">Each hook below brings the <strong>3 layers</strong> stacked: the <strong>spoken line</strong> (in English, ready to use or adapt), the PT-BR translation, the <strong>ðŸŽ¬ Visual</strong> (what to show) and the blue badge with the <strong>Text Hook</strong> (the short text on screen). The image is a visual reference generated for each example.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> How to read each card</h3>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-5-t1-p2">Each hook below brings the <strong>3 layers</strong> stacked: the <strong>spoken line</strong> (in English, ready to use or adapt), the PT-BR translation, the <strong>ê°Å¸Å½Â¬ Visual</strong> (what to show) and the blue badge with the <strong>Text Hook</strong> (the short text on screen). The image is a visual reference generated for each example.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-6">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¬</div><div class="text-sm font-semibold text-blue-400">Spoken phrase</div><p class="text-xs text-neutral-400 mt-1">the line you narrate/write</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽ¬</div><div class="text-sm font-semibold text-blue-400">Visual Hook</div><p class="text-xs text-neutral-400 mt-1">the scene that appears on screen</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”¤</div><div class="text-sm font-semibold text-blue-400">Text Hook</div><p class="text-xs text-neutral-400 mt-1">the short 2â€“3-word overlay</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¬</div><div class="text-sm font-semibold text-blue-400">Spoken phrase</div><p class="text-xs text-neutral-400 mt-1">the line you narrate/write</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Â¬</div><div class="text-sm font-semibold text-blue-400">Visual Hook</div><p class="text-xs text-neutral-400 mt-1">the scene that appears on screen</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¤</div><div class="text-sm font-semibold text-blue-400">Text Hook</div><p class="text-xs text-neutral-400 mt-1">the short 2ê¢â¬â3-word overlay</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-5#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-5#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">âš ï¸ Fear &amp; high stakes</h2>
+<h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Fear &amp; high stakes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t2-p1">Threat, loss, or risk. The brain canâ€™t ignore what seems dangerousâ€”itâ€™s the most primitive "scroll stop." It works when thereâ€™s something to lose. <span class="text-blue-400 font-semibold">4 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t2-p1">Threat, loss, or risk. The brain canê¢â¬â¢t ignore what seems dangerousê¢â¬âitê¢â¬â¢s the most primitive "scroll stop." It works when thereê¢â¬â¢s something to lose. <span class="text-blue-400 font-semibold">4 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 5 â€” Beautiful shot turning dark with red â€œNever Againâ€. (on-screen text: Never Again)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-05.webp" width="1024"/>
+<img alt="Hook 5 ê¢â¬â Beautiful shot turning dark with red ê¢â¬ÅNever Againê¢â¬Â. (on-screen text: Never Again)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-05.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#05</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Never Again</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste Ã© o Ãºnico lugar para onde nunca voltarei.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste êÂ© o êÂºnico lugar para onde nunca voltarei.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This is the one place I'd never go back to.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Beautiful shot turning dark with red â€œNever Againâ€.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Beautiful shot turning dark with red ê¢â¬ÅNever Againê¢â¬Â.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 7 â€” Narrow mountain path with no guardrails. (on-screen text: Dangerous Hike)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-07.webp" width="1024"/>
+<img alt="Hook 7 ê¢â¬â Narrow mountain path with no guardrails. (on-screen text: Dangerous Hike)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-07.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#07</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Dangerous Hike</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œA trilha mais perigosa do mundo â€” e por que a fiz.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The most dangerous trail in the worldâ€”and why I hiked it.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Narrow mountain path with no guardrails.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅA trilha mais perigosa do mundo ê¢â¬â e por que a fiz.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The most dangerous trail in the worldê¢â¬âand why I hiked it.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Narrow mountain path with no guardrails.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 8 â€” Airport arrival followed by cash exchange scam scene. (on-screen text: First 5 Minutes)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-08.webp" width="1024"/>
+<img alt="Hook 8 ê¢â¬â Airport arrival followed by cash exchange scam scene. (on-screen text: First 5 Minutes)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-08.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#08</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">First 5 Minutes</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI got scammed within 5 minutes of landing.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI got scammed within 5 minutes of landing.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I got scammed 5 minutes after landing.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Airport arrival followed by cash exchange scam scene.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Airport arrival followed by cash exchange scam scene.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 19 â€” Flash of extreme weather or wild terrain. (on-screen text: Close Call)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-19.webp" width="1024"/>
+<img alt="Hook 19 ê¢â¬â Flash of extreme weather or wild terrain. (on-screen text: Close Call)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-19.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#19</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Close Call</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI almost didn't survive this trip.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI almost didn't survive this trip.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I almost didn't survive that trip.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Flash of extreme weather or wild terrain.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Flash of extreme weather or wild terrain.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-5#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-5#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ”„ Contrarian &amp; belief-breaking</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ââ Contrarian &amp; belief-breaking</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t3-p1">The â€œContrarian Snapbackâ€: it starts by agreeing with conventional wisdom, then turns the tables (â€œâ€¦isnâ€™tâ€). The tension between what the person believes and what you claim keeps them watching until the answer appears. <span class="text-blue-400 font-semibold">4 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t3-p1">The ê¢â¬ÅContrarian Snapbackê¢â¬Â: it starts by agreeing with conventional wisdom, then turns the tables (ê¢â¬Åê¢â¬Â¦isnê¢â¬â¢tê¢â¬Â). The tension between what the person believes and what you claim keeps them watching until the answer appears. <span class="text-blue-400 font-semibold">4 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 1 â€” Aerial drone shot over a remote, hidden location. (on-screen text: Hidden Paradise)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-01.webp" width="1024"/>
+<img alt="Hook 1 ê¢â¬â Aerial drone shot over a remote, hidden location. (on-screen text: Hidden Paradise)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-01.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#01</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Hidden Paradise</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œThis is the most beautiful place you'll never visit.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅThis is the most beautiful place you'll never visit.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This is the most beautiful place you'll never visit.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Aerial drone shot over a remote, hidden location.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Aerial drone shot over a remote, hidden location.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 2 â€” Busy tourist street fading into a secret local alley. (on-screen text: Local Secret)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-02.webp" width="1024"/>
+<img alt="Hook 2 ê¢â¬â Busy tourist street fading into a secret local alley. (on-screen text: Local Secret)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-02.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#02</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Local Secret</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œTourists never see this side of [City].â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅTourists never see this side of [City].ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Tourists never see this side of [City].</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Busy tourist street fading into a secret local alley.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Busy tourist street fading into a secret local alley.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 12 â€” Famous landmark with â€œOverratedâ€ stamped on screen. (on-screen text: Overrated)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-12.webp" width="1024"/>
+<img alt="Hook 12 ê¢â¬â Famous landmark with ê¢â¬ÅOverratedê¢â¬Â stamped on screen. (on-screen text: Overrated)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-12.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#12</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Overrated</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œA cidade mais superestimada do mundo.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅA cidade mais superestimada do mundo.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The world's most overrated city.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Famous landmark with â€œOverratedâ€ stamped on screen.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Famous landmark with ê¢â¬ÅOverratedê¢â¬Â stamped on screen.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 33 â€” Travel gear reveal with dramatic lighting. (on-screen text: Must-Have)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-33.webp" width="1024"/>
+<img alt="Hook 33 ê¢â¬â Travel gear reveal with dramatic lighting. (on-screen text: Must-Have)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-33.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#33</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Must-Have</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI'm never traveling without this again.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI'm never traveling without this again.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I never travel without this again.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Travel gear reveal with dramatic lighting.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Travel gear reveal with dramatic lighting.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-5#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-5#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ”¢ Numbers &amp; specificity</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¢ Numbers &amp; specificity</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t4-p1">Exact figures, deadlines, and quantities ($10,000, 4 seconds, 30 days). Specific details sound true and measurableâ€”the brain trusts numbers more than adjectives. <span class="text-blue-400 font-semibold">5 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t4-p1">Exact figures, deadlines, and quantities ($10,000, 4 seconds, 30 days). Specific details sound true and measurableê¢â¬âthe brain trusts numbers more than adjectives. <span class="text-blue-400 font-semibold">5 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 3 â€” Airplane takeoff to jaw-dropping reveal shot. (on-screen text: Worth the Trip)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-03.webp" width="1024"/>
+<img alt="Hook 3 ê¢â¬â Airplane takeoff to jaw-dropping reveal shot. (on-screen text: Worth the Trip)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-03.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#03</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Worth the Trip</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI traveled 5,000 miles for thisâ€¦ and it was worth it.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I traveled 8,000 km for thisâ€¦ and it was worth it.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Airplane takeoff to jaw-dropping reveal shot.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI traveled 5,000 miles for thisê¢â¬Â¦ and it was worth it.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I traveled 8,000 km for thisê¢â¬Â¦ and it was worth it.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Airplane takeoff to jaw-dropping reveal shot.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 9 â€” Street food sizzling on the grill. (on-screen text: $2 Meal)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-09.webp" width="1024"/>
+<img alt="Hook 9 ê¢â¬â Street food sizzling on the grill. (on-screen text: $2 Meal)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-09.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#09</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">$2 Meal</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œA melhor refeiÃ§Ã£o que jÃ¡ comi custou $2.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅA melhor refeiêÂ§êÂ£o que jêÂ¡ comi custou $2.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The best meal of my life cost US$2.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Street food sizzling on the grill.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Street food sizzling on the grill.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 16 â€” Traveler holding empty wallet, still enjoying luxuries. (on-screen text: 7 Days Free)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-16.webp" width="1024"/>
+<img alt="Hook 16 ê¢â¬â Traveler holding empty wallet, still enjoying luxuries. (on-screen text: 7 Days Free)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-16.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#16</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">7 Days Free</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI spent $0 for 7 days in this country.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI spent $0 for 7 days in this country.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I spent US$0 in 7 days in this country.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Traveler holding empty wallet, still enjoying luxuries.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Traveler holding empty wallet, still enjoying luxuries.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 22 â€” Flight price dropping dramatically on screen. (on-screen text: Save $1,200)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-22.webp" width="1024"/>
+<img alt="Hook 22 ê¢â¬â Flight price dropping dramatically on screen. (on-screen text: Save $1,200)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-22.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#22</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Save $1,200</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œThis travel hack saved me $1,200.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅThis travel hack saved me $1,200.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This travel hack saved me $1,200.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Flight price dropping dramatically on screen.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Flight price dropping dramatically on screen.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 27 â€” Small hotel room reveal. (on-screen text: $5 Hotel)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-27.webp" width="1024"/>
+<img alt="Hook 27 ê¢â¬â Small hotel room reveal. (on-screen text: $5 Hotel)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-27.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#27</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">$5 Hotel</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI slept in a $5/night hotel â€” here's what happened.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I stayed at a hotel for US$5 a night â€” here's what happened.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Small hotel room reveal.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI slept in a $5/night hotel ê¢â¬â here's what happened.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I stayed at a hotel for US$5 a night ê¢â¬â here's what happened.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Small hotel room reveal.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-5#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-5#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ† Personal proof &amp; results</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Ââ  Personal proof &amp; results</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t5-p1">First person, concrete result (â€œI did it / lost / doubledâ€). A real story sparks identification and curiosity: â€œhow did HE do it?â€ <span class="text-blue-400 font-semibold">6 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t5-p1">First person, concrete result (ê¢â¬ÅI did it / lost / doubledê¢â¬Â). A real story sparks identification and curiosity: ê¢â¬Åhow did HE do it?ê¢â¬Â <span class="text-blue-400 font-semibold">6 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 6 â€” Empty beach with crystal clear water. (on-screen text: Empty Paradise)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-06.webp" width="1024"/>
+<img alt="Hook 6 ê¢â¬â Empty beach with crystal clear water. (on-screen text: Empty Paradise)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-06.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#06</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Empty Paradise</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI found paradise â€” and it's empty.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I found paradiseâ€”and itâ€™s empty.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Empty beach with crystal clear water.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI found paradise ê¢â¬â and it's empty.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I found paradiseê¢â¬âand itê¢â¬â¢s empty.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Empty beach with crystal clear water.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 13 â€” Streets so clean you can see reflections. (on-screen text: Spotless City)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-13.webp" width="1024"/>
+<img alt="Hook 13 ê¢â¬â Streets so clean you can see reflections. (on-screen text: Spotless City)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-13.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#13</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Spotless City</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI found the cleanest city in the world.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI found the cleanest city in the world.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I found the cleanest city in the world.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Streets so clean you can see reflections.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Streets so clean you can see reflections.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 15 â€” Stunning sunset in an unexpected location. (on-screen text: Unexpected Sunset)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-15.webp" width="1024"/>
+<img alt="Hook 15 ê¢â¬â Stunning sunset in an unexpected location. (on-screen text: Unexpected Sunset)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-15.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#15</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Unexpected Sunset</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œThe best sunset of my life wasn't where you'd expect.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The best sunset of my life wasnâ€™t where youâ€™d expect.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Stunning sunset in an unexpected location.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅThe best sunset of my life wasn't where you'd expect.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The best sunset of my life wasnê¢â¬â¢t where youê¢â¬â¢d expect.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Stunning sunset in an unexpected location.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 18 â€” Small rural community with warm locals. (on-screen text: Life-Changing Village)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-18.webp" width="1024"/>
+<img alt="Hook 18 ê¢â¬â Small rural community with warm locals. (on-screen text: Life-Changing Village)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-18.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#18</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Life-Changing Village</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œThis tiny village changed my life.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅThis tiny village changed my life.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This tiny village changed my life.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Small rural community with warm locals.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Small rural community with warm locals.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 29 â€” Wrong train ticket leading to stunning destination. (on-screen text: Happy Accident)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-29.webp" width="1024"/>
+<img alt="Hook 29 ê¢â¬â Wrong train ticket leading to stunning destination. (on-screen text: Happy Accident)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-29.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#29</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Happy Accident</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œA melhor viagem da minha vida aconteceu por acaso.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅA melhor viagem da minha vida aconteceu por acaso.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The best trip of my life happened by accident.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Wrong train ticket leading to stunning destination.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Wrong train ticket leading to stunning destination.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 32 â€” Two travelers laughing together. (on-screen text: Travel Friends)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-32.webp" width="1024"/>
+<img alt="Hook 32 ê¢â¬â Two travelers laughing together. (on-screen text: Travel Friends)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-32.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#32</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Travel Friends</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI met my best friend on this trip.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI met my best friend on this trip.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I met my best friend on this trip.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Two travelers laughing together.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Two travelers laughing together.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-5#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-5#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ§² Curiosity &amp; open loop</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â² Curiosity &amp; open loop</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-5-t6-p1">Opens an information gap and holds back the answer ("this," "hereâ€™s whatâ€¦"). The open loop creates mental itch: viewers stick around to close the loop. <span class="text-blue-400 font-semibold">14 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-5-t6-p1">Opens an information gap and holds back the answer ("this," "hereê¢â¬â¢s whatê¢â¬Â¦"). The open loop creates mental itch: viewers stick around to close the loop. <span class="text-blue-400 font-semibold">14 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 4 â€” Luxury dinner with shockingly low price overlay. (on-screen text: Live Like Royalty)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-04.webp" width="1024"/>
+<img alt="Hook 4 ê¢â¬â Luxury dinner with shockingly low price overlay. (on-screen text: Live Like Royalty)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-04.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#04</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Live Like Royalty</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO paÃ­s mais barato do mundo para viver como um rei.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO paêÂ­s mais barato do mundo para viver como um rei.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The cheapest country in the world to live like a king.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Luxury dinner with shockingly low price overlay.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Luxury dinner with shockingly low price overlay.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 10 â€” Laptop open on tropical beach. (on-screen text: Work &amp; Travel)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-10.webp" width="1024"/>
+<img alt="Hook 10 ê¢â¬â Laptop open on tropical beach. (on-screen text: Work &amp; Travel)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-10.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#10</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Work &amp; Travel</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou can travel the world without quitting your job.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou can travel the world without quitting your job.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You can travel the world without quitting your job.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Laptop open on tropical beach.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Laptop open on tropical beach.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 11 â€” Boarding pass changing from Economy to First Class. (on-screen text: Upgrade Hack)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-11.webp" width="1024"/>
+<img alt="Hook 11 ê¢â¬â Boarding pass changing from Economy to First Class. (on-screen text: Upgrade Hack)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-11.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#11</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Upgrade Hack</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste truque para conseguir um upgrade no voo parece ilegal.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste truque para conseguir um upgrade no voo parece ilegal.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This flight upgrade trick feels illegal.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Boarding pass changing from Economy to First Class.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Boarding pass changing from Economy to First Class.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 14 â€” Plane ticket with +$ bonus overlay. (on-screen text: Paid to Travel)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-14.webp" width="1024"/>
+<img alt="Hook 14 ê¢â¬â Plane ticket with +$ bonus overlay. (on-screen text: Paid to Travel)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-14.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#14</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Paid to Travel</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œThis country pays you to visit.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅThis country pays you to visit.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This country pays you to visit.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Plane ticket with +$ bonus overlay.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Plane ticket with +$ bonus overlay.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 17 â€” Montage of vibrant culture and landscapes. (on-screen text: Underrated Gem)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-17.webp" width="1024"/>
+<img alt="Hook 17 ê¢â¬â Montage of vibrant culture and landscapes. (on-screen text: Underrated Gem)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-17.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#17</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Underrated Gem</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO paÃ­s mais subestimado que jÃ¡ visitei.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The most underrated country Iâ€™ve ever visited.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Montage of vibrant culture and landscapes.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO paêÂ­s mais subestimado que jêÂ¡ visitei.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The most underrated country Iê¢â¬â¢ve ever visited.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Montage of vibrant culture and landscapes.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 20 â€” Door opening to warm welcome dinner. (on-screen text: Open Arms)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-20.webp" width="1024"/>
+<img alt="Hook 20 ê¢â¬â Door opening to warm welcome dinner. (on-screen text: Open Arms)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-20.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#20</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Open Arms</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO Ãºnico paÃ­s onde desconhecidos me convidaram para entrar em suas casas.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO êÂºnico paêÂ­s onde desconhecidos me convidaram para entrar em suas casas.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The only country where strangers invited me into their homes.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Door opening to warm welcome dinner.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Door opening to warm welcome dinner.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 21 â€” Cave house / overwater bungalow reveal. (on-screen text: Insane Airbnb)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-21.webp" width="1024"/>
+<img alt="Hook 21 ê¢â¬â Cave house / overwater bungalow reveal. (on-screen text: Insane Airbnb)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-21.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#21</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Insane Airbnb</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO Airbnb mais incrÃ­vel em que jÃ¡ me hospedei.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The craziest Airbnb Iâ€™ve ever stayed in.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Cave house / overwater bungalow reveal.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO Airbnb mais incrêÂ­vel em que jêÂ¡ me hospedei.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The craziest Airbnb Iê¢â¬â¢ve ever stayed in.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Cave house / overwater bungalow reveal.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 23 â€” Breath freezing in mid-air. (on-screen text: Freezing Point)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-23.webp" width="1024"/>
+<img alt="Hook 23 ê¢â¬â Breath freezing in mid-air. (on-screen text: Freezing Point)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-23.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#23</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Freezing Point</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO lugar mais frio onde jÃ¡ estive.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The coldest place Iâ€™ve ever been.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Breath freezing in mid-air.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO lugar mais frio onde jêÂ¡ estive.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The coldest place Iê¢â¬â¢ve ever been.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Breath freezing in mid-air.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 24 â€” Locals smiling and hugging traveler. (on-screen text: Warm Welcome)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-24.webp" width="1024"/>
+<img alt="Hook 24 ê¢â¬â Locals smiling and hugging traveler. (on-screen text: Warm Welcome)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-24.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#24</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Warm Welcome</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œA recepÃ§Ã£o mais calorosa que jÃ¡ recebi.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The warmest welcome Iâ€™ve ever received.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Locals smiling and hugging traveler.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅA recepêÂ§êÂ£o mais calorosa que jêÂ¡ recebi.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The warmest welcome Iê¢â¬â¢ve ever received.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Locals smiling and hugging traveler.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 25 â€” Montage of unexpected sights and culture. (on-screen text: Shock Factor)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-25.webp" width="1024"/>
+<img alt="Hook 25 ê¢â¬â Montage of unexpected sights and culture. (on-screen text: Shock Factor)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-25.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#25</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Shock Factor</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO paÃ­s que mais me chocou.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO paêÂ­s que mais me chocou.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The country that shocked me the most.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Montage of unexpected sights and culture.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Montage of unexpected sights and culture.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 26 â€” Crystal blue water drone shot. (on-screen text: Bluest Water)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-26.webp" width="1024"/>
+<img alt="Hook 26 ê¢â¬â Crystal blue water drone shot. (on-screen text: Bluest Water)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-26.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#26</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Bluest Water</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEsta Ã© a Ã¡gua mais azul que jÃ¡ vi.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEsta êÂ© a êÂ¡gua mais azul que jêÂ¡ vi.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This is the bluest water I've ever seen.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Crystal blue water drone shot.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Crystal blue water drone shot.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 28 â€” Coffee served with gold flakes. (on-screen text: Luxury Coffee)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-28.webp" width="1024"/>
+<img alt="Hook 28 ê¢â¬â Coffee served with gold flakes. (on-screen text: Luxury Coffee)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-28.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#28</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Luxury Coffee</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO cafÃ© mais caro do mundo.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO cafêÂ© mais caro do mundo.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The most expensive coffee in the world.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Coffee served with gold flakes.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Coffee served with gold flakes.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 30 â€” Unexpected landmark or scene in well-known country. (on-screen text: Unbelievable)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-30.webp" width="1024"/>
+<img alt="Hook 30 ê¢â¬â Unexpected landmark or scene in well-known country. (on-screen text: Unbelievable)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-30.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#30</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Unbelievable</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou won't believe this is in [Country].â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You wonâ€™t believe this is in [Country].</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Unexpected landmark or scene in well-known country.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou won't believe this is in [Country].ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You wonê¢â¬â¢t believe this is in [Country].</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Unexpected landmark or scene in well-known country.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 31 â€” Tiny island or mountain cabin. (on-screen text: Off the Map)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-31.webp" width="1024"/>
+<img alt="Hook 31 ê¢â¬â Tiny island or mountain cabin. (on-screen text: Off the Map)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/travel-adventure/hook-31.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#31</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Off the Map</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œO lugar mais remoto onde jÃ¡ estive.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The most remote place Iâ€™ve ever been.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Tiny island or mountain cabin.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅO lugar mais remoto onde jêÂ¡ estive.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> The most remote place Iê¢â¬â¢ve ever been.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Tiny island or mountain cabin.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Module summary</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Module summary</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">33 ready-to-use hooks</strong><span class="text-neutral-400"> from Travel &amp; Adventure, each with a spoken line, visual, and on-screen text.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">5 viral patterns</strong><span class="text-neutral-400"> mapped: fear, contrarian, number, personal proof, and curiosity.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">The formula in action</strong><span class="text-neutral-400"> â€” Context Lean â†’ Scroll Stop â†’ Contrarian Snapback â€” seen in real examples.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">Next step</strong><span class="text-neutral-400"> â€” take one of these hooks to Track 3 and generate variations with AI.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">33 ready-to-use hooks</strong><span class="text-neutral-400"> from Travel &amp; Adventure, each with a spoken line, visual, and on-screen text.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">5 viral patterns</strong><span class="text-neutral-400"> mapped: fear, contrarian, number, personal proof, and curiosity.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">The formula in action</strong><span class="text-neutral-400"> ê¢â¬â Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback ê¢â¬â seen in real examples.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Next step</strong><span class="text-neutral-400"> ê¢â¬â take one of these hooks to Track 3 and generate variations with AI.</span></div></div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to the track</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../trilha3/index.html">Go to Advanced â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Back to the track</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../trilha3/index.html">Go to Advanced ê¢â â</a>
 </div>
 </div>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
 </div>
 </footer>
 <script>
@@ -763,7 +763,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

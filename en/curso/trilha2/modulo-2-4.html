@@ -4,41 +4,41 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHÉ-course"/>
-<title>Self-Development &amp; Productivity â€” 33 Hooks | 33 Viral Hooks</title>
+<meta content="viralhooks" name="ARCKHê-course"/>
+<title>Self-Development &amp; Productivity ê¢â¬â 33 Hooks | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -60,8 +60,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fÃ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TÃ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanÃ§as & NegÃ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaÃºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanÃ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -125,17 +125,17 @@
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸª</span>
+<span class="text-2xl">ê°Å¸ÂªÂ</span>
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -169,8 +169,8 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MODULE 2.4</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸš€ Self-Development &amp; Productivity</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">The 33 Personal Development &amp; Productivity viral hooks, with a spoken line, visual, and on-screen text â€” grouped by the 5 patterns that stop the scroll.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Å¡â¬ Self-Development &amp; Productivity</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">The 33 Personal Development &amp; Productivity viral hooks, with a spoken line, visual, and on-screen text ê¢â¬â grouped by the 5 patterns that stop the scroll.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">33</div>
@@ -191,13 +191,13 @@
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="2-4" data-ARCKHÉ-track="2" id="conteudo">
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-4#topico-1" id="topico-1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="2-4" data-ARCKHê-track="2" id="conteudo">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-4#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">How Self-Development &amp; Productivity grabs your attention</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p1">Sell control and clarity. The audience feels stuck/scatteredâ€”the hook reframes the problem ("itâ€™s not motivation, itâ€™s this") and promises a simple system ("I got 3 hours back every day").</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t1-p1">Sell control and clarity. The audience feels stuck/scatteredê¢â¬âthe hook reframes the problem ("itê¢â¬â¢s not motivation, itê¢â¬â¢s this") and promises a simple system ("I got 3 hours back every day").</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="3-step hook formula: Context Lean (minimal context), Scroll Stop (the scene that stops your thumb), and Contrarian Snapback (the twist that keeps you watching until the end)" class="w-full h-auto" role="img" viewbox="0 0 800 200">
 <defs>
@@ -212,526 +212,526 @@
 <path class="wf-a" d="M510,100 L550,100" marker-end="url(#f4-ah)"></path>
 </g>
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#f4-grad)" stroke-width="2" width="210" x="40" y="60"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="92">1 Â· Context Lean</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="145" y="92">1 êÂ· Context Lean</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="112">minimum context, no beating around the bush</text>
 <g filter="url(#f4-glow)"><rect fill="#0e1622" height="80" rx="14" stroke="url(#f4-grad)" stroke-width="2.4" width="210" x="295" y="60"></rect></g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="92">2 Â· Scroll Stop</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="400" y="92">2 êÂ· Scroll Stop</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="112">the scene that stops the scroll</text>
 <rect fill="#0e1622" height="80" rx="14" stroke="url(#f4-grad)" stroke-width="2" width="210" x="550" y="60"></rect>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="92">3 Â· Contrarian Snapback</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="655" y="92">3 êÂ· Contrarian Snapback</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="112">the twist that keeps you watching until the end</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="145" y="40">what to say</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="40">what to show</text>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="655" y="40">what to promise</text>
 </svg>
 </div>
-<p class="text-neutral-400 text-sm mb-2 text-center">The formula from the PDF â€” <strong class="text-blue-400">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback</strong> â€” applied to the 33 hooks in this niche.</p>
+<p class="text-neutral-400 text-sm mb-2 text-center">The formula from the PDF ê¢â¬â <strong class="text-blue-400">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback</strong> ê¢â¬â applied to the 33 hooks in this niche.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mt-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> How to read each card</h3>
-<p class="text-neutral-300 text-sm" data-ARCKHÉ-block="m2-4-t1-p2">Each hook below brings the <strong>3 layers</strong> stacked: the <strong>spoken line</strong> (in English, ready to use or adapt), the PT-BR translation, the <strong>ðŸŽ¬ Visual</strong> (what to show) and the blue badge with the <strong>Text Hook</strong> (the short text on screen). The image is a visual reference generated for each example.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> How to read each card</h3>
+<p class="text-neutral-300 text-sm" data-ARCKHê-block="m2-4-t1-p2">Each hook below brings the <strong>3 layers</strong> stacked: the <strong>spoken line</strong> (in English, ready to use or adapt), the PT-BR translation, the <strong>ê°Å¸Å½Â¬ Visual</strong> (what to show) and the blue badge with the <strong>Text Hook</strong> (the short text on screen). The image is a visual reference generated for each example.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-6">
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ’¬</div><div class="text-sm font-semibold text-blue-400">Spoken phrase</div><p class="text-xs text-neutral-400 mt-1">the line you narrate/write</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸŽ¬</div><div class="text-sm font-semibold text-blue-400">Visual Hook</div><p class="text-xs text-neutral-400 mt-1">the scene that appears on screen</p></div>
-<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ðŸ”¤</div><div class="text-sm font-semibold text-blue-400">Text Hook</div><p class="text-xs text-neutral-400 mt-1">the short 2â€“3-word overlay</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¬</div><div class="text-sm font-semibold text-blue-400">Spoken phrase</div><p class="text-xs text-neutral-400 mt-1">the line you narrate/write</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Â¬</div><div class="text-sm font-semibold text-blue-400">Visual Hook</div><p class="text-xs text-neutral-400 mt-1">the scene that appears on screen</p></div>
+<div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âÂ¤</div><div class="text-sm font-semibold text-blue-400">Text Hook</div><p class="text-xs text-neutral-400 mt-1">the short 2ê¢â¬â3-word overlay</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-4#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-4#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">âš ï¸ Fear &amp; high stakes</h2>
+<h2 class="text-2xl font-bold">ê¢Å¡Â ê¯Â¸Â Fear &amp; high stakes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t2-p1">Threat, loss, or risk. The brain canâ€™t ignore what seems dangerousâ€”itâ€™s the most primitive "scroll stop." It works when thereâ€™s something to lose. <span class="text-blue-400 font-semibold">3 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t2-p1">Threat, loss, or risk. The brain canê¢â¬â¢t ignore what seems dangerousê¢â¬âitê¢â¬â¢s the most primitive "scroll stop." It works when thereê¢â¬â¢s something to lose. <span class="text-blue-400 font-semibold">3 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 12 â€” Phone buzzing next to laptop, hand flipping it face-down. (on-screen text: Focus Killer)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-12.webp" width="1024"/>
+<img alt="Hook 12 ê¢â¬â Phone buzzing next to laptop, hand flipping it face-down. (on-screen text: Focus Killer)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-12.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#12</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Focus Killer</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œThis is the one thing killing your focus.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅThis is the one thing killing your focus.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This is what's killing your focus.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Phone buzzing next to laptop, hand flipping it face-down.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Phone buzzing next to laptop, hand flipping it face-down.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 20 â€” The word â€œSomedayâ€ in red, crossed out. (on-screen text: No Someday)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-20.webp" width="1024"/>
+<img alt="Hook 20 ê¢â¬â The word ê¢â¬ÅSomedayê¢â¬Â in red, crossed out. (on-screen text: No Someday)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-20.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#20</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">No Someday</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œMost people fail because of this one word.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅMost people fail because of this one word.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people fail because of one word.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> The word â€œSomedayâ€ in red, crossed out.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> The word ê¢â¬ÅSomedayê¢â¬Â in red, crossed out.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 33 â€” Calendar overlay morphing into actual activity footage. (on-screen text: Schedule Lie)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-33.webp" width="1024"/>
+<img alt="Hook 33 ê¢â¬â Calendar overlay morphing into actual activity footage. (on-screen text: Schedule Lie)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-33.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#33</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Schedule Lie</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYour schedule is lying to you.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYour schedule is lying to you.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your schedule is lying to you.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Calendar overlay morphing into actual activity footage.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Calendar overlay morphing into actual activity footage.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-4#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-4#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ðŸ”„ Contrarian &amp; belief-breaking</h2>
+<h2 class="text-2xl font-bold">ê°Å¸ââ Contrarian &amp; belief-breaking</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t3-p1">The â€œContrarian Snapbackâ€: it starts by agreeing with conventional wisdom, then turns the tables (â€œâ€¦isnâ€™tâ€). The tension between what the person believes and what you claim keeps them watching until the answer appears. <span class="text-blue-400 font-semibold">17 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t3-p1">The ê¢â¬ÅContrarian Snapbackê¢â¬Â: it starts by agreeing with conventional wisdom, then turns the tables (ê¢â¬Åê¢â¬Â¦isnê¢â¬â¢tê¢â¬Â). The tension between what the person believes and what you claim keeps them watching until the answer appears. <span class="text-blue-400 font-semibold">17 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 1 â€” To-do list half-complete with sticky note saying â€œWhy?â€. (on-screen text: Not Motivation)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-01.webp" width="1024"/>
+<img alt="Hook 1 ê¢â¬â To-do list half-complete with sticky note saying ê¢â¬ÅWhy?ê¢â¬Â. (on-screen text: Not Motivation)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-01.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#01</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Not Motivation</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou don't have a motivation problem â€” you have this problem.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You donâ€™t have a motivation problem â€” you have this problem.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> To-do list half-complete with sticky note saying â€œWhy?â€.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou don't have a motivation problem ê¢â¬â you have this problem.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You donê¢â¬â¢t have a motivation problem ê¢â¬â you have this problem.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> To-do list half-complete with sticky note saying ê¢â¬ÅWhy?ê¢â¬Â.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 2 â€” Alarm clock smashed, replaced by calendar blocking focus time. (on-screen text: Skip 5AM)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-02.webp" width="1024"/>
+<img alt="Hook 2 ê¢â¬â Alarm clock smashed, replaced by calendar blocking focus time. (on-screen text: Skip 5AM)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-02.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#02</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Skip 5AM</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œWaking up early is overrated â€” here's what works instead.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Waking up early is overratedâ€”see what works.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Alarm clock smashed, replaced by calendar blocking focus time.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅWaking up early is overrated ê¢â¬â here's what works instead.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Waking up early is overratedê¢â¬âsee what works.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Alarm clock smashed, replaced by calendar blocking focus time.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 4 â€” Heavy bag dropped off a hiker's back. (on-screen text: Remove This)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-04.webp" width="1024"/>
+<img alt="Hook 4 ê¢â¬â Heavy bag dropped off a hiker's back. (on-screen text: Remove This)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-04.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#04</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Remove This</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œMost people work harder â€” the top 1% remove this instead.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people work harderâ€”the top 1% removes this.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Heavy bag dropped off a hiker's back.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅMost people work harder ê¢â¬â the top 1% remove this instead.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people work harderê¢â¬âthe top 1% removes this.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Heavy bag dropped off a hiker's back.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 6 â€” Chain breaking around a clock. (on-screen text: Not Discipline)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-06.webp" width="1024"/>
+<img alt="Hook 6 ê¢â¬â Chain breaking around a clock. (on-screen text: Not Discipline)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-06.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#06</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Not Discipline</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou think you need discipline â€” but you actually need this.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You think you need discipline â€” but you need this.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Chain breaking around a clock.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou think you need discipline ê¢â¬â but you actually need this.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You think you need discipline ê¢â¬â but you need this.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Chain breaking around a clock.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 7 â€” Computer desktop being cleared of apps. (on-screen text: Delete This)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-07.webp" width="1024"/>
+<img alt="Hook 7 ê¢â¬â Computer desktop being cleared of apps. (on-screen text: Delete This)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-07.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#07</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Delete This</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œProductivity isn't about doing moreâ€¦ it's about deleting this first.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Productivity isn't about doing moreâ€¦ it's about deleting this first.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Computer desktop being cleared of apps.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅProductivity isn't about doing moreê¢â¬Â¦ it's about deleting this first.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Productivity isn't about doing moreê¢â¬Â¦ it's about deleting this first.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Computer desktop being cleared of apps.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 8 â€” Workday shrinking from 10 to 6 hours, output rising. (on-screen text: Less Time)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-08.webp" width="1024"/>
+<img alt="Hook 8 ê¢â¬â Workday shrinking from 10 to 6 hours, output rising. (on-screen text: Less Time)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-08.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#08</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Less Time</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI got more done by working fewer hours.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI got more done by working fewer hours.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I got more done by working fewer hours.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Workday shrinking from 10 to 6 hours, output rising.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Workday shrinking from 10 to 6 hours, output rising.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 9 â€” Giant checklist replaced with one small task. (on-screen text: Smaller Goals)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-09.webp" width="1024"/>
+<img alt="Hook 9 ê¢â¬â Giant checklist replaced with one small task. (on-screen text: Smaller Goals)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-09.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#09</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Smaller Goals</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYour goals are too big â€” that's the problem.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your goals are too bigâ€”thatâ€™s the problem.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Giant checklist replaced with one small task.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYour goals are too big ê¢â¬â that's the problem.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your goals are too bigê¢â¬âthatê¢â¬â¢s the problem.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Giant checklist replaced with one small task.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 11 â€” Dominoes falling in slow motion. (on-screen text: Momentum)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-11.webp" width="1024"/>
+<img alt="Hook 11 ê¢â¬â Dominoes falling in slow motion. (on-screen text: Momentum)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-11.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#11</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Momentum</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œStop chasing motivation â€” build momentum instead.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Stop looking for motivation â€” build momentum.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Dominoes falling in slow motion.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅStop chasing motivation ê¢â¬â build momentum instead.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Stop looking for motivation ê¢â¬â build momentum.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Dominoes falling in slow motion.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 13 â€” Messy app screen replaced with clean notebook. (on-screen text: System)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-13.webp" width="1024"/>
+<img alt="Hook 13 ê¢â¬â Messy app screen replaced with clean notebook. (on-screen text: System)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-13.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#13</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">System</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou don't need more apps â€” you need this system.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You donâ€™t need more apps â€” you need this system.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Messy app screen replaced with clean notebook.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou don't need more apps ê¢â¬â you need this system.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> You donê¢â¬â¢t need more apps ê¢â¬â you need this system.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Messy app screen replaced with clean notebook.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 15 â€” Morning checklist cut down to three key actions. (on-screen text: Quick Start)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-15.webp" width="1024"/>
+<img alt="Hook 15 ê¢â¬â Morning checklist cut down to three key actions. (on-screen text: Quick Start)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-15.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#15</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Quick Start</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYour morning routine is too long â€” here's the fix.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your morning routine is way too longâ€”hereâ€™s the fix.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Morning checklist cut down to three key actions.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYour morning routine is too long ê¢â¬â here's the fix.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your morning routine is way too longê¢â¬âhereê¢â¬â¢s the fix.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Morning checklist cut down to three key actions.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 17 â€” Messy calendar replaced by simple weekly planner. (on-screen text: Plan Smarter)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-17.webp" width="1024"/>
+<img alt="Hook 17 ê¢â¬â Messy calendar replaced by simple weekly planner. (on-screen text: Plan Smarter)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-17.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#17</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Plan Smarter</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou're planning wrong â€” do this instead.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Youâ€™re planning it wrong â€” do it this way.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Messy calendar replaced by simple weekly planner.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou're planning wrong ê¢â¬â do this instead.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Youê¢â¬â¢re planning it wrong ê¢â¬â do it this way.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Messy calendar replaced by simple weekly planner.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 18 â€” Deadline crossed out, replaced with a daily progress bar. (on-screen text: Progress)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-18.webp" width="1024"/>
+<img alt="Hook 18 ê¢â¬â Deadline crossed out, replaced with a daily progress bar. (on-screen text: Progress)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-18.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#18</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Progress</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œPare de definir prazos â€” defina isto em vez disso.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Stop setting deadlines â€” set this instead.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Deadline crossed out, replaced with a daily progress bar.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅPare de definir prazos ê¢â¬â defina isto em vez disso.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Stop setting deadlines ê¢â¬â set this instead.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Deadline crossed out, replaced with a daily progress bar.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 21 â€” Progress bar stopping at 80%, green check mark. (on-screen text: Stop Early)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-21.webp" width="1024"/>
+<img alt="Hook 21 ê¢â¬â Progress bar stopping at 80%, green check mark. (on-screen text: Stop Early)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-21.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#21</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Stop Early</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI get more done by stopping at 80%.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI get more done by stopping at 80%.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I get more done by stopping at 80%.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Progress bar stopping at 80%, green check mark.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Progress bar stopping at 80%, green check mark.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 25 â€” Bored person at desk suddenly lighting up with new project. (on-screen text: Challenge Up)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-25.webp" width="1024"/>
+<img alt="Hook 25 ê¢â¬â Bored person at desk suddenly lighting up with new project. (on-screen text: Challenge Up)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-25.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#25</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Challenge Up</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou're not burned out â€” you're under-challenged.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Youâ€™re not burned out â€” youâ€™re not challenged enough.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Bored person at desk suddenly lighting up with new project.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou're not burned out ê¢â¬â you're under-challenged.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Youê¢â¬â¢re not burned out ê¢â¬â youê¢â¬â¢re not challenged enough.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Bored person at desk suddenly lighting up with new project.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 26 â€” Long list replaced by top 3 tasks highlighted. (on-screen text: List Right)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-26.webp" width="1024"/>
+<img alt="Hook 26 ê¢â¬â Long list replaced by top 3 tasks highlighted. (on-screen text: List Right)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-26.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#26</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">List Right</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œMost people write to-do lists wrong â€” here's the right way.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people write their to-do list wrongâ€”hereâ€™s the right way.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Long list replaced by top 3 tasks highlighted.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅMost people write to-do lists wrong ê¢â¬â here's the right way.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people write their to-do list wrongê¢â¬âhereê¢â¬â¢s the right way.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Long list replaced by top 3 tasks highlighted.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 27 â€” Perfect project replaced with â€œDoneâ€ stamp. (on-screen text: Aim Done)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-27.webp" width="1024"/>
+<img alt="Hook 27 ê¢â¬â Perfect project replaced with ê¢â¬ÅDoneê¢â¬Â stamp. (on-screen text: Aim Done)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-27.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#27</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Aim Done</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œStop aiming for perfect â€” aim for this.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Stop looking for perfect â€” look for this.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Perfect project replaced with â€œDoneâ€ stamp.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅStop aiming for perfect ê¢â¬â aim for this.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Stop looking for perfect ê¢â¬â look for this.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Perfect project replaced with ê¢â¬ÅDoneê¢â¬Â stamp.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 31 â€” Coffee cup replaced by a clear plan. (on-screen text: Plan &gt; Energy)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-31.webp" width="1024"/>
+<img alt="Hook 31 ê¢â¬â Coffee cup replaced by a clear plan. (on-screen text: Plan &gt; Energy)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-31.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#31</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Plan &gt; Energy</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œMost people think they need more energy â€” they need this instead.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people think they need more energyâ€”they need this.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Coffee cup replaced by a clear plan.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅMost people think they need more energy ê¢â¬â they need this instead.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Most people think they need more energyê¢â¬âthey need this.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Coffee cup replaced by a clear plan.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-4#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-4#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ðŸ”¢ Numbers &amp; specificity</h2>
+<h2 class="text-2xl font-bold">ê°Å¸âÂ¢ Numbers &amp; specificity</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t4-p1">Exact figures, deadlines, and quantities ($10,000, 4 seconds, 30 days). Specific details sound true and measurableâ€”the brain trusts numbers more than adjectives. <span class="text-blue-400 font-semibold">5 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t4-p1">Exact figures, deadlines, and quantities ($10,000, 4 seconds, 30 days). Specific details sound true and measurableê¢â¬âthe brain trusts numbers more than adjectives. <span class="text-blue-400 font-semibold">5 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 3 â€” Person meditating at desk, timer counting down from 10 minutes. (on-screen text: Focus Boost)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-03.webp" width="1024"/>
+<img alt="Hook 3 ê¢â¬â Person meditating at desk, timer counting down from 10 minutes. (on-screen text: Focus Boost)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-03.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#03</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Focus Boost</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYou can double your focus in 10 minutesâ€¦ no coffee required.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Double your focus in 10 minutesâ€¦ without coffee.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Person meditating at desk, timer counting down from 10 minutes.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYou can double your focus in 10 minutesê¢â¬Â¦ no coffee required.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Double your focus in 10 minutesê¢â¬Â¦ without coffee.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Person meditating at desk, timer counting down from 10 minutes.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 10 â€” Stopwatch, quick setup routine montage. (on-screen text: 2-Minute Rule)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-10.webp" width="1024"/>
+<img alt="Hook 10 ê¢â¬â Stopwatch, quick setup routine montage. (on-screen text: 2-Minute Rule)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-10.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#10</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">2-Minute Rule</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste truque de 2 minutos me torna imparÃ¡vel.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste truque de 2 minutos me torna imparêÂ¡vel.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This 2-minute trick makes me unstoppable.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Stopwatch, quick setup routine montage.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Stopwatch, quick setup routine montage.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 16 â€” Clock hands spinning backwards. (on-screen text: +3 Hours)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-16.webp" width="1024"/>
+<img alt="Hook 16 ê¢â¬â Clock hands spinning backwards. (on-screen text: +3 Hours)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-16.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#16</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">+3 Hours</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI got 3 hours back every day by doing this.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI got 3 hours back every day by doing this.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I got 3 hours back every day by doing this.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Clock hands spinning backwards.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Clock hands spinning backwards.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 23 â€” Person writing tomorrow's to-do list before leaving desk. (on-screen text: End-Day Reset)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-23.webp" width="1024"/>
+<img alt="Hook 23 ê¢â¬â Person writing tomorrow's to-do list before leaving desk. (on-screen text: End-Day Reset)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-23.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#23</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">End-Day Reset</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste hÃ¡bito de 5 minutos no fim do dia vai transformar suas manhÃ£s.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste hêÂ¡bito de 5 minutos no fim do dia vai transformar suas manhêÂ£s.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This 5-minute habit at the end of the day changes your mornings.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Person writing tomorrow's to-do list before leaving desk.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Person writing tomorrow's to-do list before leaving desk.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 30 â€” Calendar flipping from January to December with learning icons. (on-screen text: 1 Month)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-30.webp" width="1024"/>
+<img alt="Hook 30 ê¢â¬â Calendar flipping from January to December with learning icons. (on-screen text: 1 Month)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-30.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#30</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">1 Month</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI learned more in 1 month than most do in a year â€” here's how.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I learned more in 1 month than most people do in a yearâ€”hereâ€™s how.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Calendar flipping from January to December with learning icons.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI learned more in 1 month than most do in a year ê¢â¬â here's how.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I learned more in 1 month than most people do in a yearê¢â¬âhereê¢â¬â¢s how.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Calendar flipping from January to December with learning icons.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-4#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-4#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ðŸ† Personal proof &amp; results</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Ââ  Personal proof &amp; results</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t5-p1">First person, concrete result (â€œI did it / lost / doubledâ€). A real story sparks identification and curiosity: â€œhow did HE do it?â€ <span class="text-blue-400 font-semibold">6 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t5-p1">First person, concrete result (ê¢â¬ÅI did it / lost / doubledê¢â¬Â). A real story sparks identification and curiosity: ê¢â¬Åhow did HE do it?ê¢â¬Â <span class="text-blue-400 font-semibold">6 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 5 â€” Calendar flipping from chaos to organized blocks. (on-screen text: One Habit)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-05.webp" width="1024"/>
+<img alt="Hook 5 ê¢â¬â Calendar flipping from chaos to organized blocks. (on-screen text: One Habit)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-05.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#05</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">One Habit</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œEste hÃ¡bito mudou meu ano inteiro.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅEste hêÂ¡bito mudou meu ano inteiro.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This habit changed my entire year.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Calendar flipping from chaos to organized blocks.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Calendar flipping from chaos to organized blocks.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 14 â€” Multiple browser tabs closing, single document maximized. (on-screen text: No Multitask)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-14.webp" width="1024"/>
+<img alt="Hook 14 ê¢â¬â Multiple browser tabs closing, single document maximized. (on-screen text: No Multitask)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-14.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#14</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">No Multitask</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI stopped multitasking â€” and got more done.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I stopped multitasking â€” and got more done.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Multiple browser tabs closing, single document maximized.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI stopped multitasking ê¢â¬â and got more done.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I stopped multitasking ê¢â¬â and got more done.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Multiple browser tabs closing, single document maximized.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 19 â€” Social media icon fading away. (on-screen text: Quit This)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-19.webp" width="1024"/>
+<img alt="Hook 19 ê¢â¬â Social media icon fading away. (on-screen text: Quit This)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-19.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#19</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Quit This</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI quit this habit and doubled my free time.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI quit this habit and doubled my free time.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I quit this habit and doubled my free time.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Social media icon fading away.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Social media icon fading away.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 24 â€” Timer set to 5 minutes, person starting task immediately. (on-screen text: Beat Delay)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-24.webp" width="1024"/>
+<img alt="Hook 24 ê¢â¬â Timer set to 5 minutes, person starting task immediately. (on-screen text: Beat Delay)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-24.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#24</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Beat Delay</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI finally beat procrastination with this simple trick.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI finally beat procrastination with this simple trick.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I beat procrastination with this simple trick.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Timer set to 5 minutes, person starting task immediately.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Timer set to 5 minutes, person starting task immediately.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 28 â€” Person turning page from â€œCan'tâ€ to â€œCanâ€. (on-screen text: Mindset Shift)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-28.webp" width="1024"/>
+<img alt="Hook 28 ê¢â¬â Person turning page from ê¢â¬ÅCan'tê¢â¬Â to ê¢â¬ÅCanê¢â¬Â. (on-screen text: Mindset Shift)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-28.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#28</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Mindset Shift</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œThis one mindset shift doubled my output.â€</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅThis one mindset shift doubled my output.ê¢â¬Â</p>
 <p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> This mindset shift doubled my output.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Person turning page from â€œCan'tâ€ to â€œCanâ€.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Person turning page from ê¢â¬ÅCan'tê¢â¬Â to ê¢â¬ÅCanê¢â¬Â.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 32 â€” Friday crossed out on calendar, revenue chart rising. (on-screen text: No Friday)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-32.webp" width="1024"/>
+<img alt="Hook 32 ê¢â¬â Friday crossed out on calendar, revenue chart rising. (on-screen text: No Friday)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-32.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#32</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">No Friday</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œI stopped working Fridays â€” and my business grew.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I stopped working Fridays â€” and my business grew.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Friday crossed out on calendar, revenue chart rising.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅI stopped working Fridays ê¢â¬â and my business grew.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> I stopped working Fridays ê¢â¬â and my business grew.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Friday crossed out on calendar, revenue chart rising.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-2-4#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-2-4#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ðŸ§² Curiosity &amp; open loop</h2>
+<h2 class="text-2xl font-bold">ê°Å¸Â§Â² Curiosity &amp; open loop</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t6-p1">Opens an information gap and holds back the answer ("this," "hereâ€™s whatâ€¦"). The open loop creates mental itch: viewers stick around to close the loop. <span class="text-blue-400 font-semibold">2 hooks in this niche use this pattern.</span></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t6-p1">Opens an information gap and holds back the answer ("this," "hereê¢â¬â¢s whatê¢â¬Â¦"). The open loop creates mental itch: viewers stick around to close the loop. <span class="text-blue-400 font-semibold">2 hooks in this niche use this pattern.</span></p>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 22 â€” Multiple tabs and apps closing instantly. (on-screen text: Input Detox)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-22.webp" width="1024"/>
+<img alt="Hook 22 ê¢â¬â Multiple tabs and apps closing instantly. (on-screen text: Input Detox)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-22.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#22</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Input Detox</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYour brain can't handle this much input â€” here's the fix.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your brain canâ€™t handle that much input â€” hereâ€™s the fix.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Multiple tabs and apps closing instantly.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYour brain can't handle this much input ê¢â¬â here's the fix.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your brain canê¢â¬â¢t handle that much input ê¢â¬â hereê¢â¬â¢s the fix.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Multiple tabs and apps closing instantly.</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 overflow-hidden flex flex-col">
-<img alt="Hook 29 â€” Messy desk transforming into minimal workspace. (on-screen text: Fix Space)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-29.webp" width="1024"/>
+<img alt="Hook 29 ê¢â¬â Messy desk transforming into minimal workspace. (on-screen text: Fix Space)" class="hook-img" height="576" loading="lazy" src="../../../curso/trilha2/img/self-improvement/hook-29.webp" width="1024"/>
 <div class="p-4 flex flex-col flex-1">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">#29</span>
 <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30" title="On-screen text (overlay)">Fix Space</span>
 </div>
-<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">â€œYour environment is working against you â€” fix it.â€</p>
-<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your environment is working against you â€” fix it.</p>
-<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ðŸŽ¬ Visual:</span> Messy desk transforming into minimal workspace.</p>
+<p class="text-neutral-100 font-medium text-sm mb-2 leading-snug">ê¢â¬ÅYour environment is working against you ê¢â¬â fix it.ê¢â¬Â</p>
+<p class="text-neutral-400 text-xs mb-3"><span class="text-blue-400 font-semibold">PT:</span> Your environment is working against you ê¢â¬â fix it.</p>
+<p class="text-neutral-500 text-xs mt-auto"><span class="font-semibold text-neutral-400">ê°Å¸Å½Â¬ Visual:</span> Messy desk transforming into minimal workspace.</p>
 </div>
 </div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Mark as read</span>
 </button>
 </div>
 </section>
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Module summary</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Module summary</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">33 ready-to-use hooks</strong><span class="text-neutral-400"> from Personal Development &amp; Productivity, each with a spoken line, visual, and on-screen text.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">5 viral patterns</strong><span class="text-neutral-400"> mapped: fear, contrarian, number, personal proof, and curiosity.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">The formula in action</strong><span class="text-neutral-400"> â€” Context Lean â†’ Scroll Stop â†’ Contrarian Snapback â€” seen in real examples.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-white">Next step</strong><span class="text-neutral-400"> â€” take one of these hooks to Track 3 and generate variations with AI.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">33 ready-to-use hooks</strong><span class="text-neutral-400"> from Personal Development &amp; Productivity, each with a spoken line, visual, and on-screen text.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">5 viral patterns</strong><span class="text-neutral-400"> mapped: fear, contrarian, number, personal proof, and curiosity.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">The formula in action</strong><span class="text-neutral-400"> ê¢â¬â Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback ê¢â¬â seen in real examples.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Next step</strong><span class="text-neutral-400"> ê¢â¬â take one of these hooks to Track 3 and generate variations with AI.</span></div></div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Back to the track</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-5.html">Next niche â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Back to the track</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-5.html">Next niche ê¢â â</a>
 </div>
 </div>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
 </div>
 </footer>
 <script>
@@ -763,7 +763,7 @@
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>

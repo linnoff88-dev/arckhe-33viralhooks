@@ -1,4 +1,4 @@
-/* Orquestrador: gera as 14 pÃ¡ginas do curso e valida a saÃ­da. */
+/* Orquestrador: gera as 14 pêÂ¡ginas do curso e valida a saêÂ­da. */
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
@@ -19,16 +19,16 @@ for (const p of pages) {
   const checks = [
     ['undefined', />undefined<|"undefined"| undefined /],
     ['[object Object]', /\[object Object\]/],
-    ['manifesto', null, !h.includes('data-ARCKHÉ-manifest')],
-    ['ARCKHÉ AI', null, !h.includes('ARCKHÉ AI')],
-    ['nav trilhas', null, !(h.includes('Fundamentos') && h.includes('TÃ©cnicas') && h.includes('AvanÃ§ado'))],
+    ['manifesto', null, !h.includes('data-ARCKHê-manifest')],
+    ['ARCKHê AI', null, !h.includes('ARCKHê AI')],
+    ['nav trilhas', null, !(h.includes('Fundamentos') && h.includes('TêÂ©cnicas') && h.includes('AvanêÂ§ado'))],
     ['learn.css', null, !h.includes('learn.css')],
     ['justify-center btn', /class="[^"]*justify-center[^"]*space-x-3/],
   ];
   for (const [name, re, cond] of checks) {
     const bad = re ? re.test(h) : cond;
-    if (bad) { console.log(`  âš  ${p.file}: ${name}`); warns++; }
+    if (bad) { console.log(`  ê¢Å¡Â  ${p.file}: ${name}`); warns++; }
   }
-  console.log(`âœ“ ${p.file} (${h.split('\n').length} linhas, ${(h.length/1024).toFixed(0)}KB)`);
+  console.log(`ê¢Åâ ${p.file} (${h.split('\n').length} linhas, ${(h.length/1024).toFixed(0)}KB)`);
 }
-console.log(`\n${pages.length} pÃ¡ginas geradas, ${warns} avisos.`);
+console.log(`\n${pages.length} pêÂ¡ginas geradas, ${warns} avisos.`);

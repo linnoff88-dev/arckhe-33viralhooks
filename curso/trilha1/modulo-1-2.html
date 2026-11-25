@@ -4,41 +4,41 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHÉ-course"/>
+<meta content="viralhooks" name="ARCKHê-course"/>
 <title>As 3 camadas do hook | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -60,8 +60,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fÃ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TÃ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanÃ§as & NegÃ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaÃºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanÃ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -125,27 +125,27 @@
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸª</span>
+<span class="text-2xl">ê°Å¸ÂªÂ</span>
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
-<span class="sm:hidden">T2</span><span class="hidden sm:inline">TÃ©cnicas</span>
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">TêÂ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
-<span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanÃ§ado</span>
+<span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span>
 </a>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
@@ -159,22 +159,22 @@
 </div>
 </div>
 </nav>
-<nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-emerald-400" href="../../index.html">InÃ­cio</a><span>/</span>
+<a class="hover:text-emerald-400" href="../../index.html">InêÂ­cio</a><span>/</span>
 <a class="hover:text-emerald-400" href="index.html">Trilha 1</a><span>/</span>
-<span class="text-emerald-400">MÃ³dulo 1.2</span>
+<span class="text-emerald-400">MêÂ³dulo 1.2</span>
 </div>
 </nav>
 <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 1.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§± As 3 camadas do hook</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Frase falada, Visual Hook e Text Hook: o que cada camada faz, como se reforÃ§am e como montar as suas.</p>
+<span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">MêâDULO 1.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â± As 3 camadas do hook</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Frase falada, Visual Hook e Text Hook: o que cada camada faz, como se reforêÂ§am e como montar as suas.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">6</div>
-<div class="text-xs text-neutral-400">TÃ³picos</div>
+<div class="text-xs text-neutral-400">TêÂ³picos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">~30</div>
@@ -182,24 +182,24 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">Base</div>
-<div class="text-xs text-neutral-400">NÃ­vel</div>
+<div class="text-xs text-neutral-400">NêÂ­vel</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-emerald-400">PrÃ¡tico</div>
+<div class="text-xl font-bold text-emerald-400">PrêÂ¡tico</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1" id="conteudo">
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-1" id="topico-1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-2" data-ARCKHê-track="1" id="conteudo">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">As 3 camadas de todo hook deste curso</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p1">Cada um dos 165 hooks deste curso Ã© montado em <strong>3 camadas</strong> que tocam ao mesmo tempo nos primeiros segundos. Entender as camadas Ã© o que te deixa montar hooks novos do zero.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-t1-p1">Cada um dos 165 hooks deste curso êÂ© montado em <strong>3 camadas</strong> que tocam ao mesmo tempo nos primeiros segundos. Entender as camadas êÂ© o que te deixa montar hooks novos do zero.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="As 3 camadas empilhadas de um hook: frase falada (o que se ouve), visual hook (o que se vÃª) e text hook (o texto curto na tela), atuando juntas nos primeiros segundos" class="w-full h-auto" role="img" viewbox="0 0 800 240">
+<svg aria-label="As 3 camadas empilhadas de um hook: frase falada (o que se ouve), visual hook (o que se vêÂª) e text hook (o texto curto na tela), atuando juntas nos primeiros segundos" class="w-full h-auto" role="img" viewbox="0 0 800 240">
 <defs>
 <lineargradient id="t1m2-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient>
 <filter height="180%" id="t1m2-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -209,98 +209,98 @@
 <g filter="url(#t1m2-glow)"><rect fill="#0e2018" height="200" rx="18" stroke="url(#t1m2-grad)" stroke-width="2.4" width="300" x="250" y="20"></rect></g>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="400" y="46">o telefone do espectador</text>
 <rect fill="#13241c" height="44" rx="10" stroke="#34d399" stroke-width="1.6" width="240" x="280" y="60"></rect>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="400" y="80">ðŸ’¬ Frase falada</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="400" y="80">ê°Å¸âÂ¬ Frase falada</text>
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="400" y="97">o que se OUVE</text>
 <rect fill="#13241c" height="44" rx="10" stroke="#38bdf8" stroke-width="1.6" width="240" x="280" y="112"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="400" y="132">ðŸŽ¬ Visual Hook</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="400" y="149">o que se VÃŠ</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="400" y="132">ê°Å¸Å½Â¬ Visual Hook</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="400" y="149">o que se VêÅ </text>
 <rect fill="#13241c" height="44" rx="10" stroke="#34d399" stroke-width="1.6" width="240" x="280" y="164"></rect>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="400" y="184">ðŸ”¤ Text Hook</text>
-<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="400" y="201">o que se LÃŠ na tela</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="400" y="184">ê°Å¸âÂ¤ Text Hook</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10" text-anchor="middle" x="400" y="201">o que se LêÅ  na tela</text>
 </svg>
 </div>
-<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§ </span> As 3 camadas</h3><p class="text-neutral-300 mb-3 text-sm">Elas atuam em canais sensoriais diferentes â€” ouvido, olho e leitura â€” e por isso se reforÃ§am.</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>ðŸ’¬ Frase falada</strong> (spoken line): o que vocÃª narra ou diz no inÃ­cio. Ã‰ a tensÃ£o verbal.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>ðŸŽ¬ Visual Hook:</strong> a cena/imagem que aparece â€” o que trava o dedo antes do Ã¡udio.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>ðŸ”¤ Text Hook:</strong> o texto curto (2-3 palavras) sobreposto na tela, pra quem assiste sem som.</span></li></ul></div>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> As 3 camadas</h3><p class="text-neutral-300 mb-3 text-sm">Elas atuam em canais sensoriais diferentes ê¢â¬â ouvido, olho e leitura ê¢â¬â e por isso se reforêÂ§am.</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>ê°Å¸âÂ¬ Frase falada</strong> (spoken line): o que vocêÂª narra ou diz no inêÂ­cio. êâ° a tensêÂ£o verbal.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>ê°Å¸Å½Â¬ Visual Hook:</strong> a cena/imagem que aparece ê¢â¬â o que trava o dedo antes do êÂ¡udio.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>ê°Å¸âÂ¤ Text Hook:</strong> o texto curto (2-3 palavras) sobreposto na tela, pra quem assiste sem som.</span></li></ul></div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
-<thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Camada</th><th class="px-4 py-3 font-semibold">Canal</th><th class="px-4 py-3 font-semibold">FunÃ§Ã£o</th><th class="px-4 py-3 font-semibold">Exemplo</th></tr></thead>
-<tbody class="divide-y divide-dark-600"><tr class="bg-dark-800"><td class="px-4 py-3 font-medium text-neutral-100">Frase falada</td><td class="px-4 py-3 text-neutral-300">ouvido</td><td class="px-4 py-3 text-neutral-300">tensÃ£o verbal, lacuna</td><td class="px-4 py-3 text-neutral-300">"â€¦mas nÃ£o Ã© isso que choca"</td></tr><tr class="bg-dark-800"><td class="px-4 py-3 font-medium text-neutral-100">Visual Hook</td><td class="px-4 py-3 text-neutral-300">olho</td><td class="px-4 py-3 text-neutral-300">para o dedo no frame 0</td><td class="px-4 py-3 text-neutral-300">cadeira vazia + "PosiÃ§Ã£o Encerrada"</td></tr><tr class="bg-dark-800"><td class="px-4 py-3 font-medium text-neutral-100">Text Hook</td><td class="px-4 py-3 text-neutral-300">leitura</td><td class="px-4 py-3 text-neutral-300">hook no mudo</td><td class="px-4 py-3 text-neutral-300">AI Took the Job</td></tr></tbody>
+<thead class="bg-dark-700/60 text-emerald-400"><tr><th class="px-4 py-3 font-semibold">Camada</th><th class="px-4 py-3 font-semibold">Canal</th><th class="px-4 py-3 font-semibold">FunêÂ§êÂ£o</th><th class="px-4 py-3 font-semibold">Exemplo</th></tr></thead>
+<tbody class="divide-y divide-dark-600"><tr class="bg-dark-800"><td class="px-4 py-3 font-medium text-neutral-100">Frase falada</td><td class="px-4 py-3 text-neutral-300">ouvido</td><td class="px-4 py-3 text-neutral-300">tensêÂ£o verbal, lacuna</td><td class="px-4 py-3 text-neutral-300">"ê¢â¬Â¦mas nêÂ£o êÂ© isso que choca"</td></tr><tr class="bg-dark-800"><td class="px-4 py-3 font-medium text-neutral-100">Visual Hook</td><td class="px-4 py-3 text-neutral-300">olho</td><td class="px-4 py-3 text-neutral-300">para o dedo no frame 0</td><td class="px-4 py-3 text-neutral-300">cadeira vazia + "PosiêÂ§êÂ£o Encerrada"</td></tr><tr class="bg-dark-800"><td class="px-4 py-3 font-medium text-neutral-100">Text Hook</td><td class="px-4 py-3 text-neutral-300">leitura</td><td class="px-4 py-3 text-neutral-300">hook no mudo</td><td class="px-4 py-3 text-neutral-300">AI Took the Job</td></tr></tbody>
 </table>
 </div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Por que 3 e nÃ£o 1</h3><p class="text-neutral-300 text-sm">85% das pessoas comeÃ§am vÃ­deos no mudo. Sem Text Hook e Visual, elas nunca ouvem sua melhor frase. As 3 camadas garantem que o hook funcione com ou sem som.</p></div>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Por que 3 e nêÂ£o 1</h3><p class="text-neutral-300 text-sm">85% das pessoas comeêÂ§am vêÂ­deos no mudo. Sem Text Hook e Visual, elas nunca ouvem sua melhor frase. As 3 camadas garantem que o hook funcione com ou sem som.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">Camada 1 â€” a frase falada (spoken line)</h2>
+<h2 class="text-2xl font-bold">Camada 1 ê¢â¬â a frase falada (spoken line)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p1">A <strong class="text-emerald-400">frase falada</strong> Ã© a linha que vocÃª narra nos primeiros segundos. Ã‰ onde mora a tensÃ£o verbal â€” a lacuna que exige resposta.</p>
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Spoken line â‰  legenda</h3><p class="text-neutral-300 text-sm">A frase falada Ã© o roteiro do que vocÃª DIZ. A legenda automÃ¡tica transcreve isso, mas o Text Hook (camada 3) Ã© diferente: Ã© um resumo curtÃ­ssimo, escolhido a dedo, em destaque.</p></div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> O que faz uma boa frase falada</h3><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>Cabe em ~2 segundos de fala (curta).</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>Abre uma lacuna ("â€¦mas nÃ£o Ã© isso que choca").</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>Usa especÃ­fico (nÃºmero, nome, valor) em vez de adjetivo vago.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>Termina deixando a pergunta no ar, nÃ£o a resposta.</span></li></ul></div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-t2-p1">A <strong class="text-emerald-400">frase falada</strong> êÂ© a linha que vocêÂª narra nos primeiros segundos. êâ° onde mora a tensêÂ£o verbal ê¢â¬â a lacuna que exige resposta.</p>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Spoken line ê¢â°Â  legenda</h3><p class="text-neutral-300 text-sm">A frase falada êÂ© o roteiro do que vocêÂª DIZ. A legenda automêÂ¡tica transcreve isso, mas o Text Hook (camada 3) êÂ© diferente: êÂ© um resumo curtêÂ­ssimo, escolhido a dedo, em destaque.</p></div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> O que faz uma boa frase falada</h3><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Cabe em ~2 segundos de fala (curta).</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Abre uma lacuna ("ê¢â¬Â¦mas nêÂ£o êÂ© isso que choca").</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Usa especêÂ­fico (nêÂºmero, nome, valor) em vez de adjetivo vago.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Termina deixando a pergunta no ar, nêÂ£o a resposta.</span></li></ul></div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">âœ“ Frase falada forte</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>"Pedi o impossÃ­vel pra IAâ€¦ ela fez em 4 segundos."</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>"Perdi US$50 mil numa semanaâ€¦ e faria de novo."</span></li></ul></div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">âœ— Frase falada fraca</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Hoje vou mostrar umas coisas legais de IA."</span></li><li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>"Investir Ã© importante, hoje vamos falar sobre dinheiro."</span></li></ul></div>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Frase falada forte</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>"Pedi o impossêÂ­vel pra IAê¢â¬Â¦ ela fez em 4 segundos."</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>"Perdi US$50 mil numa semanaê¢â¬Â¦ e faria de novo."</span></li></ul></div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">ê¢Åâ Frase falada fraca</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Hoje vou mostrar umas coisas legais de IA."</span></li><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Investir êÂ© importante, hoje vamos falar sobre dinheiro."</span></li></ul></div>
 </div>
 <details class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6 group">
-<summary class="cursor-pointer font-semibold text-emerald-400 flex items-center gap-2 list-none"><span class="transition-transform group-open:rotate-90">â–¸</span> Indo mais fundo: 4 aberturas que sempre abrem lacuna</summary>
-<div class="mt-4 text-neutral-300 text-sm space-y-3"><ul class="space-y-2"><li>â€¢ <strong>"Most people think Xâ€¦"</strong> â†’ contraria uma crenÃ§a.</li><li>â€¢ <strong>"I [resultado absurdo]â€¦"</strong> â†’ prova pessoal + curiosidade.</li><li>â€¢ <strong>"This [coisa] can [feito impossÃ­vel]â€¦"</strong> â†’ demonstraÃ§Ã£o.</li><li>â€¢ <strong>"The [superlativo] â€¦ nÃ£o Ã© onde se espera."</strong> â†’ quebra de expectativa.</li></ul></div>
+<summary class="cursor-pointer font-semibold text-emerald-400 flex items-center gap-2 list-none"><span class="transition-transform group-open:rotate-90">ê¢âÂ¸</span> Indo mais fundo: 4 aberturas que sempre abrem lacuna</summary>
+<div class="mt-4 text-neutral-300 text-sm space-y-3"><ul class="space-y-2"><li>ê¢â¬Â¢ <strong>"Most people think Xê¢â¬Â¦"</strong> ê¢â â contraria uma crenêÂ§a.</li><li>ê¢â¬Â¢ <strong>"I [resultado absurdo]ê¢â¬Â¦"</strong> ê¢â â prova pessoal + curiosidade.</li><li>ê¢â¬Â¢ <strong>"This [coisa] can [feito impossêÂ­vel]ê¢â¬Â¦"</strong> ê¢â â demonstraêÂ§êÂ£o.</li><li>ê¢â¬Â¢ <strong>"The [superlativo] ê¢â¬Â¦ nêÂ£o êÂ© onde se espera."</strong> ê¢â â quebra de expectativa.</li></ul></div>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">Camada 2 â€” o Visual Hook</h2>
+<h2 class="text-2xl font-bold">Camada 2 ê¢â¬â o Visual Hook</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p1">O <strong class="text-emerald-400">Visual Hook</strong> Ã© a cena que aparece na tela no segundo zero. Muitas vezes Ã© o que REALMENTE para o dedo â€” antes do cÃ©rebro processar qualquer palavra.</p>
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Visual Hook em uma frase</h3><p class="text-neutral-300 text-sm">Ã‰ a imagem ou micro-cena que ilustra (ou contrasta com) a frase falada: uma cadeira de escritÃ³rio vazia, um grÃ¡fico despencando em vermelho, um cofrinho quebrando. Concreto, com tensÃ£o, e legÃ­vel em telinha de celular.</p></div>
-<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§ </span> 3 tipos de Visual Hook que funcionam</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Mostra a consequÃªncia:</strong> "PosiÃ§Ã£o Encerrada" na tela, conta bancÃ¡ria despencando.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>Cria contraste:</strong> ChatGPT Ã— UI ultra-futurista lado a lado.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>TransformaÃ§Ã£o rÃ¡pida:</strong> US$100 virando barras de ouro, halter virando frigideira.</span></li></ul></div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-t3-p1">O <strong class="text-emerald-400">Visual Hook</strong> êÂ© a cena que aparece na tela no segundo zero. Muitas vezes êÂ© o que REALMENTE para o dedo ê¢â¬â antes do cêÂ©rebro processar qualquer palavra.</p>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Visual Hook em uma frase</h3><p class="text-neutral-300 text-sm">êâ° a imagem ou micro-cena que ilustra (ou contrasta com) a frase falada: uma cadeira de escritêÂ³rio vazia, um grêÂ¡fico despencando em vermelho, um cofrinho quebrando. Concreto, com tensêÂ£o, e legêÂ­vel em telinha de celular.</p></div>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> 3 tipos de Visual Hook que funcionam</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Mostra a consequêÂªncia:</strong> "PosiêÂ§êÂ£o Encerrada" na tela, conta bancêÂ¡ria despencando.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Cria contraste:</strong> ChatGPT êâ UI ultra-futurista lado a lado.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>TransformaêÂ§êÂ£o rêÂ¡pida:</strong> US$100 virando barras de ouro, halter virando frigideira.</span></li></ul></div>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸ”¬ Visual carregando o hook sozinho</span></div>
+<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ê°Å¸âÂ¬ Visual carregando o hook sozinho</span></div>
 <div class="p-5 space-y-2 font-mono text-sm">
-<p class="text-neutral-200"><span class="text-emerald-400">ðŸ’¬ Falada:</span> "Esse truque clona sua voz em 3 segundos."</p>
-<p class="text-neutral-200"><span class="text-sky-400">ðŸŽ¬ Visual:</span> onda de Ã¡udio transformando de uma voz em outra</p>
-<p class="text-neutral-200"><span class="text-primary">ðŸ”¤ Texto:</span> Voice Cloning</p>
+<p class="text-neutral-200"><span class="text-emerald-400">ê°Å¸âÂ¬ Falada:</span> "Esse truque clona sua voz em 3 segundos."</p>
+<p class="text-neutral-200"><span class="text-sky-400">ê°Å¸Å½Â¬ Visual:</span> onda de êÂ¡udio transformando de uma voz em outra</p>
+<p class="text-neutral-200"><span class="text-primary">ê°Å¸âÂ¤ Texto:</span> Voice Cloning</p>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-400 text-sm">Mesmo sem som, a onda mudando "conta" a histÃ³ria â€” o visual jÃ¡ Ã© o hook.</div></div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> No curso, cada hook tem uma imagem de referÃªncia</h3><p class="text-neutral-300 text-sm">Na Trilha 2, vocÃª vÃª uma imagem gerada por IA pra cada um dos 165 Visual Hooks â€” exatamente pra vocÃª visualizar a cena antes de gravar.</p></div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-400 text-sm">Mesmo sem som, a onda mudando "conta" a histêÂ³ria ê¢â¬â o visual jêÂ¡ êÂ© o hook.</div></div>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> No curso, cada hook tem uma imagem de referêÂªncia</h3><p class="text-neutral-300 text-sm">Na Trilha 2, vocêÂª vêÂª uma imagem gerada por IA pra cada um dos 165 Visual Hooks ê¢â¬â exatamente pra vocêÂª visualizar a cena antes de gravar.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">Camada 3 â€” o Text Hook (overlay)</h2>
+<h2 class="text-2xl font-bold">Camada 3 ê¢â¬â o Text Hook (overlay)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p1">O <strong class="text-emerald-400">Text Hook</strong> Ã© o texto curto que fica sobreposto na tela â€” geralmente 2 a 3 palavras grandes. Ã‰ o hook pra quem assiste no mudo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-t4-p1">O <strong class="text-emerald-400">Text Hook</strong> êÂ© o texto curto que fica sobreposto na tela ê¢â¬â geralmente 2 a 3 palavras grandes. êâ° o hook pra quem assiste no mudo.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Com o som desligado, a frase falada some, mas o Visual Hook e o Text Hook continuam funcionando â€” por isso o hook precisa das 3 camadas" class="w-full h-auto" role="img" viewbox="0 0 800 200">
+<svg aria-label="Com o som desligado, a frase falada some, mas o Visual Hook e o Text Hook continuam funcionando ê¢â¬â por isso o hook precisa das 3 camadas" class="w-full h-auto" role="img" viewbox="0 0 800 200">
 <defs>
 <lineargradient id="t1snd-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient>
 <pattern height="32" id="t1snd-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#34d399" opacity="0.10" r="1.3"></circle></pattern>
 </defs>
 <rect fill="url(#t1snd-grid)" height="200" width="800" x="0" y="0"></rect>
 <rect fill="#1a1a2e" height="140" rx="14" stroke="#4b5563" stroke-width="2" width="300" x="60" y="30"></rect>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="210" y="24">85% assistem no MUDO ðŸ”‡</text>
-<text fill="#6b7280" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" text-decoration="line-through" x="210" y="72">ðŸ’¬ frase falada (nÃ£o ouvem)</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="210" y="24">85% assistem no MUDO ê°Å¸ââ¡</text>
+<text fill="#6b7280" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" text-decoration="line-through" x="210" y="72">ê°Å¸âÂ¬ frase falada (nêÂ£o ouvem)</text>
 <rect fill="#0e1622" height="30" rx="8" stroke="#38bdf8" stroke-width="1.5" width="240" x="90" y="92"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="210" y="112">ðŸŽ¬ Visual Hook (veem)</text>
+<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="210" y="112">ê°Å¸Å½Â¬ Visual Hook (veem)</text>
 <rect fill="#13241c" height="26" rx="8" stroke="#34d399" stroke-width="1.5" width="180" x="120" y="130"></rect>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="210" y="148">ðŸ”¤ AI Took the Job</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle" x="210" y="148">ê°Å¸âÂ¤ AI Took the Job</text>
 <g filter="url(#t1snd-grad)"></g>
 <path d="M410,100 L470,100" marker-end="url(#t1snd-ah)" stroke="#34d399" stroke-width="2.5"></path>
 <defs><marker id="t1snd-ah" markerheight="8" markerwidth="8" orient="auto" refx="6" refy="4"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#34d399"></path></marker></defs>
@@ -309,98 +309,98 @@
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="625" y="115">visual + texto seguram sem som</text>
 </svg>
 </div>
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ðŸ†•</span> Novo aqui? Text Hook em uma frase</h3><p class="text-neutral-300 text-sm">Ã‰ o resumo brutalmente curto da promessa, em destaque visual: "AI Took the Job", "Lost 50K", "Passive Income Trap". NÃ£o Ã© a legenda inteira â€” Ã© a manchete.</p></div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ðŸ“Š</span> Regras do Text Hook</h3><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>Curto: 2-3 palavras. Se nÃ£o cabe num olhar, Ã© longo demais.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>Alto contraste, fonte grande, no terÃ§o superior ou central.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>ReforÃ§a a tensÃ£o da frase falada, nÃ£o repete ela inteira.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">â€¢</span><span>Aparece jÃ¡ no frame 0, junto com o visual.</span></li></ul></div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> English vs PortuguÃªs</h3><p class="text-neutral-300 text-sm">Os Text Hooks do material vÃªm em inglÃªs (mercado global). VocÃª pode usÃ¡-los assim ou adaptar: "Lost 50K" â†’ "Perdi 50 mil". Na Trilha 2 cada card mostra o original + a versÃ£o PT-BR.</p></div>
-<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-2#q1">
-<p class="font-medium mb-1 flex items-center gap-2"><span aria-hidden="true">ðŸ§©</span> Checagem rÃ¡pida <span class="text-xs text-neutral-500 font-normal">(opcional, nÃ£o trava o avanÃ§o)</span></p>
-<p class="text-neutral-300 text-sm mb-4">85% das pessoas comeÃ§am vÃ­deos no mudo. Qual camada NÃƒO chega nelas?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">A) O Visual Hook</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">B) A frase falada</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">C) O Text Hook</button>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Text Hook em uma frase</h3><p class="text-neutral-300 text-sm">êâ° o resumo brutalmente curto da promessa, em destaque visual: "AI Took the Job", "Lost 50K", "Passive Income Trap". NêÂ£o êÂ© a legenda inteira ê¢â¬â êÂ© a manchete.</p></div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Regras do Text Hook</h3><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Curto: 2-3 palavras. Se nêÂ£o cabe num olhar, êÂ© longo demais.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Alto contraste, fonte grande, no terêÂ§o superior ou central.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>ReforêÂ§a a tensêÂ£o da frase falada, nêÂ£o repete ela inteira.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Aparece jêÂ¡ no frame 0, junto com o visual.</span></li></ul></div>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> English vs PortuguêÂªs</h3><p class="text-neutral-300 text-sm">Os Text Hooks do material vêÂªm em inglêÂªs (mercado global). VocêÂª pode usêÂ¡-los assim ou adaptar: "Lost 50K" ê¢â â "Perdi 50 mil". Na Trilha 2 cada card mostra o original + a versêÂ£o PT-BR.</p></div>
+<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-2#q1">
+<p class="font-medium mb-1 flex items-center gap-2"><span aria-hidden="true">ê°Å¸Â§Â©</span> Checagem rêÂ¡pida <span class="text-xs text-neutral-500 font-normal">(opcional, nêÂ£o trava o avanêÂ§o)</span></p>
+<p class="text-neutral-300 text-sm mb-4">85% das pessoas comeêÂ§am vêÂ­deos no mudo. Qual camada NêÆO chega nelas?</p>
+<div class="ARCKHê-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">A) O Visual Hook</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">B) A frase falada</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">C) O Text Hook</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">Como as 3 camadas se reforÃ§am (e os erros comuns)</h2>
+<h2 class="text-2xl font-bold">Como as 3 camadas se reforêÂ§am (e os erros comuns)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p1">A mÃ¡gica nÃ£o estÃ¡ em cada camada isolada, e sim na <strong>sobreposiÃ§Ã£o</strong>. Quando as trÃªs apontam pra mesma tensÃ£o, o hook fica difÃ­cil de ignorar.</p>
-<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§ </span> Empilhamento certo â€” exemplo</h3><p class="text-neutral-300 mb-3 text-sm">Hook "AI Took the Job":</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span>ðŸ’¬ Falada: "A IA substituiu um cargo de US$200 milâ€¦ mas o chocante nÃ£o Ã© isso."</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span>ðŸŽ¬ Visual: cadeira de escritÃ³rio vazia, tela com aviso "PosiÃ§Ã£o Encerrada".</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span>ðŸ”¤ Texto: AI Took the Job.</span></li></ul></div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-t5-p1">A mêÂ¡gica nêÂ£o estêÂ¡ em cada camada isolada, e sim na <strong>sobreposiêÂ§êÂ£o</strong>. Quando as trêÂªs apontam pra mesma tensêÂ£o, o hook fica difêÂ­cil de ignorar.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> Empilhamento certo ê¢â¬â exemplo</h3><p class="text-neutral-300 mb-3 text-sm">Hook "AI Took the Job":</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span>ê°Å¸âÂ¬ Falada: "A IA substituiu um cargo de US$200 milê¢â¬Â¦ mas o chocante nêÂ£o êÂ© isso."</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span>ê°Å¸Å½Â¬ Visual: cadeira de escritêÂ³rio vazia, tela com aviso "PosiêÂ§êÂ£o Encerrada".</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span>ê°Å¸âÂ¤ Texto: AI Took the Job.</span></li></ul></div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">âœ“ Camadas alinhadas</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>As 3 apontam pra mesma ideia (ameaÃ§a do emprego).</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Visual concreto que dÃ¡ pra "ler" em 1 segundo.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">âœ“</span><span>Texto curto que reforÃ§a sem repetir a fala.</span></li></ul></div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">âœ— Camadas brigando</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Fala fala de IA, visual mostra paisagem genÃ©rica.</span></li><li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Texto longo demais (uma frase inteira na tela).</span></li><li class="flex items-start space-x-2"><span class="text-red-400">âœ—</span><span>Visual bonito mas sem tensÃ£o nenhuma.</span></li></ul></div>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Camadas alinhadas</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>As 3 apontam pra mesma ideia (ameaêÂ§a do emprego).</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Visual concreto que dêÂ¡ pra "ler" em 1 segundo.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Texto curto que reforêÂ§a sem repetir a fala.</span></li></ul></div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">ê¢Åâ Camadas brigando</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Fala fala de IA, visual mostra paisagem genêÂ©rica.</span></li><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Texto longo demais (uma frase inteira na tela).</span></li><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Visual bonito mas sem tensêÂ£o nenhuma.</span></li></ul></div>
 </div>
 <details class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6 group">
-<summary class="cursor-pointer font-semibold text-emerald-400 flex items-center gap-2 list-none"><span class="transition-transform group-open:rotate-90">â–¸</span> Indo mais fundo: o teste dos 3 cortes</summary>
-<div class="mt-4 text-neutral-300 text-sm space-y-3"><p>Pegue seu hook pronto e faÃ§a 3 testes isolados: <strong>(1)</strong> leia sÃ³ o Text Hook â€” desperta curiosidade sozinho? <strong>(2)</strong> veja sÃ³ o Visual no mudo â€” dÃ¡ pra entender a tensÃ£o? <strong>(3)</strong> ouÃ§a sÃ³ a fala de olhos fechados â€” abre uma lacuna? Se passar nos trÃªs, suas camadas estÃ£o alinhadas e o hook funciona em qualquer condiÃ§Ã£o de consumo.</p></div>
+<summary class="cursor-pointer font-semibold text-emerald-400 flex items-center gap-2 list-none"><span class="transition-transform group-open:rotate-90">ê¢âÂ¸</span> Indo mais fundo: o teste dos 3 cortes</summary>
+<div class="mt-4 text-neutral-300 text-sm space-y-3"><p>Pegue seu hook pronto e faêÂ§a 3 testes isolados: <strong>(1)</strong> leia sêÂ³ o Text Hook ê¢â¬â desperta curiosidade sozinho? <strong>(2)</strong> veja sêÂ³ o Visual no mudo ê¢â¬â dêÂ¡ pra entender a tensêÂ£o? <strong>(3)</strong> ouêÂ§a sêÂ³ a fala de olhos fechados ê¢â¬â abre uma lacuna? Se passar nos trêÂªs, suas camadas estêÂ£o alinhadas e o hook funciona em qualquer condiêÂ§êÂ£o de consumo.</p></div>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-2#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ExercÃ­cio: monte suas 3 camadas</h2>
+<h2 class="text-2xl font-bold">ExercêÂ­cio: monte suas 3 camadas</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p1">Hora de praticar. Pegue uma ideia sua e preencha as 3 camadas â€” esse Ã© exatamente o formato que vocÃª vai reusar pro resto da vida.</p>
-<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ðŸ§ </span> Template das 3 camadas</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>ðŸ’¬ Frase falada:</strong> _________ (curta, com lacuna + especÃ­fico)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>ðŸŽ¬ Visual Hook:</strong> _________ (cena concreta com tensÃ£o)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">â€¢</span><span><strong>ðŸ”¤ Text Hook:</strong> _________ (2-3 palavras)</span></li></ul></div>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-2-t6-p1">Hora de praticar. Pegue uma ideia sua e preencha as 3 camadas ê¢â¬â esse êÂ© exatamente o formato que vocêÂª vai reusar pro resto da vida.</p>
+<div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> Template das 3 camadas</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>ê°Å¸âÂ¬ Frase falada:</strong> _________ (curta, com lacuna + especêÂ­fico)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>ê°Å¸Å½Â¬ Visual Hook:</strong> _________ (cena concreta com tensêÂ£o)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>ê°Å¸âÂ¤ Text Hook:</strong> _________ (2-3 palavras)</span></li></ul></div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h4 class="font-semibold text-white mb-3">Exemplo preenchido (nicho fitness)</h4>
 <div class="bg-dark-700 rounded-lg p-4 font-mono text-sm space-y-1">
-<p class="text-emerald-400">ðŸ’¬ "O melhor treino nÃ£o Ã© na academiaâ€¦ Ã© na sua cozinha."</p>
-<p class="text-sky-400">ðŸŽ¬ halter se transformando numa frigideira</p>
-<p class="text-primary">ðŸ”¤ Kitchen Gains</p>
+<p class="text-emerald-400">ê°Å¸âÂ¬ "O melhor treino nêÂ£o êÂ© na academiaê¢â¬Â¦ êÂ© na sua cozinha."</p>
+<p class="text-sky-400">ê°Å¸Å½Â¬ halter se transformando numa frigideira</p>
+<p class="text-primary">ê°Å¸âÂ¤ Kitchen Gains</p>
 </div>
 </div>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 overflow-hidden mb-6">
-<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ðŸ”¬ Mesmo exercÃ­cio, nicho finanÃ§as</span></div>
+<div class="px-5 py-3 bg-emerald-900/20 border-b border-emerald-500/30"><span class="text-emerald-400 font-semibold text-sm">ê°Å¸âÂ¬ Mesmo exercêÂ­cio, nicho finanêÂ§as</span></div>
 <div class="p-5 space-y-2 font-mono text-sm">
-<p class="text-neutral-200"><span class="text-emerald-400">ðŸ’¬ Falada:</span> "Sua conta poupanÃ§a estÃ¡ te custando dinheiro."</p>
-<p class="text-neutral-200"><span class="text-sky-400">ðŸŽ¬ Visual:</span> cofre de banco vazando notas pelo chÃ£o</p>
-<p class="text-neutral-200"><span class="text-primary">ðŸ”¤ Texto:</span> Losing Money</p>
+<p class="text-neutral-200"><span class="text-emerald-400">ê°Å¸âÂ¬ Falada:</span> "Sua conta poupanêÂ§a estêÂ¡ te custando dinheiro."</p>
+<p class="text-neutral-200"><span class="text-sky-400">ê°Å¸Å½Â¬ Visual:</span> cofre de banco vazando notas pelo chêÂ£o</p>
+<p class="text-neutral-200"><span class="text-primary">ê°Å¸âÂ¤ Texto:</span> Losing Money</p>
 </div>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-400 text-sm">Falada com paradoxo (poupanÃ§a que custa), visual de perda concreta, texto-manchete de 2 palavras.</div></div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ’¡</span> Checagem rÃ¡pida</h3><p class="text-neutral-300 text-sm">Leia sÃ³ o Text Hook: ele sozinho desperta curiosidade? Olhe sÃ³ o Visual: dÃ¡ pra entender a tensÃ£o sem som? Se sim nos dois, suas camadas estÃ£o fortes.</p></div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-400 text-sm">Falada com paradoxo (poupanêÂ§a que custa), visual de perda concreta, texto-manchete de 2 palavras.</div></div>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Checagem rêÂ¡pida</h3><p class="text-neutral-300 text-sm">Leia sêÂ³ o Text Hook: ele sozinho desperta curiosidade? Olhe sêÂ³ o Visual: dêÂ¡ pra entender a tensêÂ£o sem som? Se sim nos dois, suas camadas estêÂ£o fortes.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-read-icon">â—‹</span>
-<span class="ARCKHÉ-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
+<span class="ARCKHê-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸŽ“</span> Resumo do mÃ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do mêÂ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">3 camadas</strong><span class="text-neutral-400"> â€” frase falada, Visual Hook e Text Hook, atuando juntas.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">Som opcional</strong><span class="text-neutral-400"> â€” o hook precisa funcionar no mudo (visual + texto).</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">Alinhamento</strong><span class="text-neutral-400"> â€” as 3 camadas apontam pra mesma tensÃ£o.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">âœ“</span><div><strong class="text-white">Template reutilizÃ¡vel</strong><span class="text-neutral-400"> â€” vocÃª jÃ¡ sabe montar suas prÃ³prias 3 camadas.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">3 camadas</strong><span class="text-neutral-400"> ê¢â¬â frase falada, Visual Hook e Text Hook, atuando juntas.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Som opcional</strong><span class="text-neutral-400"> ê¢â¬â o hook precisa funcionar no mudo (visual + texto).</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Alinhamento</strong><span class="text-neutral-400"> ê¢â¬â as 3 camadas apontam pra mesma tensêÂ£o.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Template reutilizêÂ¡vel</strong><span class="text-neutral-400"> ê¢â¬â vocêÂª jêÂ¡ sabe montar suas prêÂ³prias 3 camadas.</span></div></div>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">â† Voltar para a trilha</a>
-<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-3.html">MÃ³dulo 1.3 â†’</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para a trilha</a>
+<a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="modulo-1-3.html">MêÂ³dulo 1.3 ê¢â â</a>
 </div>
 </div>
 </section>
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
 </div>
 </footer>
 <script>
@@ -432,12 +432,12 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-      ARCKHÉ.registerCheck("modulo-1-2#q1", { answer: 1, explain: {"0":"O visual Ã© exatamente o que funciona no mudo â€” chega sim.","1":"Isso. Sem som, a frase falada nÃ£o Ã© ouvida â€” por isso visual + texto sÃ£o obrigatÃ³rios.","2":"O texto na tela Ã© lido mesmo sem som â€” chega."} });
+      if (window.ARCKHê && ARCKHê.registerCheck) {
+      ARCKHê.registerCheck("modulo-1-2#q1", { answer: 1, explain: {"0":"O visual êÂ© exatamente o que funciona no mudo ê¢â¬â chega sim.","1":"Isso. Sem som, a frase falada nêÂ£o êÂ© ouvida ê¢â¬â por isso visual + texto sêÂ£o obrigatêÂ³rios.","2":"O texto na tela êÂ© lido mesmo sem som ê¢â¬â chega."} });
       }
     });
   </script>

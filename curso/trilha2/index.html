@@ -4,41 +4,41 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHÉ-course"/>
-<title>Trilha 2: TÃ©cnicas | 33 Viral Hooks</title>
+<meta content="viralhooks" name="ARCKHê-course"/>
+<title>Trilha 2: TêÂ©cnicas | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -60,8 +60,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
-  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fÃ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TÃ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanÃ§as & NegÃ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaÃºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanÃ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
+<script data-ARCKHê-manifest="" type="application/json">
+  {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
     body { font-family: 'Inter', sans-serif; }
@@ -125,27 +125,27 @@
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸª</span>
+<span class="text-2xl">ê°Å¸ÂªÂ</span>
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
-<span class="sm:hidden">T2</span><span class="hidden sm:inline">TÃ©cnicas</span>
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">TêÂ©cnicas</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
-<span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanÃ§ado</span>
+<span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span>
 </a>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
@@ -162,8 +162,8 @@
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">TRILHA 2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸŽ¯ TÃ©cnicas â€” os 165 hooks</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Os 33 viral hooks de cada um dos 5 nichos mais populares, com a frase falada, o visual e o texto na tela â€” e uma imagem de referÃªncia gerada pra cada exemplo. Agrupados pelos 5 padrÃµes que fazem o dedo parar.</p>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Å½Â¯ TêÂ©cnicas ê¢â¬â os 165 hooks</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">Os 33 viral hooks de cada um dos 5 nichos mais populares, com a frase falada, o visual e o texto na tela ê¢â¬â e uma imagem de referêÂªncia gerada pra cada exemplo. Agrupados pelos 5 padrêÂµes que fazem o dedo parar.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">5</div>
@@ -175,18 +175,18 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">30</div>
-<div class="text-xs text-neutral-400">SeÃ§Ãµes</div>
+<div class="text-xs text-neutral-400">SeêÂ§êÂµes</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">~2h</div>
-<div class="text-xs text-neutral-400">DuraÃ§Ã£o</div>
+<div class="text-xs text-neutral-400">DuraêÂ§êÂ£o</div>
 </div>
 </div>
 </div>
 </header>
 <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Os 5 nichos da trilha 2: AI, FinanÃ§as, SaÃºde, Autodesenvolvimento e Viagem â€” cada um com 33 hooks" class="w-full h-auto" role="img" viewbox="0 0 900 220">
+<svg aria-label="Os 5 nichos da trilha 2: AI, FinanêÂ§as, SaêÂºde, Autodesenvolvimento e Viagem ê¢â¬â cada um com 33 hooks" class="w-full h-auto" role="img" viewbox="0 0 900 220">
 <defs>
 <lineargradient id="t2h-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <filter height="180%" id="t2h-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -195,16 +195,16 @@
 <rect fill="url(#t2h-grid)" height="220" width="900" x="0" y="0"></rect>
 <g filter="url(#t2h-glow)"><rect fill="#0e1622" height="56" rx="14" stroke="url(#t2h-grad)" stroke-width="2.4" width="180" x="360" y="20"></rect></g>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="450" y="46">165 VIRAL HOOKS</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="450" y="64">5 nichos Ã— 33</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="450" y="64">5 nichos êâ 33</text>
 <g fill="none" opacity="0.5" stroke="#38bdf8" stroke-width="2">
 <path d="M450,76 C 200,110 150,120 130,150"></path><path d="M450,76 C 320,120 300,130 290,150"></path>
 <path d="M450,76 L450,150"></path><path d="M450,76 C 580,120 600,130 610,150"></path><path d="M450,76 C 700,110 750,120 770,150"></path>
 </g>
-<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="90" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="150" y="174">ðŸ¤–</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="150" y="194">AI Â· 33</text>
-<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="250" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="310" y="174">ðŸ’°</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="310" y="194">FinanÃ§as Â· 33</text>
-<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="410" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="470" y="174">ðŸ’ª</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="470" y="194">SaÃºde Â· 33</text>
-<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="570" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="630" y="174">ðŸš€</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="630" y="194">Cresc. Â· 33</text>
-<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="730" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="790" y="174">âœˆï¸</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="790" y="194">Viagem Â· 33</text>
+<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="90" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="150" y="174">ê°Å¸Â¤â</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="150" y="194">AI êÂ· 33</text>
+<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="250" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="310" y="174">ê°Å¸âÂ°</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="310" y="194">FinanêÂ§as êÂ· 33</text>
+<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="410" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="470" y="174">ê°Å¸âÂª</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="470" y="194">SaêÂºde êÂ· 33</text>
+<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="570" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="630" y="174">ê°Å¸Å¡â¬</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="630" y="194">Cresc. êÂ· 33</text>
+<rect fill="#0e1622" height="54" rx="12" stroke="#60a5fa" stroke-width="1.8" width="120" x="730" y="150"></rect><text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" text-anchor="middle" x="790" y="174">ê¢ÅËê¯Â¸Â</text><text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="790" y="194">Viagem êÂ· 33</text>
 </svg>
 </div>
 <section class="mb-12">
@@ -212,123 +212,123 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-1">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.1</span><span class="text-xs text-neutral-500">~25 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ¤– AI &amp; Technology</h3>
-<p class="text-xs text-neutral-400">33 hooks, 5 padrÃµes</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Â¤â AI &amp; Technology</h3>
+<p class="text-xs text-neutral-400">33 hooks, 5 padrêÂµes</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-2">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.2</span><span class="text-xs text-neutral-500">~25 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ’° FinanÃ§as &amp; NegÃ³cios</h3>
-<p class="text-xs text-neutral-400">33 hooks, 5 padrÃµes</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âÂ° FinanêÂ§as &amp; NegêÂ³cios</h3>
+<p class="text-xs text-neutral-400">33 hooks, 5 padrêÂµes</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-3">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.3</span><span class="text-xs text-neutral-500">~25 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ’ª SaÃºde &amp; Fitness</h3>
-<p class="text-xs text-neutral-400">33 hooks, 5 padrÃµes</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸âÂª SaêÂºde &amp; Fitness</h3>
+<p class="text-xs text-neutral-400">33 hooks, 5 padrêÂµes</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-4">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.4</span><span class="text-xs text-neutral-500">~25 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸš€ Autodesenvolvimento &amp; Produtividade</h3>
-<p class="text-xs text-neutral-400">33 hooks, 5 padrÃµes</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Å¡â¬ Autodesenvolvimento &amp; Produtividade</h3>
+<p class="text-xs text-neutral-400">33 hooks, 5 padrêÂµes</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-5">
 <div class="flex items-center justify-between mb-2"><span class="text-blue-400 font-bold text-sm">2.5</span><span class="text-xs text-neutral-500">~25 min</span></div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">âœˆï¸ Viagem &amp; Aventura</h3>
-<p class="text-xs text-neutral-400">33 hooks, 5 padrÃµes</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê¢ÅËê¯Â¸Â Viagem &amp; Aventura</h3>
+<p class="text-xs text-neutral-400">33 hooks, 5 padrêÂµes</p>
 </a>
 </div>
 </section>
-<h2 class="text-2xl font-bold mb-6">ConteÃºdo detalhado</h2>
+<h2 class="text-2xl font-bold mb-6">ConteêÂºdo detalhado</h2>
 <div class="bg-dark-800 rounded-xl border border-dark-600 mb-6 scroll-mt-20" id="modulo-2-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold">2.1</span>
 <span class="text-xs text-neutral-500">~25 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ¤– AI &amp; Technology</h3>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Â¤â AI &amp; Technology</h3>
 <p class="text-neutral-400 text-sm">Os 33 hooks de AI &amp; Technology, com imagem, frase falada, visual e texto na tela.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§­</span>
-<div><span class="font-medium">Como AI &amp; Technology prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fÃ³rmula do nicho</span></div>
+<span class="text-lg">ê°Å¸Â§Â­</span>
+<div><span class="font-medium">Como AI &amp; Technology prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fêÂ³rmula do nicho</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A lÃ³gica do nicho: Vender futuro e medo do futuro. O pÃºblico quer nÃ£o ficar pra trÃ¡s â€” entÃ£o o hook entrega ameaÃ§a ("vai te substituir"), espanto ("fez em 4 segundos") ou bastidor proibido ("o que ninguÃ©m percebeu").</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trÃ¡s do nicho Ã© o que faz o hook acertar â€” vocÃª fala com a dor/sonho certo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback, aplicado aos 33 hooks.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A lêÂ³gica do nicho: Vender futuro e medo do futuro. O pêÂºblico quer nêÂ£o ficar pra trêÂ¡s ê¢â¬â entêÂ£o o hook entrega ameaêÂ§a ("vai te substituir"), espanto ("fez em 4 segundos") ou bastidor proibido ("o que ninguêÂ©m percebeu").</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trêÂ¡s do nicho êÂ© o que faz o hook acertar ê¢â¬â vocêÂª fala com a dor/sonho certo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback, aplicado aos 33 hooks.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âš </span>
+<span class="text-lg">ê¢Å¡Â </span>
 <div><span class="font-medium">Medo &amp; alta aposta</span><span class="text-neutral-500 text-sm ml-2">- 8 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">AmeaÃ§a, perda ou risco. O cÃ©rebro nÃ£o consegue ignorar o que parece perigoso â€” Ã© o "scroll stop" mais primitivo. Funciona quando hÃ¡ algo a perder.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œAI Took the Jobâ€, â€œRobot Liedâ€, â€œAI Took Thisâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">AmeaêÂ§a, perda ou risco. O cêÂ©rebro nêÂ£o consegue ignorar o que parece perigoso ê¢â¬â êÂ© o "scroll stop" mais primitivo. Funciona quando hêÂ¡ algo a perder.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅAI Took the Jobê¢â¬Â, ê¢â¬ÅRobot Liedê¢â¬Â, ê¢â¬ÅAI Took Thisê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ”„</span>
-<div><span class="font-medium">Contrarian &amp; quebra de crenÃ§a</span><span class="text-neutral-500 text-sm ml-2">- 9 hooks</span></div>
+<span class="text-lg">ê°Å¸ââ</span>
+<div><span class="font-medium">Contrarian &amp; quebra de crenêÂ§a</span><span class="text-neutral-500 text-sm ml-2">- 9 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeÃ§a concordando com o senso comum e vira a mesa ("â€¦nÃ£o Ã©"). A tensÃ£o entre o que a pessoa acredita e o que vocÃª afirma prende atÃ© a resposta aparecer.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œWrong Questionâ€, â€œNot About Speedâ€, â€œAI Createsâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeêÂ§a concordando com o senso comum e vira a mesa ("ê¢â¬Â¦nêÂ£o êÂ©"). A tensêÂ£o entre o que a pessoa acredita e o que vocêÂª afirma prende atêÂ© a resposta aparecer.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅWrong Questionê¢â¬Â, ê¢â¬ÅNot About Speedê¢â¬Â, ê¢â¬ÅAI Createsê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”¢</span>
-<div><span class="font-medium">NÃºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 4 hooks</span></div>
+<span class="text-lg">ê°Å¸âÂ¢</span>
+<div><span class="font-medium">NêÂºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 4 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especÃ­fico soa verdadeiro e mensurÃ¡vel â€” o cÃ©rebro confia mais em nÃºmero do que em adjetivo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œNext Gen AIâ€, â€œ4 Secondsâ€, â€œVoice Cloningâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especêÂ­fico soa verdadeiro e mensurêÂ¡vel ê¢â¬â o cêÂ©rebro confia mais em nêÂºmero do que em adjetivo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅNext Gen AIê¢â¬Â, ê¢â¬Å4 Secondsê¢â¬Â, ê¢â¬ÅVoice Cloningê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ†</span>
+<span class="text-lg">ê°Å¸Ââ </span>
 <div><span class="font-medium">Prova pessoal &amp; resultado</span><span class="text-neutral-500 text-sm ml-2">- 3 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistÃ³ria real ativa identificaÃ§Ã£o e curiosidade: "como ELE conseguiu?".</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œAI Built Itâ€, â€œAI Cloneâ€, â€œLife Plan by AIâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistêÂ³ria real ativa identificaêÂ§êÂ£o e curiosidade: "como ELE conseguiu?".</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅAI Built Itê¢â¬Â, ê¢â¬ÅAI Cloneê¢â¬Â, ê¢â¬ÅLife Plan by AIê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ§²</span>
+<span class="text-lg">ê°Å¸Â§Â²</span>
 <div><span class="font-medium">Curiosidade &amp; loop aberto</span><span class="text-neutral-500 text-sm ml-2">- 9 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaÃ§Ã£o e segura a resposta ("isto", "aqui estÃ¡ o queâ€¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œAI Predicted Youâ€, â€œMind Reading AIâ€, â€œAI Futureâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaêÂ§êÂ£o e segura a resposta ("isto", "aqui estêÂ¡ o queê¢â¬Â¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅAI Predicted Youê¢â¬Â, ê¢â¬ÅMind Reading AIê¢â¬Â, ê¢â¬ÅAI Futureê¢â¬Â</p></div>
 </div>
 </div>
 </div>
@@ -344,91 +344,91 @@
 <span class="text-blue-400 font-bold">2.2</span>
 <span class="text-xs text-neutral-500">~25 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ’° FinanÃ§as &amp; NegÃ³cios</h3>
-<p class="text-neutral-400 text-sm">Os 33 hooks de FinanÃ§as &amp; NegÃ³cios, com imagem, frase falada, visual e texto na tela.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂ° FinanêÂ§as &amp; NegêÂ³cios</h3>
+<p class="text-neutral-400 text-sm">Os 33 hooks de FinanêÂ§as &amp; NegêÂ³cios, com imagem, frase falada, visual e texto na tela.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§­</span>
-<div><span class="font-medium">Como FinanÃ§as &amp; NegÃ³cios prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fÃ³rmula do nicho</span></div>
+<span class="text-lg">ê°Å¸Â§Â­</span>
+<div><span class="font-medium">Como FinanêÂ§as &amp; NegêÂ³cios prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fêÂ³rmula do nicho</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A lÃ³gica do nicho: Vender atalho e status. O pÃºblico quer mais dinheiro com menos esforÃ§o â€” o hook entrega nÃºmero especÃ­fico ($10 mil, 5 minutos), confissÃ£o ("perdi US$50 mil") ou regra contraintuitiva ("pare de poupar").</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trÃ¡s do nicho Ã© o que faz o hook acertar â€” vocÃª fala com a dor/sonho certo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback, aplicado aos 33 hooks.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A lêÂ³gica do nicho: Vender atalho e status. O pêÂºblico quer mais dinheiro com menos esforêÂ§o ê¢â¬â o hook entrega nêÂºmero especêÂ­fico ($10 mil, 5 minutos), confissêÂ£o ("perdi US$50 mil") ou regra contraintuitiva ("pare de poupar").</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trêÂ¡s do nicho êÂ© o que faz o hook acertar ê¢â¬â vocêÂª fala com a dor/sonho certo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback, aplicado aos 33 hooks.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âš </span>
+<span class="text-lg">ê¢Å¡Â </span>
 <div><span class="font-medium">Medo &amp; alta aposta</span><span class="text-neutral-500 text-sm ml-2">- 6 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">AmeaÃ§a, perda ou risco. O cÃ©rebro nÃ£o consegue ignorar o que parece perigoso â€” Ã© o "scroll stop" mais primitivo. Funciona quando hÃ¡ algo a perder.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œWarningâ€, â€œLost 50Kâ€, â€œPassive Income Trapâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">AmeaêÂ§a, perda ou risco. O cêÂ©rebro nêÂ£o consegue ignorar o que parece perigoso ê¢â¬â êÂ© o "scroll stop" mais primitivo. Funciona quando hêÂ¡ algo a perder.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅWarningê¢â¬Â, ê¢â¬ÅLost 50Kê¢â¬Â, ê¢â¬ÅPassive Income Trapê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ”„</span>
-<div><span class="font-medium">Contrarian &amp; quebra de crenÃ§a</span><span class="text-neutral-500 text-sm ml-2">- 13 hooks</span></div>
+<span class="text-lg">ê°Å¸ââ</span>
+<div><span class="font-medium">Contrarian &amp; quebra de crenêÂ§a</span><span class="text-neutral-500 text-sm ml-2">- 13 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeÃ§a concordando com o senso comum e vira a mesa ("â€¦nÃ£o Ã©"). A tensÃ£o entre o que a pessoa acredita e o que vocÃª afirma prende atÃ© a resposta aparecer.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œNot What You Thinkâ€, â€œFewer, Bigger Dealsâ€, â€œNot Harderâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeêÂ§a concordando com o senso comum e vira a mesa ("ê¢â¬Â¦nêÂ£o êÂ©"). A tensêÂ£o entre o que a pessoa acredita e o que vocêÂª afirma prende atêÂ© a resposta aparecer.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅNot What You Thinkê¢â¬Â, ê¢â¬ÅFewer, Bigger Dealsê¢â¬Â, ê¢â¬ÅNot Harderê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”¢</span>
-<div><span class="font-medium">NÃºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 8 hooks</span></div>
+<span class="text-lg">ê°Å¸âÂ¢</span>
+<div><span class="font-medium">NêÂºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 8 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especÃ­fico soa verdadeiro e mensurÃ¡vel â€” o cÃ©rebro confia mais em nÃºmero do que em adjetivo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œNo Stocksâ€, â€œSide Hustle Winâ€, â€œNo Productâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especêÂ­fico soa verdadeiro e mensurêÂ¡vel ê¢â¬â o cêÂ©rebro confia mais em nêÂºmero do que em adjetivo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅNo Stocksê¢â¬Â, ê¢â¬ÅSide Hustle Winê¢â¬Â, ê¢â¬ÅNo Productê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ†</span>
+<span class="text-lg">ê°Å¸Ââ </span>
 <div><span class="font-medium">Prova pessoal &amp; resultado</span><span class="text-neutral-500 text-sm ml-2">- 3 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistÃ³ria real ativa identificaÃ§Ã£o e curiosidade: "como ELE conseguiu?".</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œOne Decisionâ€, â€œQuit Jobâ€, â€œSay Noâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistêÂ³ria real ativa identificaêÂ§êÂ£o e curiosidade: "como ELE conseguiu?".</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅOne Decisionê¢â¬Â, ê¢â¬ÅQuit Jobê¢â¬Â, ê¢â¬ÅSay Noê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ§²</span>
+<span class="text-lg">ê°Å¸Â§Â²</span>
 <div><span class="font-medium">Curiosidade &amp; loop aberto</span><span class="text-neutral-500 text-sm ml-2">- 3 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaÃ§Ã£o e segura a resposta ("isto", "aqui estÃ¡ o queâ€¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œAvoid Thisâ€, â€œOne Moveâ€, â€œFree Investmentâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaêÂ§êÂ£o e segura a resposta ("isto", "aqui estêÂ¡ o queê¢â¬Â¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅAvoid Thisê¢â¬Â, ê¢â¬ÅOne Moveê¢â¬Â, ê¢â¬ÅFree Investmentê¢â¬Â</p></div>
 </div>
 </div>
 </div>
@@ -444,91 +444,91 @@
 <span class="text-blue-400 font-bold">2.3</span>
 <span class="text-xs text-neutral-500">~25 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ’ª SaÃºde &amp; Fitness</h3>
-<p class="text-neutral-400 text-sm">Os 33 hooks de SaÃºde &amp; Fitness, com imagem, frase falada, visual e texto na tela.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸âÂª SaêÂºde &amp; Fitness</h3>
+<p class="text-neutral-400 text-sm">Os 33 hooks de SaêÂºde &amp; Fitness, com imagem, frase falada, visual e texto na tela.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§­</span>
-<div><span class="font-medium">Como SaÃºde &amp; Fitness prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fÃ³rmula do nicho</span></div>
+<span class="text-lg">ê°Å¸Â§Â­</span>
+<div><span class="font-medium">Como SaêÂºde &amp; Fitness prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fêÂ³rmula do nicho</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A lÃ³gica do nicho: Vender resultado com menos sacrifÃ­cio. O pÃºblico quer o corpo/energia sem a dor â€” o hook entrega o "erro que te trava", o atalho ("metade do treino") e o mito da indÃºstria ("vendido como saudÃ¡vel").</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trÃ¡s do nicho Ã© o que faz o hook acertar â€” vocÃª fala com a dor/sonho certo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback, aplicado aos 33 hooks.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A lêÂ³gica do nicho: Vender resultado com menos sacrifêÂ­cio. O pêÂºblico quer o corpo/energia sem a dor ê¢â¬â o hook entrega o "erro que te trava", o atalho ("metade do treino") e o mito da indêÂºstria ("vendido como saudêÂ¡vel").</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trêÂ¡s do nicho êÂ© o que faz o hook acertar ê¢â¬â vocêÂª fala com a dor/sonho certo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback, aplicado aos 33 hooks.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âš </span>
+<span class="text-lg">ê¢Å¡Â </span>
 <div><span class="font-medium">Medo &amp; alta aposta</span><span class="text-neutral-500 text-sm ml-2">- 11 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">AmeaÃ§a, perda ou risco. O cÃ©rebro nÃ£o consegue ignorar o que parece perigoso â€” Ã© o "scroll stop" mais primitivo. Funciona quando hÃ¡ algo a perder.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œWrong Goalâ€, â€œMissed Ruleâ€, â€œStop Thisâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">AmeaêÂ§a, perda ou risco. O cêÂ©rebro nêÂ£o consegue ignorar o que parece perigoso ê¢â¬â êÂ© o "scroll stop" mais primitivo. Funciona quando hêÂ¡ algo a perder.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅWrong Goalê¢â¬Â, ê¢â¬ÅMissed Ruleê¢â¬Â, ê¢â¬ÅStop Thisê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ”„</span>
-<div><span class="font-medium">Contrarian &amp; quebra de crenÃ§a</span><span class="text-neutral-500 text-sm ml-2">- 10 hooks</span></div>
+<span class="text-lg">ê°Å¸ââ</span>
+<div><span class="font-medium">Contrarian &amp; quebra de crenêÂ§a</span><span class="text-neutral-500 text-sm ml-2">- 10 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeÃ§a concordando com o senso comum e vira a mesa ("â€¦nÃ£o Ã©"). A tensÃ£o entre o que a pessoa acredita e o que vocÃª afirma prende atÃ© a resposta aparecer.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œKitchen Gainsâ€, â€œChase Thisâ€, â€œOne Habitâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeêÂ§a concordando com o senso comum e vira a mesa ("ê¢â¬Â¦nêÂ£o êÂ©"). A tensêÂ£o entre o que a pessoa acredita e o que vocêÂª afirma prende atêÂ© a resposta aparecer.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅKitchen Gainsê¢â¬Â, ê¢â¬ÅChase Thisê¢â¬Â, ê¢â¬ÅOne Habitê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”¢</span>
-<div><span class="font-medium">NÃºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 2 hooks</span></div>
+<span class="text-lg">ê°Å¸âÂ¢</span>
+<div><span class="font-medium">NêÂºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 2 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especÃ­fico soa verdadeiro e mensurÃ¡vel â€” o cÃ©rebro confia mais em nÃºmero do que em adjetivo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œStart Hereâ€, â€œPain Goneâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especêÂ­fico soa verdadeiro e mensurêÂ¡vel ê¢â¬â o cêÂ©rebro confia mais em nêÂºmero do que em adjetivo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅStart Hereê¢â¬Â, ê¢â¬ÅPain Goneê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ†</span>
+<span class="text-lg">ê°Å¸Ââ </span>
 <div><span class="font-medium">Prova pessoal &amp; resultado</span><span class="text-neutral-500 text-sm ml-2">- 5 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistÃ³ria real ativa identificaÃ§Ã£o e curiosidade: "como ELE conseguiu?".</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œNo Countingâ€, â€œHalf Timeâ€, â€œTiny Fixâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistêÂ³ria real ativa identificaêÂ§êÂ£o e curiosidade: "como ELE conseguiu?".</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅNo Countingê¢â¬Â, ê¢â¬ÅHalf Timeê¢â¬Â, ê¢â¬ÅTiny Fixê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ§²</span>
+<span class="text-lg">ê°Å¸Â§Â²</span>
 <div><span class="font-medium">Curiosidade &amp; loop aberto</span><span class="text-neutral-500 text-sm ml-2">- 5 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaÃ§Ã£o e segura a resposta ("isto", "aqui estÃ¡ o queâ€¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œFaster Than Cardioâ€, â€œSleep Gainsâ€, â€œUnderrated Moveâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaêÂ§êÂ£o e segura a resposta ("isto", "aqui estêÂ¡ o queê¢â¬Â¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅFaster Than Cardioê¢â¬Â, ê¢â¬ÅSleep Gainsê¢â¬Â, ê¢â¬ÅUnderrated Moveê¢â¬Â</p></div>
 </div>
 </div>
 </div>
@@ -544,91 +544,91 @@
 <span class="text-blue-400 font-bold">2.4</span>
 <span class="text-xs text-neutral-500">~25 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸš€ Autodesenvolvimento &amp; Produtividade</h3>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Å¡â¬ Autodesenvolvimento &amp; Produtividade</h3>
 <p class="text-neutral-400 text-sm">Os 33 hooks de Autodesenvolvimento &amp; Produtividade, com imagem, frase falada, visual e texto na tela.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§­</span>
-<div><span class="font-medium">Como Autodesenvolvimento &amp; Produtividade prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fÃ³rmula do nicho</span></div>
+<span class="text-lg">ê°Å¸Â§Â­</span>
+<div><span class="font-medium">Como Autodesenvolvimento &amp; Produtividade prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fêÂ³rmula do nicho</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A lÃ³gica do nicho: Vender controle e clareza. O pÃºblico se sente travado/disperso â€” o hook reposiciona o problema ("nÃ£o Ã© motivaÃ§Ã£o, Ã© isto") e promete sistema simples ("recuperei 3 horas por dia").</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trÃ¡s do nicho Ã© o que faz o hook acertar â€” vocÃª fala com a dor/sonho certo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback, aplicado aos 33 hooks.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A lêÂ³gica do nicho: Vender controle e clareza. O pêÂºblico se sente travado/disperso ê¢â¬â o hook reposiciona o problema ("nêÂ£o êÂ© motivaêÂ§êÂ£o, êÂ© isto") e promete sistema simples ("recuperei 3 horas por dia").</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trêÂ¡s do nicho êÂ© o que faz o hook acertar ê¢â¬â vocêÂª fala com a dor/sonho certo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback, aplicado aos 33 hooks.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âš </span>
+<span class="text-lg">ê¢Å¡Â </span>
 <div><span class="font-medium">Medo &amp; alta aposta</span><span class="text-neutral-500 text-sm ml-2">- 3 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">AmeaÃ§a, perda ou risco. O cÃ©rebro nÃ£o consegue ignorar o que parece perigoso â€” Ã© o "scroll stop" mais primitivo. Funciona quando hÃ¡ algo a perder.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œFocus Killerâ€, â€œNo Somedayâ€, â€œSchedule Lieâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">AmeaêÂ§a, perda ou risco. O cêÂ©rebro nêÂ£o consegue ignorar o que parece perigoso ê¢â¬â êÂ© o "scroll stop" mais primitivo. Funciona quando hêÂ¡ algo a perder.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅFocus Killerê¢â¬Â, ê¢â¬ÅNo Somedayê¢â¬Â, ê¢â¬ÅSchedule Lieê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ”„</span>
-<div><span class="font-medium">Contrarian &amp; quebra de crenÃ§a</span><span class="text-neutral-500 text-sm ml-2">- 17 hooks</span></div>
+<span class="text-lg">ê°Å¸ââ</span>
+<div><span class="font-medium">Contrarian &amp; quebra de crenêÂ§a</span><span class="text-neutral-500 text-sm ml-2">- 17 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeÃ§a concordando com o senso comum e vira a mesa ("â€¦nÃ£o Ã©"). A tensÃ£o entre o que a pessoa acredita e o que vocÃª afirma prende atÃ© a resposta aparecer.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œNot Motivationâ€, â€œSkip 5AMâ€, â€œRemove Thisâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeêÂ§a concordando com o senso comum e vira a mesa ("ê¢â¬Â¦nêÂ£o êÂ©"). A tensêÂ£o entre o que a pessoa acredita e o que vocêÂª afirma prende atêÂ© a resposta aparecer.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅNot Motivationê¢â¬Â, ê¢â¬ÅSkip 5AMê¢â¬Â, ê¢â¬ÅRemove Thisê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”¢</span>
-<div><span class="font-medium">NÃºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 5 hooks</span></div>
+<span class="text-lg">ê°Å¸âÂ¢</span>
+<div><span class="font-medium">NêÂºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 5 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especÃ­fico soa verdadeiro e mensurÃ¡vel â€” o cÃ©rebro confia mais em nÃºmero do que em adjetivo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œFocus Boostâ€, â€œ2-Minute Ruleâ€, â€œ+3 Hoursâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especêÂ­fico soa verdadeiro e mensurêÂ¡vel ê¢â¬â o cêÂ©rebro confia mais em nêÂºmero do que em adjetivo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅFocus Boostê¢â¬Â, ê¢â¬Å2-Minute Ruleê¢â¬Â, ê¢â¬Å+3 Hoursê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ†</span>
+<span class="text-lg">ê°Å¸Ââ </span>
 <div><span class="font-medium">Prova pessoal &amp; resultado</span><span class="text-neutral-500 text-sm ml-2">- 6 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistÃ³ria real ativa identificaÃ§Ã£o e curiosidade: "como ELE conseguiu?".</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œOne Habitâ€, â€œNo Multitaskâ€, â€œQuit Thisâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistêÂ³ria real ativa identificaêÂ§êÂ£o e curiosidade: "como ELE conseguiu?".</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅOne Habitê¢â¬Â, ê¢â¬ÅNo Multitaskê¢â¬Â, ê¢â¬ÅQuit Thisê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ§²</span>
+<span class="text-lg">ê°Å¸Â§Â²</span>
 <div><span class="font-medium">Curiosidade &amp; loop aberto</span><span class="text-neutral-500 text-sm ml-2">- 2 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaÃ§Ã£o e segura a resposta ("isto", "aqui estÃ¡ o queâ€¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œInput Detoxâ€, â€œFix Spaceâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaêÂ§êÂ£o e segura a resposta ("isto", "aqui estêÂ¡ o queê¢â¬Â¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅInput Detoxê¢â¬Â, ê¢â¬ÅFix Spaceê¢â¬Â</p></div>
 </div>
 </div>
 </div>
@@ -644,91 +644,91 @@
 <span class="text-blue-400 font-bold">2.5</span>
 <span class="text-xs text-neutral-500">~25 min</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">âœˆï¸ Viagem &amp; Aventura</h3>
+<h3 class="text-2xl font-bold mb-2">ê¢ÅËê¯Â¸Â Viagem &amp; Aventura</h3>
 <p class="text-neutral-400 text-sm">Os 33 hooks de Viagem &amp; Aventura, com imagem, frase falada, visual e texto na tela.</p>
 </div>
 <div class="divide-y divide-dark-600">
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ§­</span>
-<div><span class="font-medium">Como Viagem &amp; Aventura prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fÃ³rmula do nicho</span></div>
+<span class="text-lg">ê°Å¸Â§Â­</span>
+<div><span class="font-medium">Como Viagem &amp; Aventura prende</span><span class="text-neutral-500 text-sm ml-2">- objetivo + fêÂ³rmula do nicho</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">A lÃ³gica do nicho: Vender desejo e descoberta. O pÃºblico quer escapar e ver o inÃ©dito â€” o hook entrega o lugar secreto, o extremo ("trilha mais perigosa") e o choque de preÃ§o ("US$2 a refeiÃ§Ã£o").</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trÃ¡s do nicho Ã© o que faz o hook acertar â€” vocÃª fala com a dor/sonho certo.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean â†’ Scroll Stop â†’ Contrarian Snapback, aplicado aos 33 hooks.</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">A lêÂ³gica do nicho: Vender desejo e descoberta. O pêÂºblico quer escapar e ver o inêÂ©dito ê¢â¬â o hook entrega o lugar secreto, o extremo ("trilha mais perigosa") e o choque de preêÂ§o ("US$2 a refeiêÂ§êÂ£o").</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Entender o desejo por trêÂ¡s do nicho êÂ© o que faz o hook acertar ê¢â¬â vocêÂª fala com a dor/sonho certo.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Context Lean ê¢â â Scroll Stop ê¢â â Contrarian Snapback, aplicado aos 33 hooks.</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">âš </span>
+<span class="text-lg">ê¢Å¡Â </span>
 <div><span class="font-medium">Medo &amp; alta aposta</span><span class="text-neutral-500 text-sm ml-2">- 4 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">AmeaÃ§a, perda ou risco. O cÃ©rebro nÃ£o consegue ignorar o que parece perigoso â€” Ã© o "scroll stop" mais primitivo. Funciona quando hÃ¡ algo a perder.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œNever Againâ€, â€œDangerous Hikeâ€, â€œFirst 5 Minutesâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">AmeaêÂ§a, perda ou risco. O cêÂ©rebro nêÂ£o consegue ignorar o que parece perigoso ê¢â¬â êÂ© o "scroll stop" mais primitivo. Funciona quando hêÂ¡ algo a perder.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅNever Againê¢â¬Â, ê¢â¬ÅDangerous Hikeê¢â¬Â, ê¢â¬ÅFirst 5 Minutesê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ”„</span>
-<div><span class="font-medium">Contrarian &amp; quebra de crenÃ§a</span><span class="text-neutral-500 text-sm ml-2">- 4 hooks</span></div>
+<span class="text-lg">ê°Å¸ââ</span>
+<div><span class="font-medium">Contrarian &amp; quebra de crenêÂ§a</span><span class="text-neutral-500 text-sm ml-2">- 4 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeÃ§a concordando com o senso comum e vira a mesa ("â€¦nÃ£o Ã©"). A tensÃ£o entre o que a pessoa acredita e o que vocÃª afirma prende atÃ© a resposta aparecer.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œHidden Paradiseâ€, â€œLocal Secretâ€, â€œOverratedâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">O "Contrarian Snapback": comeêÂ§a concordando com o senso comum e vira a mesa ("ê¢â¬Â¦nêÂ£o êÂ©"). A tensêÂ£o entre o que a pessoa acredita e o que vocêÂª afirma prende atêÂ© a resposta aparecer.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅHidden Paradiseê¢â¬Â, ê¢â¬ÅLocal Secretê¢â¬Â, ê¢â¬ÅOverratedê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ”¢</span>
-<div><span class="font-medium">NÃºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 5 hooks</span></div>
+<span class="text-lg">ê°Å¸âÂ¢</span>
+<div><span class="font-medium">NêÂºmero &amp; especificidade</span><span class="text-neutral-500 text-sm ml-2">- 5 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especÃ­fico soa verdadeiro e mensurÃ¡vel â€” o cÃ©rebro confia mais em nÃºmero do que em adjetivo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œWorth the Tripâ€, â€œ$2 Mealâ€, â€œ7 Days Freeâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Cifras, prazos e quantidades exatas ($10.000, 4 segundos, 30 dias). O especêÂ­fico soa verdadeiro e mensurêÂ¡vel ê¢â¬â o cêÂ©rebro confia mais em nêÂºmero do que em adjetivo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅWorth the Tripê¢â¬Â, ê¢â¬Å$2 Mealê¢â¬Â, ê¢â¬Å7 Days Freeê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ†</span>
+<span class="text-lg">ê°Å¸Ââ </span>
 <div><span class="font-medium">Prova pessoal &amp; resultado</span><span class="text-neutral-500 text-sm ml-2">- 6 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistÃ³ria real ativa identificaÃ§Ã£o e curiosidade: "como ELE conseguiu?".</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œEmpty Paradiseâ€, â€œSpotless Cityâ€, â€œUnexpected Sunsetâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Primeira pessoa, resultado concreto ("Eu fiz / perdi / dobrei"). HistêÂ³ria real ativa identificaêÂ§êÂ£o e curiosidade: "como ELE conseguiu?".</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅEmpty Paradiseê¢â¬Â, ê¢â¬ÅSpotless Cityê¢â¬Â, ê¢â¬ÅUnexpected Sunsetê¢â¬Â</p></div>
 </div>
 </div>
 </div>
 <div class="topic-item">
 <button aria-expanded="false" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸ§²</span>
+<span class="text-lg">ê°Å¸Â§Â²</span>
 <div><span class="font-medium">Curiosidade &amp; loop aberto</span><span class="text-neutral-500 text-sm ml-2">- 14 hooks</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">O que Ã©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaÃ§Ã£o e segura a resposta ("isto", "aqui estÃ¡ o queâ€¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
-<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Ã‰ um dos 5 gatilhos que travam o scroll â€” reconhecÃª-lo te deixa criar variaÃ§Ãµes infinitas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">â€œLive Like Royaltyâ€, â€œWork &amp; Travelâ€, â€œUpgrade Hackâ€</p></div>
+<div><span class="text-blue-400 font-semibold">O que êÂ©:</span><p class="text-neutral-300 text-sm">Abre uma lacuna de informaêÂ§êÂ£o e segura a resposta ("isto", "aqui estêÂ¡ o queê¢â¬Â¦"). O loop aberto cria coceira mental: o espectador fica pra fechar o ciclo.</p></div>
+<div><span class="text-blue-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">êâ° um dos 5 gatilhos que travam o scroll ê¢â¬â reconhecêÂª-lo te deixa criar variaêÂ§êÂµes infinitas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">ê¢â¬ÅLive Like Royaltyê¢â¬Â, ê¢â¬ÅWork &amp; Travelê¢â¬Â, ê¢â¬ÅUpgrade Hackê¢â¬Â</p></div>
 </div>
 </div>
 </div>
@@ -743,7 +743,7 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.1</span><span class="font-semibold">AI &amp; Technology</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-1.html" title="AI &amp; Technology"></iframe>
 </div>
@@ -751,26 +751,26 @@
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-2-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">FinanÃ§as &amp; NegÃ³cios</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">FinanêÂ§as &amp; NegêÂ³cios</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="FinanÃ§as &amp; NegÃ³cios"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="FinanêÂ§as &amp; NegêÂ³cios"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-2-3" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.3</span><span class="font-semibold">SaÃºde &amp; Fitness</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.3</span><span class="font-semibold">SaêÂºde &amp; Fitness</span></div>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-3.html" title="SaÃºde &amp; Fitness"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-3.html" title="SaêÂºde &amp; Fitness"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-2-4" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.4</span><span class="font-semibold">Autodesenvolvimento &amp; Produtividade</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-4.html" title="Autodesenvolvimento &amp; Produtividade"></iframe>
 </div>
@@ -779,14 +779,14 @@
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.5</span><span class="font-semibold">Viagem &amp; Aventura</span></div>
-<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<button aria-label="Fechar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
 <iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-5.html" title="Viagem &amp; Aventura"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
 </div>
 </footer>
 <script>
@@ -818,7 +818,7 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>
