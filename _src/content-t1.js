@@ -53,8 +53,8 @@ function svg3layers(){ return `        <svg viewBox="0 0 800 240" class="w-full 
           <rect x="280" y="60" width="240" height="44" rx="10" fill="#13241c" stroke="#34d399" stroke-width="1.6"/>
           <text x="400" y="80" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="13">ê°Å¸âÂ¬ Frase falada</text>
           <text x="400" y="97" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="10">o que se OUVE</text>
-          <rect x="280" y="112" width="240" height="44" rx="10" fill="#13241c" stroke="#38bdf8" stroke-width="1.6"/>
-          <text x="400" y="132" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-weight="600" font-size="13">ê°Å¸Å½Â¬ Visual Hook</text>
+          <rect x="280" y="112" width="240" height="44" rx="10" fill="#13241c" stroke="#697B93" stroke-width="1.6"/>
+          <text x="400" y="132" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-weight="600" font-size="13">ê°Å¸Å½Â¬ Visual Hook</text>
           <text x="400" y="149" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="10">o que se VêÅ </text>
           <rect x="280" y="164" width="240" height="44" rx="10" fill="#13241c" stroke="#34d399" stroke-width="1.6"/>
           <text x="400" y="184" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="13">ê°Å¸âÂ¤ Text Hook</text>
@@ -70,8 +70,8 @@ function svgSoundOff(){ return `        <svg viewBox="0 0 800 200" class="w-full
           <rect x="60" y="30" width="300" height="140" rx="14" fill="#1a1a2e" stroke="#4b5563" stroke-width="2"/>
           <text x="210" y="24" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="11">85% assistem no MUDO ê°Å¸ââ¡</text>
           <text x="210" y="72" text-anchor="middle" fill="#6b7280" font-family="Inter,sans-serif" font-size="12" text-decoration="line-through">ê°Å¸âÂ¬ frase falada (nêÂ£o ouvem)</text>
-          <rect x="90" y="92" width="240" height="30" rx="8" fill="#0e1622" stroke="#38bdf8" stroke-width="1.5"/>
-          <text x="210" y="112" text-anchor="middle" fill="#38bdf8" font-family="Inter,sans-serif" font-size="12">ê°Å¸Å½Â¬ Visual Hook (veem)</text>
+          <rect x="90" y="92" width="240" height="30" rx="8" fill="#0e1622" stroke="#697B93" stroke-width="1.5"/>
+          <text x="210" y="112" text-anchor="middle" fill="#697B93" font-family="Inter,sans-serif" font-size="12">ê°Å¸Å½Â¬ Visual Hook (veem)</text>
           <rect x="120" y="130" width="180" height="26" rx="8" fill="#13241c" stroke="#34d399" stroke-width="1.5"/>
           <text x="210" y="148" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="12">ê°Å¸âÂ¤ AI Took the Job</text>
           <g filter="url(#t1snd-grad)"></g>
@@ -87,10 +87,10 @@ function svgFormula(){ return `        <svg viewBox="0 0 800 200" class="w-full 
             <linearGradient id="t1m3-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient>
             <filter id="t1m3-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="t1m3-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
-            <marker id="t1m3-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#38bdf8"/></marker>
+            <marker id="t1m3-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="200" fill="url(#t1m3-grid)"/>
-          <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6"><path class="wf-a" d="M250,100 L290,100" marker-end="url(#t1m3-ah)"/><path class="wf-a" d="M510,100 L550,100" marker-end="url(#t1m3-ah)"/></g>
+          <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.6"><path class="wf-a" d="M250,100 L290,100" marker-end="url(#t1m3-ah)"/><path class="wf-a" d="M510,100 L550,100" marker-end="url(#t1m3-ah)"/></g>
           <rect x="40" y="60" width="210" height="80" rx="14" fill="#0e2018" stroke="url(#t1m3-grad)" stroke-width="2"/>
           <text x="145" y="95" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="14">Context Lean</text>
           <text x="145" y="115" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">enxuga o contexto</text>
@@ -106,13 +106,13 @@ function svgAdapt(){ return `        <svg viewBox="0 0 800 210" class="w-full h-
           <defs>
             <linearGradient id="t1ad-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient>
             <pattern id="t1ad-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
-            <marker id="t1ad-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#38bdf8"/></marker>
+            <marker id="t1ad-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="210" fill="url(#t1ad-grid)"/>
           <rect x="40" y="80" width="230" height="56" rx="12" fill="#0e2018" stroke="url(#t1ad-grad)" stroke-width="2.2"/>
           <text x="155" y="103" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="12">ESQUELETO</text>
           <text x="155" y="122" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="11">"Most think Xê¢â¬Â¦ it's not."</text>
-          <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6">
+          <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.6">
             <path class="wf-a" d="M270,95 C 330,95 330,45 390,45" marker-end="url(#t1ad-ah)"/>
             <path class="wf-a" d="M270,108 L390,108" marker-end="url(#t1ad-ah)"/>
             <path class="wf-a" d="M270,121 C 330,121 330,170 390,170" marker-end="url(#t1ad-ah)"/>
@@ -366,10 +366,10 @@ function t1Index(){
             <linearGradient id="t1hero-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#10b981"/></linearGradient>
             <filter id="t1hero-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="t1hero-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
-            <marker id="t1hero-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#38bdf8"/></marker>
+            <marker id="t1hero-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#t1hero-grid)"/>
-          <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6"><path class="wf-a" d="M250,110 L290,110" marker-end="url(#t1hero-ah)"/><path class="wf-a" d="M510,110 L550,110" marker-end="url(#t1hero-ah)"/></g>
+          <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.6"><path class="wf-a" d="M250,110 L290,110" marker-end="url(#t1hero-ah)"/><path class="wf-a" d="M510,110 L550,110" marker-end="url(#t1hero-ah)"/></g>
           <rect x="40" y="70" width="210" height="80" rx="14" fill="#0e2018" stroke="url(#t1hero-grad)" stroke-width="2"/>
           <text x="145" y="105" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="14">ê°Å¸Å½Â£ Anatomia</text>
           <text x="145" y="125" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">o que êÂ© um hook</text>

@@ -27,12 +27,12 @@ const svgP = svg => L.svgPanel('purple', svg);
 
 function svgPipe(prefix,label,nodes){
   const w=800; const n=nodes.length; const bw=150; const gap=(w-40-n*bw)/(n-1);
-  let x=20; const rects=nodes.map((t,i)=>{ const cx=x+bw/2; const r=`<rect x="${x}" y="70" width="${bw}" height="70" rx="12" fill="#1a1230" stroke="#c084fc" stroke-width="1.8"/><text x="${cx}" y="100" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="12">${t[0]}</text><text x="${cx}" y="119" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10">${t[1]}</text>`; const arrow = i<n-1?`<path class="wf-a" d="M${x+bw},105 L${x+bw+gap},105" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#${prefix}-ah)"/>`:''; x+=bw+gap; return r+arrow; }).join('\n          ');
+  let x=20; const rects=nodes.map((t,i)=>{ const cx=x+bw/2; const r=`<rect x="${x}" y="70" width="${bw}" height="70" rx="12" fill="#1a1230" stroke="#c084fc" stroke-width="1.8"/><text x="${cx}" y="100" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="12">${t[0]}</text><text x="${cx}" y="119" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="10">${t[1]}</text>`; const arrow = i<n-1?`<path class="wf-a" d="M${x+bw},105 L${x+bw+gap},105" fill="none" stroke="#697B93" stroke-width="2" marker-end="url(#${prefix}-ah)"/>`:''; x+=bw+gap; return r+arrow; }).join('\n          ');
   return `        <svg viewBox="0 0 800 180" class="w-full h-auto" role="img" aria-label="${label}">
           <defs>
             <filter id="${prefix}-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="${prefix}-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
-            <marker id="${prefix}-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#38bdf8"/></marker>
+            <marker id="${prefix}-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="180" fill="url(#${prefix}-grid)"/>
           ${rects}
@@ -62,8 +62,8 @@ function svgSkill(){ return `        <svg viewBox="0 0 800 200" class="w-full h-
           <rect x="40" y="110" width="300" height="60" rx="12" fill="#1a1230" stroke="#c084fc" stroke-width="1.6"/>
           <text x="190" y="135" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-weight="600" font-size="13">corpo (instruêÂ§êÂµes)</text>
           <text x="190" y="154" text-anchor="middle" fill="#e9d5ff" font-family="Inter,sans-serif" font-size="11">O QUE fazer (o mêÂ©todo)</text>
-          <path d="M340,100 L420,100" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#t3sk-ah)"/>
-          <defs><marker id="t3sk-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#38bdf8"/></marker></defs>
+          <path d="M340,100 L420,100" stroke="#697B93" stroke-width="2.5" marker-end="url(#t3sk-ah)"/>
+          <defs><marker id="t3sk-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#697B93"/></marker></defs>
           <rect x="430" y="55" width="320" height="90" rx="14" fill="#0e2018" stroke="#34d399" stroke-width="2.2"/>
           <text x="590" y="92" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="14">vocêÂª diz "gera hooks de X"</text>
           <text x="590" y="115" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="11">ê¢â â pacote completo, no seu mêÂ©todo</text>

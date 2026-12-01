@@ -120,15 +120,15 @@ ${accents.map(lightAccentBlock).join('\n')}
 
     /* Light mode - remove gradientes e cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\\/40 { border-color: rgba(108, 103, 189, 0.35); }
     html:not(.dark) .border-primary\\/30 { border-color: rgba(161, 98, 7, 0.22); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
-    html:not(.dark) .hover\\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .hover\\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\\:text-yellow-300:hover { color: #6C67BD; }
 
     /* Light mode - nav */
     html:not(.dark) .bg-dark-900\\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -259,7 +259,7 @@ ${ANTI_FOUC}
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="${cssLink}">

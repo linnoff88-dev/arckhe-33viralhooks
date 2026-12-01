@@ -66,10 +66,10 @@ function formulaSvg(prefix){
             <linearGradient id="${prefix}-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
             <filter id="${prefix}-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="${prefix}-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
-            <marker id="${prefix}-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#38bdf8"/></marker>
+            <marker id="${prefix}-ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 L2,4 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="200" fill="url(#${prefix}-grid)"/>
-          <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.6">
+          <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.6">
             <path class="wf-a" d="M250,100 L290,100" marker-end="url(#${prefix}-ah)"/>
             <path class="wf-a" d="M510,100 L550,100" marker-end="url(#${prefix}-ah)"/>
           </g>
@@ -172,7 +172,7 @@ function t2Index(){
           <g filter="url(#t2h-glow)"><rect x="360" y="20" width="180" height="56" rx="14" fill="#0e1622" stroke="url(#t2h-grad)" stroke-width="2.4"/></g>
           <text x="450" y="46" text-anchor="middle" fill="#60a5fa" font-family="Inter,sans-serif" font-weight="600" font-size="14">165 VIRAL HOOKS</text>
           <text x="450" y="64" text-anchor="middle" fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11">5 nichos êâ 33</text>
-          <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.5">
+          <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.5">
             <path d="M450,76 C 200,110 150,120 130,150"/><path d="M450,76 C 320,120 300,130 290,150"/>
             <path d="M450,76 L450,150"/><path d="M450,76 C 580,120 600,130 610,150"/><path d="M450,76 C 700,110 750,120 770,150"/>
           </g>
