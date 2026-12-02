@@ -5,41 +5,41 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHê-course"/>
+<meta content="viralhooks" name="ARCKHÉ-course"/>
 <title>Your Hook Machine | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,7 +61,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
@@ -125,9 +125,9 @@
     /* Card de hook (trilha 2) */
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
@@ -137,7 +137,7 @@
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -193,13 +193,13 @@
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="3-2" data-ARCKHê-track="3" id="conteudo">
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-3-2#topico-1" id="topico-1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3" id="conteudo">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">From one-off prompt to system (your Hook Machine)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t1-p1">A standalone prompt solves one video. A <strong class="text-purple-400">skill</strong> (reusable system) handles the next 100: you provide the niche, and it returns hooks + layers + image prompts, always in the same format.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">A standalone prompt solves one video. A <strong class="text-purple-400">skill</strong> (reusable system) handles the next 100: you provide the niche, and it returns hooks + layers + image prompts, always in the same format.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="Hook Machine pipeline: entry niche, generation, images, hook library, and publishing" class="w-full h-auto" role="img" viewbox="0 0 800 180">
 <defs>
@@ -224,18 +224,18 @@
 </table>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">Anatomy of a SKILL.md</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t2-p1">A skill is simple: a header that says WHEN to activate and a body that says HOW to act. Letê¢â¬â¢s look at the parts before you paste yours in.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">A skill is simple: a header that says WHEN to activate and a body that says HOW to act. Letê¢â¬â¢s look at the parts before you paste yours in.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="Anatomy of a SKILL.md: the header with name and description determines when it activates, and the body determines what the AI does" class="w-full h-auto" role="img" viewbox="0 0 800 200">
 <defs>
@@ -259,29 +259,29 @@
 </div>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> The parts of a SKILL.md</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>name</strong>: the skill's short name (e.g., <code>hook-machine</code>).</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>description</strong>: when to use it ê¢â¬â the triggers ("create hooks," "generate viral hooks").</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>Body (instructions):</strong> the step-by-step process the AI follows ê¢â¬â role, formula, output format, rubric.</span></li></ul></div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Rule for a good description</h3><p class="text-neutral-300 text-sm">A description is what makes a skill "light up" at the right time. List real triggers you would say: "generate hooks forê¢â¬Â¦", "viral hooks aboutê¢â¬Â¦", "Reels ideas aboutê¢â¬Â¦".</p></div>
-<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-3-2#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-2#q1">
 <p class="font-medium mb-1 flex items-center gap-2"><span aria-hidden="true">ê°Å¸Â§Â©</span> Quick check <span class="text-xs text-neutral-500 font-normal">(optional, doesn't block progress)</span></p>
 <p class="text-neutral-300 text-sm mb-4">What makes a skill "light up" at just the right moment?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">A) The short name</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">B) The description with the real triggers</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">C) Body size</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">A) The short name</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">B) The description with the real triggers</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">C) Body size</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">SKILL.md ready to paste</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t3-p1">This is your Hook Machine. Create the folder <code class="text-purple-400">hook-machine/</code> and inside it, the file <code class="text-purple-400">SKILL.md</code> with the content below. It works in Claude Code; the body also works as a "system prompt" in any chat.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">This is your Hook Machine. Create the folder <code class="text-purple-400">hook-machine/</code> and inside it, the file <code class="text-purple-400">SKILL.md</code> with the content below. It works in Claude Code; the body also works as a "system prompt" in any chat.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
 <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objective:</span> <span class="text-neutral-300 text-sm">Create a reusable skill that generates the complete hook package for any niche.</span></div>
 <pre class="p-5 overflow-x-auto text-sm font-mono text-neutral-200 leading-relaxed whitespace-pre-wrap">---
@@ -305,7 +305,7 @@ VocêÂª êÂ© roteirista de vêÂ­deo curto especialista em hooks vira
    - Visual Hook (cena concreta, legêÂ­vel no mudo)
    - Text Hook (2-3 palavras)
 4. Pontue cada hook com a rubrica (0/1): especêÂ­fico, lacuna, contrarian, visual, curto. Mostre sêÂ³ os com nota &gt;= 4.
-5. Para os aprovados, gere o PROMPT DE IMAGEM (inglêÂªs, cARCKHêtogrêÂ¡fico, terminando em "no text, no watermark").
+5. Para os aprovados, gere o PROMPT DE IMAGEM (inglêÂªs, cARCKHÉtogrêÂ¡fico, terminando em "no text, no watermark").
 
 ## Regras
 - EspecêÂ­fico vence genêÂ©rico (nêÂºmeros, valores, prazos).
@@ -317,18 +317,18 @@ Responda no idioma pedido (default: portuguêÂªs do Brasil).</pre>
 <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600"><span class="text-emerald-400 font-semibold text-sm">ê¢Åâ¦ How to check:</span> <span class="text-neutral-400 text-sm">In Claude Code: save it as hook-machine/SKILL.md and ask "generate hooks for <nicho>". In another chat: paste the body as the first message and send the niche. You should get the table with ratings and an image prompt.</nicho></span></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">Batch pipeline: from niche to finished package</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t4-p1">With the skill in place, you can run it in batchesê¢â¬âmultiple niches, multiple hooks, images included. Here's the reproducible step-by-step.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">With the skill in place, you can run it in batchesê¢â¬âmultiple niches, multiple hooks, images included. Here's the reproducible step-by-step.</p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> The pipeline, step by step</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>1. Generate:</strong> run the Hook Machine for your niche ê¢â â table of approved hooks.</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>2. Images:</strong> take the "image prompt" column and generate each one in flux/Midjourney.</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>3. Assemble:</strong> combine the spoken line + visual + text + image into a card (like the ones in Track 2).</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>4. Schedule:</strong> distribute the hooks across videos throughout the week.</span></li></ul></div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
 <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objective:</span> <span class="text-neutral-300 text-sm">Generate all the images in a batch from a prompt spreadsheet (Node + local server).</span></div>
@@ -340,25 +340,25 @@ const items=JSON.parse(fs.readFileSync('prompts.json','utf8'));
   const png=await new Promise((ok,no)=&gt;{const r=http.request({host:'localhost',port:8000,path:'/generate',method:'POST',headers:{'Content-Type':'application/json','Content-Length':Buffer.byteLength(payload)}},res=&gt;{let b='';res.on('data',c=&gt;b+=c);res.on('end',()=&gt;ok(Buffer.from(JSON.parse(b).image,'base64')))});r.on('error',no);r.write(payload);r.end();});
   fs.writeFileSync('hook-'+it.n+'.png',png); console.log('ok',it.n);
 }})();</pre>
-<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600"><span class="text-emerald-400 font-semibold text-sm">ê¢Åâ¦ How to check:</span> <span class="text-neutral-400 text-sm">Have ARCKHêimg running on localhost:8000. Run "node gen.js": it should create hook-1.png, hook-2.pngê¢â¬Â¦ Count the files == number of prompts.</span></div>
+<div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600"><span class="text-emerald-400 font-semibold text-sm">ê¢Åâ¦ How to check:</span> <span class="text-neutral-400 text-sm">Have ARCKHÉimg running on localhost:8000. Run "node gen.js": it should create hook-1.png, hook-2.pngê¢â¬Â¦ Count the files == number of prompts.</span></div>
 </div>
 <details class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6 group">
 <summary class="cursor-pointer font-semibold text-purple-400 flex items-center gap-2 list-none"><span class="transition-transform group-open:rotate-90">ê¢âÂ¸</span> Going deeper: this course was made this way</summary>
-<div class="mt-4 text-neutral-300 text-sm space-y-3"><p>The 165 images in Track 2 came from a script almost identical to this one: it read a JSON file with the 165 Visual Hooks, generated each PNG with ARCKHêimg (flux2-klein, 4 steps), and compressed them to WebP (~23 KB each). The same pipeline generates your package.</p></div>
+<div class="mt-4 text-neutral-300 text-sm space-y-3"><p>The 165 images in Track 2 came from a script almost identical to this one: it read a JSON file with the 165 Visual Hooks, generated each PNG with ARCKHÉimg (flux2-klein, 4 steps), and compressed them to WebP (~23 KB each). The same pipeline generates your package.</p></div>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Hook bank: reuse, tag, version</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t5-p1">A good hook isn't disposable. Save the approved ones in a database ê¢â¬â a spreadsheet or JSON ê¢â¬â so you can reuse them, remix them, and see what keeps succeeding.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">A good hook isn't disposable. Save the approved ones in a database ê¢â¬â a spreadsheet or JSON ê¢â¬â so you can reuse them, remix them, and see what keeps succeeding.</p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> Minimum database structure</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>id, niche, pattern</strong> ê¢â¬â to filter later.</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>3 layers</strong> ê¢â¬â line, visual, text.</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>status</strong> ê¢â¬â idea / recorded / published.</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>performance</strong> ê¢â¬â views/retention after publishing.</span></li></ul></div>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
 <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objective:</span> <span class="text-neutral-300 text-sm">Standardize an entry in your hook bank (reusable JSON).</span></div>
@@ -374,20 +374,20 @@ const items=JSON.parse(fs.readFileSync('prompts.json','utf8'));
 }</pre>
 <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600"><span class="text-emerald-400 font-semibold text-sm">ê¢Åâ¦ How to check:</span> <span class="text-neutral-400 text-sm">Create banco.json as a list of these objects. To reuse: filter by "padrao" or "nicho" and adapt. When you publish, fill in "views" and see which pattern works best for you.</span></div>
 </div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Version with Git</h3><p class="text-neutral-300 text-sm">Store banco.json in a repository (youê¢â¬â¢ll learn how in ARCKHêê¢â¬â¢s ê¢â¬ÅFrom Zero to Deployê¢â¬Â course). Every published video becomes a commit ê¢â¬â a history of what worked.</p></div>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Version with Git</h3><p class="text-neutral-300 text-sm">Store banco.json in a repository (youê¢â¬â¢ll learn how in ARCKHÉê¢â¬â¢s ê¢â¬ÅFrom Zero to Deployê¢â¬Â course). Every published video becomes a commit ê¢â¬â a history of what worked.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Publish and measure: the cycle that helps you improve</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m3-2-t6-p1">The hook only proves its value in the field. Close the loop: test, measure, double down on what works. Thatê¢â¬â¢s how you go from ê¢â¬Åcopying hooksê¢â¬Â to ê¢â¬Åhaving a method.ê¢â¬Â</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">The hook only proves its value in the field. Close the loop: test, measure, double down on what works. Thatê¢â¬â¢s how you go from ê¢â¬Åcopying hooksê¢â¬Â to ê¢â¬Åhaving a method.ê¢â¬Â</p>
 <div class="bg-gradient-to-br from-purple-900/30 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> The improvement cycle</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>Test:</strong> record 2-3 versions of the same content with different hooks.</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>Measure:</strong> check retention at 3s and the % who made it past 50% ê¢â¬â not just views.</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>Learn:</strong> which PATTERN held attention the longest? (fear? a number?)</span></li><li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">ê¢â¬Â¢</span><span><strong>Double:</strong> repeat the winning pattern in your niche.</span></li></ul></div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
@@ -398,9 +398,9 @@ const items=JSON.parse(fs.readFileSync('prompts.json','utf8'));
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Donê¢â¬â¢t trust 1 video</h3><p class="text-neutral-300 text-sm">One hook may go viral by luck while another dies because of timing. Look at the average across 5-10 videos to spot a pattern before deciding what works for you.</p></div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> You finished the course ê°Å¸Å½â°</h3><p class="text-neutral-300 text-sm">You have: the theory (Trilha 1), the 165 hooks with images (Trilha 2), and the system to generate your own (Trilha 3). Now itê¢â¬â¢s time to publish, measure, and iterate. Mark the modules as read and track your journey in the course dashboard.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Mark as read</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Mark as read</span>
 </button>
 </div>
 </section>
@@ -422,7 +422,7 @@ const items=JSON.parse(fs.readFileSync('prompts.json','utf8'));
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>
@@ -454,12 +454,12 @@ const items=JSON.parse(fs.readFileSync('prompts.json','utf8'));
   </script>
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHê && ARCKHê.registerCheck) {
-      ARCKHê.registerCheck("modulo-3-2#q1", { answer: 1, explain: {"0":"O name identifica, mas nêÂ£o êÂ© o que dispara a ativaêÂ§êÂ£o.","1":"Isso. A description lista quando usar (\"gera hooks de...\") ê¢â¬â êÂ© o que faz a skill ativar no momento certo.","2":"O corpo diz O QUE fazer, nêÂ£o QUANDO ativar."} });
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      ARCKHÉ.registerCheck("modulo-3-2#q1", { answer: 1, explain: {"0":"O name identifica, mas nêÂ£o êÂ© o que dispara a ativaêÂ§êÂ£o.","1":"Isso. A description lista quando usar (\"gera hooks de...\") ê¢â¬â êÂ© o que faz a skill ativar no momento certo.","2":"O corpo diz O QUE fazer, nêÂ£o QUANDO ativar."} });
       }
     });
   </script>

@@ -5,41 +5,41 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="viralhooks" name="ARCKHê-course"/>
+<meta content="viralhooks" name="ARCKHÉ-course"/>
 <title>Anatomia de um hook | 33 Viral Hooks</title>
 <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -61,7 +61,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {"course":"viralhooks","tracks":[{"n":"1","title":"Fundamentos","modules":[{"id":"1-1","title":"Anatomia de um hook","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"As 3 camadas do hook","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"A fêÂ³rmula e os 5 nichos","topics":6,"href":"curso/trilha1/modulo-1-3.html"}]},{"n":"2","title":"TêÂ©cnicas","modules":[{"id":"2-1","title":"AI & Technology","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"FinanêÂ§as & NegêÂ³cios","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"SaêÂºde & Fitness","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Autodesenvolvimento","topics":6,"href":"curso/trilha2/modulo-2-4.html"},{"id":"2-5","title":"Viagem & Aventura","topics":6,"href":"curso/trilha2/modulo-2-5.html"}]},{"n":"3","title":"AvanêÂ§ado","modules":[{"id":"3-1","title":"Prompts para gerar hooks","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Sua Hook Machine","topics":6,"href":"curso/trilha3/modulo-3-2.html"}]}]}
   </script>
 <style>
@@ -125,9 +125,9 @@
     /* Card de hook (trilha 2) */
     .hook-img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-33viralhooks/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
@@ -137,7 +137,7 @@
 <span class="font-bold text-lg hidden sm:inline">33 Viral Hooks</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -193,14 +193,14 @@
 </div>
 </div>
 </header>
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHê-module="1-1" data-ARCKHê-track="1" id="conteudo">
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-1#topico-1" id="topico-1">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" id="conteudo">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">O que êÂ© um hook (e por que ele decide o vêÂ­deo)</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t1-p1">Um <strong class="text-emerald-400">hook</strong> êÂ© a isca dos primeiros segundos de um vêÂ­deo: a primeira frase + a primeira imagem que aparecem antes de qualquer explicaêÂ§êÂ£o. Ele tem uma êÂºnica missêÂ£o ê¢â¬â fazer a pessoa <strong>nêÂ£o deslizar pro prêÂ³ximo</strong>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t1-p2">Repare que "hook" nêÂ£o êÂ© "introduêÂ§êÂ£o". IntroduêÂ§êÂ£o prepara o assunto; o hook ataca a atenêÂ§êÂ£o. Num vêÂ­deo curto nêÂ£o existe tempo pra preparar nada: ou vocêÂª fisga em segundos, ou perdeu.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">Um <strong class="text-emerald-400">hook</strong> êÂ© a isca dos primeiros segundos de um vêÂ­deo: a primeira frase + a primeira imagem que aparecem antes de qualquer explicaêÂ§êÂ£o. Ele tem uma êÂºnica missêÂ£o ê¢â¬â fazer a pessoa <strong>nêÂ£o deslizar pro prêÂ³ximo</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p2">Repare que "hook" nêÂ£o êÂ© "introduêÂ§êÂ£o". IntroduêÂ§êÂ£o prepara o assunto; o hook ataca a atenêÂ§êÂ£o. Num vêÂ­deo curto nêÂ£o existe tempo pra preparar nada: ou vocêÂª fisga em segundos, ou perdeu.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
 <svg aria-label="Linha do tempo dos 3 primeiros segundos: nesse intervalo o espectador decide entre continuar assistindo ou deslizar para o prêÂ³ximo vêÂ­deo" class="w-full h-auto" role="img" viewbox="0 0 800 220">
 <defs>
@@ -232,18 +232,18 @@
 <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-400 text-sm">As 3 camadas apontam pra mesma ameaêÂ§a nos primeiros frames ê¢â¬â e a frase ainda abre uma lacuna ("entêÂ£o o que choca?").</div></div>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-2"><div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸Å½Â£</div><div class="text-sm font-semibold text-emerald-400">Hook</div><p class="text-xs text-neutral-400 mt-1">a isca dos 3s iniciais</p></div><div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âºâ</div><div class="text-sm font-semibold text-emerald-400">Scroll stop</div><p class="text-xs text-neutral-400 mt-1">travar o dedo</p></div><div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢ÂÂ±ê¯Â¸Â</div><div class="text-sm font-semibold text-emerald-400">3 segundos</div><p class="text-xs text-neutral-400 mt-1">a janela de decisêÂ£o</p></div><div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê°Å¸âË</div><div class="text-sm font-semibold text-emerald-400">Entrega</div><p class="text-xs text-neutral-400 mt-1">algoritmo recompensa retenêÂ§êÂ£o</p></div></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">RetenêÂ§êÂ£o, watch-time e CTR ê¢â¬â as mêÂ©tricas que o hook move</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t2-p1">O hook nêÂ£o êÂ© estêÂ©tica: ele move <strong>nêÂºmeros</strong> que o algoritmo usa pra decidir se te entrega pra mais gente. Vale definir cada um, porque o curso inteiro gira em torno deles.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">O hook nêÂ£o êÂ© estêÂ©tica: ele move <strong>nêÂºmeros</strong> que o algoritmo usa pra decidir se te entrega pra mais gente. Vale definir cada um, porque o curso inteiro gira em torno deles.</p>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Os 3 termos, em uma frase cada</h3><p class="text-neutral-300 text-sm"><strong>RetenêÂ§êÂ£o</strong> = quantos % do vêÂ­deo a pessoa assiste antes de sair. <strong>Watch-time</strong> = o tempo total somado que as pessoas passam assistindo. <strong>CTR</strong> (click/swipe-through rate) = quantos % que viram o vêÂ­deo realmente pararam pra assistir em vez de deslizar.</p></div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
@@ -274,18 +274,18 @@
 </details>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> A regra do "primeiro frame"</h3><p class="text-neutral-300 text-sm">O primeiro frame (a imagem congelada que aparece antes de tocar) jêÂ¡ êÂ© parte do hook. Se ele for genêÂ©rico, a pessoa desliza antes do êÂ¡udio comeêÂ§ar. Por isso, neste curso, todo hook tem uma camada VISUAL.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">Pattern interrupt: por que o cêÂ©rebro para no inesperado</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t3-p1">O <strong class="text-emerald-400">pattern interrupt</strong> (quebra de padrêÂ£o) êÂ© o mecanismo psicolêÂ³gico por trêÂ¡s de todo hook que funciona: o cêÂ©rebro ignora o esperado e acorda diante do inesperado.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">O <strong class="text-emerald-400">pattern interrupt</strong> (quebra de padrêÂ£o) êÂ© o mecanismo psicolêÂ³gico por trêÂ¡s de todo hook que funciona: o cêÂ©rebro ignora o esperado e acorda diante do inesperado.</p>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-base font-semibold text-emerald-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? O que êÂ© "pattern interrupt"</h3><p class="text-neutral-300 text-sm">êâ° qualquer coisa que rompe o esperado: uma afirmaêÂ§êÂ£o absurda, uma imagem estranha, um nêÂºmero especêÂ­fico demais. O feed êÂ© uma sequêÂªncia previsêÂ­vel; o que quebra a previsêÂ£o recebe atenêÂ§êÂ£o automêÂ¡tica ê¢â¬â antes mesmo da pessoa decidir prestar atenêÂ§êÂ£o.</p></div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Quebra o padrêÂ£o (para o dedo)</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>AfirmaêÂ§êÂ£o que contraria o senso comum ("nêÂ£o êÂ© sobre velocidade")</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Imagem inesperada (cadeira de escritêÂ³rio vazia + "PosiêÂ§êÂ£o Encerrada")</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>NêÂºmero especêÂ­fico demais ("fez em 4 segundos")</span></li></ul></div>
@@ -293,29 +293,29 @@
 </div>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> 3 alavancas de quebra de padrêÂ£o</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Absurdo plausêÂ­vel:</strong> algo que parece impossêÂ­vel mas pode ser real ("esse robêÂ´ aprendeu a mentir").</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>EspecêÂ­fico demais:</strong> nêÂºmero que ninguêÂ©m inventaria ("US$500 em US$15.000").</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Tabu / proibido:</strong> "convenceu um humano a infringir a lei", "o que ninguêÂ©m percebeu".</span></li></ul></div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> EspecêÂ­fico vence genêÂ©rico</h3><p class="text-neutral-300 text-sm">"Ganhei dinheiro" nêÂ£o para ninguêÂ©m. "Transformei US$500 em US$15.000 sem tocar na bolsa" para ê¢â¬â porque o especêÂ­fico cria uma imagem concreta e uma pergunta ("como?").</p></div>
-<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-1-1#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-1#q1">
 <p class="font-medium mb-1 flex items-center gap-2"><span aria-hidden="true">ê°Å¸Â§Â©</span> Checagem rêÂ¡pida <span class="text-xs text-neutral-500 font-normal">(opcional, nêÂ£o trava o avanêÂ§o)</span></p>
 <p class="text-neutral-300 text-sm mb-4">VocêÂª tem 2 versêÂµes da mesma frase de abertura. Qual para mais o dedo?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">A) "Hoje vou dar dicas incrêÂ­veis de produtividade."</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">B) "Recuperei 3 horas por dia cortando uma êÂºnica reuniêÂ£o."</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">C) "Produtividade êÂ© muito importante para todos nêÂ³s."</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">A) "Hoje vou dar dicas incrêÂ­veis de produtividade."</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">B) "Recuperei 3 horas por dia cortando uma êÂºnica reuniêÂ£o."</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">C) "Produtividade êÂ© muito importante para todos nêÂ³s."</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">A anatomia: gancho + tensêÂ£o + promessa</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t4-p1">Todo hook forte tem trêÂªs engrenagens internas. ReconhecêÂª-las te deixa <strong>desmontar e remontar</strong> qualquer hook viral.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">Todo hook forte tem trêÂªs engrenagens internas. ReconhecêÂª-las te deixa <strong>desmontar e remontar</strong> qualquer hook viral.</p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> As 3 engrenagens</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Gancho (atenêÂ§êÂ£o):</strong> a quebra de padrêÂ£o que para o dedo ê¢â¬â a parte chocante ou estranha.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>TensêÂ£o (lacuna):</strong> a pergunta que fica no ar e exige resposta ("mas nêÂ£o êÂ© isso que chocaê¢â¬Â¦").</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span><strong>Promessa (recompensa):</strong> a entrega implêÂ­cita de que vale a pena ficar ê¢â¬â vocêÂª vai descobrir algo êÂºtil ou surpreendente.</span></li></ul></div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm text-left">
@@ -333,18 +333,18 @@
 <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-400 text-sm">Gancho: medo reconhecêÂ­vel. TensêÂ£o: a virada ("eu temo OUTRA coisa"). Promessa: uma visêÂ£o mais sofisticada do tema.</div></div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Faltou uma engrenagem? O hook capenga</h3><p class="text-neutral-300 text-sm">SêÂ³ gancho = choca e esvazia. SêÂ³ promessa = soa vago. A tensêÂ£o êÂ© a cola que segura entre o choque e a entrega.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">Por que o algoritmo recompensa hooks</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t5-p1">O algoritmo nêÂ£o "gosta" do seu vêÂ­deo ê¢â¬â ele <strong>mede reaêÂ§êÂµes</strong> e entrega o que prende atenêÂ§êÂ£o. O hook êÂ© o que dispara as reaêÂ§êÂµes certas no inêÂ­cio.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">O algoritmo nêÂ£o "gosta" do seu vêÂ­deo ê¢â¬â ele <strong>mede reaêÂ§êÂµes</strong> e entrega o que prende atenêÂ§êÂ£o. O hook êÂ© o que dispara as reaêÂ§êÂµes certas no inêÂ­cio.</p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-emerald-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> O ciclo de entrega</h3><p class="text-neutral-300 mb-3 text-sm">null</p><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span>VocêÂª publica ê¢â â a plataforma mostra pra um lote pequeno de pessoas.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span>Se o hook segura (alta retenêÂ§êÂ£o nos 3s, poucos "skips"), ela entende "isto prende" e amplia o lote.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400 mt-1">ê¢â¬Â¢</span><span>Mais alcance ê¢â â mais sinais ê¢â â mais entrega. O hook êÂ© o gatilho da primeira bola de neve.</span></li></ul></div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> O que a plataforma observa nos primeiros segundos</h3><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Quantos deslizaram antes de 3s (quanto menos, melhor).</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>A inclinaêÂ§êÂ£o da curva de retenêÂ§êÂ£o logo no comeêÂ§o.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>Re-watches e idas pro perfil ê¢â¬â sinais de que o inêÂ­cio valeu.</span></li><li class="flex items-start space-x-2"><span class="text-blue-400 mt-1">ê¢â¬Â¢</span><span>ComentêÂ¡rios/compartilhamentos que o hook provocou.</span></li></ul></div>
 <details class="bg-dark-800 rounded-xl border border-dark-600 p-5 mb-6 group">
@@ -353,18 +353,18 @@
 </details>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Hook bom nêÂ£o salva conteêÂºdo ruim ê¢â¬â mas conteêÂºdo bom morre com hook ruim</h3><p class="text-neutral-300 text-sm">Pense no hook como o porteiro: ele decide quem entra. Sem ele, ninguêÂ©m chega ao seu melhor conteêÂºdo.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
-<section class="mb-16 scroll-mt-20" data-ARCKHê-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16 scroll-mt-20" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex items-center space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">Mitos que travam criadores iniciantes</h2>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m1-1-t6-p1">Antes de partir pra prêÂ¡tica, vale derrubar as crenêÂ§as que fazem o iniciante desperdiêÂ§ar bons vêÂ­deos com hooks fracos.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">Antes de partir pra prêÂ¡tica, vale derrubar as crenêÂ§as que fazem o iniciante desperdiêÂ§ar bons vêÂ­deos com hooks fracos.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Verdade</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>O hook êÂ© a parte mais importante ê¢â¬â merece mais tempo.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Pode (e deve) reusar fêÂ³rmulas de hook que jêÂ¡ provaram funcionar.</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>O visual e o texto na tela fazem parte do hook, nêÂ£o sêÂ³ a fala.</span></li></ul></div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">ê¢Åâ Mito</h4><ul class="space-y-3 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Se o conteêÂºdo êÂ© bom, ele acha o pêÂºblico sozinho."</span></li><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Usar fêÂ³rmula êÂ© trapaêÂ§a / nêÂ£o êÂ© autêÂªntico."</span></li><li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"Hook êÂ© sêÂ³ a primeira frase falada."</span></li></ul></div>
@@ -377,9 +377,9 @@
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6"><h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> PrêÂ³ximo passo</h3><p class="text-neutral-300 text-sm">No MêÂ³dulo 1.2 vocêÂª vai destrinchar as <strong>3 camadas</strong> de todo hook deste curso ê¢â¬â a frase falada, o Visual Hook e o Text Hook ê¢â¬â e ver como elas se reforêÂ§am.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-read-icon">ê¢ââ¹</span>
-<span class="ARCKHê-read-label">Marcar como lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-read-icon">ê¢ââ¹</span>
+<span class="ARCKHÉ-read-label">Marcar como lido</span>
 </button>
 </div>
 </section>
@@ -401,7 +401,7 @@
 </main>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a></p>
+<p>33 Viral Hooks - 2026 | <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>
@@ -433,12 +433,12 @@
   </script>
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHê && ARCKHê.registerCheck) {
-      ARCKHê.registerCheck("modulo-1-1#q1", { answer: 1, explain: {"0":"GenêÂ©rica e vaga ê¢â¬â confirma o padrêÂ£o do feed, o dedo desliza.","1":"EspecêÂ­fica (3 horas, uma reuniêÂ£o) e abre lacuna (\"qual reuniêÂ£o?\"). êâ° um pattern interrupt.","2":"êâbvia e sem tensêÂ£o ê¢â¬â nêÂ£o hêÂ¡ lacuna nem especificidade."} });
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+      ARCKHÉ.registerCheck("modulo-1-1#q1", { answer: 1, explain: {"0":"GenêÂ©rica e vaga ê¢â¬â confirma o padrêÂ£o do feed, o dedo desliza.","1":"EspecêÂ­fica (3 horas, uma reuniêÂ£o) e abre lacuna (\"qual reuniêÂ£o?\"). êâ° um pattern interrupt.","2":"êâbvia e sem tensêÂ£o ê¢â¬â nêÂ£o hêÂ¡ lacuna nem especificidade."} });
       }
     });
   </script>
