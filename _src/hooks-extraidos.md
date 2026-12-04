@@ -4,7 +4,7 @@
 > Fórmula central declarada no PDF: **Context Lean → Scroll Stop → Contrarian Snapback**.
 > Cada hook tem 3 camadas: **Spoken/Text line** (a frase falada), **Visual Hook** (o que aparece na tela), **Text Hook** (overlay curto na tela).
 >
-> STATUS DE EXTRAÇêO: o PDF estava num mount de clipboard que se esvaziou no meio da leitura.
+> STATUS DE EXTRAÇão: o PDF estava num mount de clipboard que se esvaziou no meio da leitura.
 > Capturado COMPLETO: Niche 1 (AI & Technology, 33/33), Niche 2 (Personal Finance & Business, 33/33).
 > Capturado PARCIAL: Niche 3 (Health & Fitness, hooks 1–19 de 33).
 > FALTANDO: Health & Fitness 20–33, e os 2 últimos nichos inteiros (Niche 4 e Niche 5).
@@ -107,11 +107,11 @@
 16. "You don't need the gym to get ripped." | Visual: Outdoor workout montage. | Text: `No Gym`
 17. "I built more muscle by cutting my workout in half." | Visual: Timer from 60 mins to 30 mins, muscle mass increasing. | Text: `Half Time`
 18. "This is the most underrated exercise for full-body strength." | Visual: Person doing a unique compound movement. | Text: `Underrated Move`
-19. "I doubled my strength by fixing this tiny detail." | Visual: (nêo capturado — corte do PDF) | Text: (nêo capturado)
+19. "I doubled my strength by fixing this tiny detail." | Visual: (não capturado — corte do PDF) | Text: (não capturado)
 
-20–33. FALTANDO (PDF sumiu antes da extraçêo).
+20–33. FALTANDO (PDF sumiu antes da extração).
 
 ---
 
-## Niche 4 — FALTANDO (nicho inteiro nêo capturado)
-## Niche 5 — FALTANDO (nicho inteiro nêo capturado)
+## Niche 4 — FALTANDO (nicho inteiro não capturado)
+## Niche 5 — FALTANDO (nicho inteiro não capturado)
