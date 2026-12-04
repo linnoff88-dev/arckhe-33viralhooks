@@ -202,7 +202,7 @@ ${THEME_SVGS}
 function footer() {
   return `  <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>${COURSE.name} - ${COURSE.year} | <a href="https://linnoff88-dev.github.io/arckhe-33viralhooks" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></p>
+      <p>${COURSE.name} - ${COURSE.year} | <a href="https://linnoff88-dev.github.io/arckhe-33viralhooks" target="_blank" class="text-sky-400 hover:text-sky-300">Arckhé.CLUB</a></p>
     </div>
   </footer>`;
 }
@@ -238,7 +238,7 @@ function scripts(depth) {
   </script>
   <script src="${learn}"></script>
   <script>
-    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') { window.ARCKHÉ AI.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>`;
 }
 
@@ -335,7 +335,7 @@ function checkScript(checks) {
   }).join('\n');
   return `  <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ AI && ARCKHÉ AI.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 ${body}
       }
     });
