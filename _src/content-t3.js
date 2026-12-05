@@ -135,7 +135,7 @@ Saída: um único parágrafo em inglês, estilo:
 
 Mantenha "no text, no watermark" no fim. Não invente texto na imagem (geradores erram letras).`),
 verificar:'O retorno é 1 parágrafo em inglês terminando em "no text, no watermark". Cole no gerador. Se aparecer texto torto na imagem, regenere com outra seed — o "no text" reduz, mas não zera.'})}
-${tip('Servidor local do ARCKHÉ AI','Neste curso as imagens saíram do inemaimg (flux2-klein local). O mesmo prompt funciona em qualquer gerador — a estrutura é portátil.')}`}),
+${tip('Servidor local do ARCKHÉ AI','Neste curso as imagens saíram do arckheimg (flux2-klein local). O mesmo prompt funciona em qualquer gerador — a estrutura é portátil.')}`}),
 L.section({n:5,mod,acc,title:'Prompt 4 — lote: 33 hooks de um nicho de uma vez',inner:
 `${lede(mod,5,'Pra reproduzir o material original (33 hooks por nicho) num assunto novo, peça o lote completo já agrupado por padrão.')}
 ${copyRun({objetivo:'Gerar um pacote de 33 hooks de um nicho, agrupados pelos 5 padrões, em CSV.',
@@ -260,8 +260,8 @@ const items=JSON.parse(fs.readFileSync('prompts.json','utf8'));
   const png=await new Promise((ok,no)=>{const r=http.request({host:'localhost',port:8000,path:'/generate',method:'POST',headers:{'Content-Type':'application/json','Content-Length':Buffer.byteLength(payload)}},res=>{let b='';res.on('data',c=>b+=c);res.on('end',()=>ok(Buffer.from(JSON.parse(b).image,'base64')))});r.on('error',no);r.write(payload);r.end();});
   fs.writeFileSync('hook-'+it.n+'.png',png); console.log('ok',it.n);
 }})();`),
-verificar:'Tenha o inemaimg rodando em localhost:8000. Rode "node gen.js": deve criar hook-1.png, hook-2.png… Conte os arquivos == número de prompts.'})}
-${L.details('purple','Indo mais fundo: este curso foi feito assim','<p>As 165 imagens da Trilha 2 saíram de um script quase idêntico a esse: leu um JSON com os 165 Visual Hooks, gerou cada PNG no inemaimg (flux2-klein, 4 passos) e comprimiu pra WebP (~23 KB cada). O mesmo pipeline gera o seu pacote.</p>')}`}),
+verificar:'Tenha o arckheimg rodando em localhost:8000. Rode "node gen.js": deve criar hook-1.png, hook-2.png… Conte os arquivos == número de prompts.'})}
+${L.details('purple','Indo mais fundo: este curso foi feito assim','<p>As 165 imagens da Trilha 2 saíram de um script quase idêntico a esse: leu um JSON com os 165 Visual Hooks, gerou cada PNG no arckheimg (flux2-klein, 4 passos) e comprimiu pra WebP (~23 KB cada). O mesmo pipeline gera o seu pacote.</p>')}`}),
 L.section({n:5,mod,acc,title:'Banco de hooks: reusar, taguear, versionar',inner:
 `${lede(mod,5,'Hook bom não é descartável. Guarde os aprovados num banco — uma planilha ou JSON — pra reusar, remixar e ver o que repete sucesso.')}
 ${concept('Estrutura mínima do banco',null,['<strong>id, nicho, padrão</strong> — pra filtrar depois.','<strong>3 camadas</strong> — frase, visual, texto.','<strong>status</strong> — ideia / gravado / publicado.','<strong>desempenho</strong> — views/retenção quando publicar.'])}
