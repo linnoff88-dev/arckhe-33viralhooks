@@ -23,4 +23,4 @@ As páginas são geradas pelos scripts em `_src/` (`node _src/build.js`) a parti
 
 ---
 
-Feito para a comunidade **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-33viralhooks)**.
+Feito para a comunidade **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-33viralhooks/)**.
