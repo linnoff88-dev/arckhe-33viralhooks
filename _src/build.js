@@ -19,8 +19,8 @@ for (const p of pages) {
   const checks = [
     ['undefined', />undefined<|"undefined"| undefined /],
     ['[object Object]', /\[object Object\]/],
-    ['manifesto', null, !h.includes('data-ARCKHê-manifest')],
-    ['ARCKHê AI', null, !h.includes('ARCKHê AI')],
+    ['manifesto', null, !h.includes('data-ARCKHÉ-manifest')],
+    ['ARCKHÉ AI', null, !h.includes('ARCKHÉ AI')],
     ['nav trilhas', null, !(h.includes('Fundamentos') && h.includes('Técnicas') && h.includes('Avançado'))],
     ['learn.css', null, !h.includes('learn.css')],
     ['justify-center btn', /class="[^"]*justify-center[^"]*space-x-3/],
