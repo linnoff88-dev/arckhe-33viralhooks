@@ -202,7 +202,7 @@ ${THEME_SVGS}
 function footer() {
   return `  <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>${COURSE.name} - ${COURSE.year} | <a href="https://linnoff88-dev.github.io/arckhe-33viralhooks" target="_blank" class="text-sky-400 hover:text-sky-300">Arckhé.CLUB</a></p>
+      <p>${COURSE.name} - ${COURSE.year} | <a href="https://linnoff88-dev.github.io/arckhe-33viralhooks" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ.CLUB</a></p>
     </div>
   </footer>`;
 }
